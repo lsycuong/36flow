@@ -1,0 +1,287 @@
+{
+  "seo": {
+    "title": "Tương tác AI",
+    "description": "Sử dụng tiện ích mở rộng (plugin) 36Flow để đăng bài, bình luận và tự động hóa qua Agent. Tính năng tìm kiếm bình luận đang được bảo trì và tạm thời không khả dụng.",
+    "keywords": "tương tác AI, tiện ích 36Flow, tương tác Rednote, nhiệm vụ bình luận, tự động hóa bằng Agent"
+  },
+  "page": {
+    "breadcrumb": "Tương tác AI",
+    "title": "Tương tác AI",
+    "description": "Sử dụng tiện ích mở rộng 36Flow để đăng bài, bình luận và tự động hóa qua Agent. Trong thời gian bảo trì tính năng tìm kiếm bình luận, Tương tác AI sẽ là cổng truy cập chính.",
+    "searchMode": "Chế độ tìm kiếm thủ công",
+    "searchDirty": "Bộ lọc đã thay đổi",
+    "selectedFilters": "Đã chọn {{count}} bộ lọc",
+    "resultCount": "{{count}} kết quả",
+    "backToTop": "Về đầu trang",
+    "aiAssist": "Trợ lý AI"
+  },
+  "filters": {
+    "keywordPlaceholder": "Nhập từ khóa như tên thương hiệu, cụm từ bình luận hoặc thuật ngữ sản phẩm",
+    "search": "Tìm kiếm",
+    "reset": "Đặt lại",
+    "dateRange": "Khoảng thời gian",
+    "sort": "Sắp xếp theo",
+    "noteType": "Định dạng bài viết (Note)",
+    "noteTypeAll": "Tất cả định dạng",
+    "authorType": "Loại tác giả",
+    "noteCategory": "Danh mục bài viết",
+    "clearCategories": "Xóa danh mục",
+    "childCategoryTitle": "Danh mục con",
+    "multiSelect": "Chọn nhiều",
+    "moreFilters": "Bộ lọc nâng cao",
+    "collapseFilters": "Ẩn bộ lọc",
+    "selectedConditions": "Điều kiện đã chọn",
+    "noneSelected": "Chưa chọn bộ lọc nào",
+    "pendingApply": "Đang chờ tìm kiếm",
+    "searchCostTitle": "Tìm kiếm bài viết:",
+    "searchCostNotice": "Mỗi lượt nhấp tìm kiếm sẽ tiêu tốn {{cost}} credit. Thay đổi bộ lọc sẽ không tự động gửi yêu cầu, và việc tải thêm trang sau khi tìm kiếm sẽ không bị tính phí lại.",
+    "searchDirtyNotice": "Bộ lọc đã thay đổi, nhấp Tìm kiếm để xác nhận",
+    "noteStatus": "Trạng thái bài viết",
+    "noteAttribute": "Thuộc tính bài viết:",
+    "noteStatusHint": "Khi kích hoạt, các bài viết bị ẩn hoặc bị xóa sẽ được lọc bỏ.",
+    "noteStatusAll": "Tất cả bài viết",
+    "filteredDeletedHidden": "Đã lọc bỏ bài ẩn/xóa",
+    "customDate": "Tùy chọn",
+    "quickDays": {
+      "7": "7 ngày qua",
+      "15": "15 ngày qua",
+      "30": "30 ngày qua"
+    },
+    "searchPanelTitle": "Tìm kiếm & Bộ lọc",
+    "searchPanelHint": "Thay đổi bộ lọc sẽ không tự động gửi yêu cầu. Nhấp tìm kiếm để làm mới danh sách.",
+    "searchNote": "Tìm kiếm bài viết",
+    "all": "Tất cả",
+    "contentFormat": "Định dạng nội dung",
+    "searchCostInline": "Tiêu tốn {{cost}} credit",
+    "sortOptions": {
+      "interaction": "Tương tác cao nhất",
+      "likes": "Lượt thích nhiều nhất",
+      "favorites": "Lượt lưu nhiều nhất",
+      "comments": "Bình luận nhiều nhất",
+      "shares": "Chia sẻ nhiều nhất",
+      "latest": "Mới nhất"
+    }
+  },
+  "mobile": {
+    "filterTitle": "Bộ lọc"
+  },
+  "tabs": {
+    "commentSearch": "Tìm kiếm bình luận",
+    "aiInteraction": "Tương tác AI"
+  },
+  "maintenance": {
+    "title": "Tính năng tìm kiếm bình luận đang được bảo trì và tạm thời không khả dụng"
+  },
+  "results": {
+    "title": "Kết quả",
+    "pending": "Nhập từ khóa và tiến hành tìm kiếm. Danh sách sẽ được làm mới theo các bộ lọc hiện tại.",
+    "sampleHint": "Đây là dữ liệu mẫu. Vui lòng tìm kiếm từ khóa để xem kết quả thực tế; dữ liệu mẫu không thể xuất file.",
+    "summary": "Tìm thấy {{count}} bài viết",
+    "empty": "Không có bài viết nào khớp với bộ lọc hiện tại.",
+    "loadingMore": "Đang tải thêm bài viết",
+    "loadMore": "Tải thêm",
+    "loadMoreFinished": "Đã tải hết bài viết",
+    "openOriginal": "Mở link gốc",
+    "openDetail": "Xem chi tiết",
+    "relatedComments": "Bình luận liên quan",
+    "relatedCommentsTop": "TOP 3",
+    "viewMoreComments": "Xem thêm",
+    "untitled": "Bài viết không tiêu đề",
+    "authorUnknown": "Tác giả ẩn danh",
+    "columns": {
+      "note": "Bài viết",
+      "author": "Tác giả",
+      "category": "Danh mục",
+      "publishTime": "Thời gian đăng",
+      "interaction": "Tổng tương tác",
+      "likes": "Lượt thích",
+      "favorites": "Lượt lưu",
+      "comments": "Bình luận",
+      "shares": "Chia sẻ",
+      "actions": "Thao tác"
+    },
+    "metrics": {
+      "interaction": "Tương tác",
+      "likes": "Lượt thích",
+      "favorites": "Lượt lưu",
+      "comments": "Bình luận",
+      "shares": "Chia sẻ"
+    },
+    "dataUpdatedAt": "Cập nhật lúc",
+    "originalShort": "Gốc",
+    "coverAlt": "Ảnh bìa bài viết"
+  },
+  "detail": {
+    "panelTitle": "Chi tiết bài viết",
+    "empty": {
+      "title": "Chọn một bài viết ở danh sách bên trái để phân tích",
+      "description": "Bảng này hiển thị các chỉ số của bài viết, xu hướng tăng trưởng, từ khóa hot và phân tích bình luận trong cùng một không gian làm việc tập trung.",
+      "previewTrend": "Xem trước xu hướng",
+      "previewComments": "Xem trước phân tích bình luận",
+      "hintTitle": "Sau khi mở, bạn có thể kiểm tra:",
+      "hintTrend": "Xu hướng tăng trưởng: Theo dõi biến động hàng ngày của lượt thích, lượt lưu, bình luận và chia sẻ.",
+      "hintHotWords": "Từ khóa hot: Nắm bắt nhanh chóng bài viết này đang liên kết với các chủ đề nào.",
+      "hintComments": "Phân tích bình luận: Lọc theo lượt nhắc tên, từ khóa hot, sắc thái cảm xúc và danh sách bình luận."
+    },
+    "tabs": {
+      "overview": "Tổng quan",
+      "comments": "Bình luận"
+    },
+    "cards": {
+      "noteInfo": {
+        "title": "Thông tin bài viết",
+        "timeline": "Dòng thời gian",
+        "published": "Thời gian đăng",
+        "updated": "Cập nhật cuối",
+        "tags": "Thẻ bài viết",
+        "location": "Vị trí",
+        "noteType": "Loại bài viết",
+        "accountType": "Loại tài khoản",
+        "authorLevel": "Cấp độ tác giả",
+        "fans": "Follower",
+        "noteCount": "Tổng số bài viết",
+        "videoDuration": "Thời lượng video",
+        "mcn": "Công ty MCN",
+        "empty": "Không có thẻ"
+      },
+      "hotWords": {
+        "title": "Từ khóa hot của bài viết",
+        "description": "Các từ khóa chủ đề thịnh hành được trích xuất từ bài viết để giúp xác định định hướng chủ đề.",
+        "heat": "Độ hot {{count}}",
+        "empty": "Không có dữ liệu từ khóa hot"
+      },
+      "trend": {
+        "title": "Xu hướng tăng trưởng",
+        "description": "Biến động hàng ngày của lượt thích, bình luận, lượt lưu và chia sẻ.",
+        "empty": "Không có dữ liệu xu hướng"
+      },
+      "commentMent": {
+        "title": "Lượt nhắc đến (Mentions) trong bình luận",
+        "description": "Chọn một thẻ nhắc tên để làm mới cả từ khóa hot trong bình luận và danh sách bình luận."
+      },
+      "commentHotWords": {
+        "title": "Từ khóa hot trong bình luận",
+        "description": "Nhấp vào một từ khóa hot để lọc tìm bình luận, hoặc loại bỏ nó khỏi chế độ xem hiện tại."
+      },
+      "commentList": {
+        "title": "Danh sách bình luận",
+        "description": "Tìm thấy {{count}} bình luận trùng khớp."
+      }
+    },
+    "comments": {
+      "searchPlaceholder": "Nhập nội dung bình luận và nhấn Enter hoặc click tìm kiếm",
+      "applyKeyword": "Tìm bình luận",
+      "excludedKeywords": "Từ khóa hot đã loại trừ",
+      "exclude": "Loại trừ",
+      "excluded": "Đã loại trừ",
+      "hotWordsEmpty": "Không có từ khóa hot trong bình luận.",
+      "authorUnknown": "Người dùng ẩn danh",
+      "topComment": "Bình luận nổi bật",
+      "noContent": "Không có nội dung bình luận",
+      "likes": "Lượt thích",
+      "replies": "Phản hồi",
+      "empty": "Không có bình luận nào khớp với bộ lọc hiện tại.",
+      "loadMore": "Tải thêm bình luận",
+      "loadMoreFinished": "Đã tải hết bình luận",
+      "sentiment": {
+        "all": "Tất cả bình luận",
+        "positive": "Tích cực",
+        "neutral": "Trung lập",
+        "negative": "Tiêu cực"
+      },
+      "typeCount": "Thống kê loại bình luận",
+      "clickHotWordHint": "Nhấp vào từ khóa hot để lọc tìm bình luận",
+      "lockedKeyword": "Đã tìm kiếm"
+    },
+    "videoFallback": "Video 2:00",
+    "author": {
+      "likes": "Chỉ số Qiangua",
+      "fans": "Follower",
+      "notes": "Bài viết",
+      "creator": "Nhà sáng tạo hàng đầu",
+      "homepage": "Trang cá nhân"
+    },
+    "overview": {
+      "estimated": "Ước tính lượt tiếp cận/đọc",
+      "updated": "Dữ liệu đã cập nhật",
+      "estimatedExposure": "Lượt hiển thị ước tính",
+      "estimatedRead": "Lượt đọc ước tính",
+      "rankingHint": "Tổng quan: Chỉ số hiển thị, tương tác, xu hướng tăng trưởng và từ khóa hot giúp đánh giá giá trị bài viết.",
+      "trendSwitch": "Chuyển đổi Thích/Lưu/Bình luận/Chia sẻ",
+      "extractDirection": "Trích xuất định hướng chủ đề"
+    }
+  },
+  "pluginGuide": {
+    "trigger": "Hướng dẫn Tiện ích",
+    "title": "Tiện ích mở rộng 36Flow có thể làm được gì?",
+    "description": "Khi sử dụng kết hợp với bản Web của 36Flow, tiện ích mở rộng sẽ xử lý việc đăng bài, bình luận và tự động hóa qua Agent trực tiếp trên trình duyệt của bạn.",
+    "features": {
+      "deepseek": {
+        "title": "Nền tảng DeepSeek với chi phí tối ưu",
+        "description": "DeepSeek vận hành mô hình cốt lõi mang lại kết quả ổn định và chi phí thấp hơn. Đối với việc tạo nội dung văn bản và bình luận tần suất cao, phần tiết kiệm được sẽ chuyển thành biên lợi nhuận của bạn."
+      },
+      "publishing": {
+        "title": "Đăng tải lên Rednote và WeChat Channels",
+        "description": "Khởi tạo tác vụ trên 36Flow Web, sau đó để tiện ích tự động xuất bản nội dung lên Rednote và WeChat Channels."
+      },
+      "commentAction": {
+        "title": "Nhiệm vụ bình luận và thao tác một cú nhấp",
+        "description": "Các nhiệm vụ bình luận trên 36Flow Web có thể được hoàn thành chỉ với một cú nhấp chuột, bao gồm thích, lưu, theo dõi và các tương tác phổ biến khác."
+      },
+      "agentAssistant": {
+        "title": "Trợ lý tự động hóa bằng Agent",
+        "description": "AI Agent có thể đọc mã nguồn, thấu hiểu các tác vụ trên trang web, đồng thời viết nội dung đăng tải hoặc bình luận dựa trên yêu cầu của bạn."
+      }
+    },
+    "footerTip": "Tất cả các năng lực được kích hoạt thông qua 36Flow Web hoặc tài liệu hướng dẫn, sau đó được thực thi bởi tiện ích mở rộng trong trình duyệt.",
+    "useNow": "Trải nghiệm ngay",
+    "confirm": "Xác nhận"
+  },
+  "export": {
+    "button": "Xuất tệp Excel",
+    "dialogTitle": "Xuất tệp Excel",
+    "dialogDescription": "Xuất dữ liệu theo các bộ lọc tìm kiếm hiện tại. Kết quả tìm kiếm được xem trước trực tuyến, và tính năng xuất Excel hỗ trợ tùy chỉnh số lượng dòng.",
+    "name": "Tiêu đề xuất file",
+    "count": "Số dòng xuất",
+    "countRange": "Phạm vi khả dụng: 1-{{max}}",
+    "creditsCost": "Xuất {{count}} dòng, ước tính tiêu tốn {{credits}} credit.",
+    "cancel": "Hủy bỏ",
+    "confirm": "Xuất file",
+    "recordsTitle": "Lịch sử xuất file",
+    "recordsLoading": "Đang tải lịch sử xuất file",
+    "recordMeta": "{{count}} dòng · {{credits}} credit · {{time}}",
+    "download": "Tải xuống",
+    "downloadProgress": "Tiến độ tải xuống",
+    "delete": "Xóa",
+    "deleteConfirmTitle": "Xóa lịch sử xuất file",
+    "deleteConfirmContent": "Xóa bản ghi xuất file \"{{name}}\"?",
+    "status": {
+      "processing": "Đang xử lý",
+      "completed": "Đã hoàn thành",
+      "failed": "Thất bại"
+    },
+    "feedback": {
+      "created": "Đã tạo tác vụ xuất file.",
+      "createFailed": "Tạo tác vụ xuất file thất bại.",
+      "listFailed": "Không thể tải lịch sử xuất file.",
+      "downloadFailed": "Tải tệp xuất thất bại.",
+      "deleteSuccess": "Đã xóa bản ghi xuất file.",
+      "deleteFailed": "Xóa bản ghi xuất file thất bại.",
+      "insufficientCredits": "Lượt xuất này ước tính cần {{cost}} credit. Số dư hiện tại của bạn là {{balance}} credit, vui lòng nạp thêm và thử lại."
+    }
+  },
+  "empty": {
+    "startSearch": "Nhập từ khóa và tìm kiếm để hiển thị danh sách bài viết tại đây."
+  },
+  "feedback": {
+    "optionsFailed": "Không thể tải các tùy chọn bộ lọc.",
+    "searchFailed": "Tìm kiếm thất bại. Vui lòng thử lại sau.",
+    "originalUnavailable": "Liên kết gốc hiện tại không khả dụng.",
+    "originalFailed": "Không thể mở bài viết gốc.",
+    "detailFailed": "Không thể tải chi tiết bài viết.",
+    "commentMentFailed": "Không thể tải lượt nhắc tên trong bình luận.",
+    "commentPanelFailed": "Không thể tải phân tích bình luận.",
+    "insufficientCredits": "Lượt tìm kiếm này cần {{cost}} credit. Số dư hiện tại của bạn là {{balance}} credit, vui lòng nạp thêm và thử lại.",
+    "keywordRequired": "Vui lòng nhập từ khóa trước khi tìm kiếm."
+  }
+}

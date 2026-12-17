@@ -1,0 +1,27 @@
+{
+  "privacyPolicy": {
+    "title": "Chính sách bảo mật - Cách chúng tôi bảo vệ dữ liệu của bạn",
+    "description": "Đọc chính sách bảo mật của 36Flow để hiểu cách chúng tôi thu thập, sử dụng, lưu trữ và bảo vệ thông tin cá nhân của bạn. Quy trình xử lý dữ liệu tuân thủ chuẩn GDPR dành cho nền tảng quản lý mạng xã hội của chúng tôi.",
+    "keywords": "chính sách bảo mật, bảo vệ dữ liệu, thông tin cá nhân, tuân thủ GDPR, an toàn dữ liệu, quyền riêng tư người dùng, 36Flow"
+  },
+  "termsOfService": {
+    "title": "Điều khoản dịch vụ - Thỏa thuận người dùng & Hướng dẫn",
+    "description": "Xem lại điều khoản dịch vụ của 36Flow bao gồm quyền của người dùng, nguyên tắc nội dung, điều khoản thanh toán và các quy định sử dụng nền tảng đối với dịch vụ quản lý mạng xã hội của chúng tôi.",
+    "keywords": "điều khoản dịch vụ, thỏa thuận người dùng, quy định nền tảng, nguyên tắc nội dung, điều khoản thanh toán, điều khoản 36Flow"
+  },
+  "dataDeletion": {
+    "title": "Hướng dẫn xóa dữ liệu - Xóa tài khoản & Dữ liệu của bạn",
+    "description": "Hướng dẫn từng bước để xóa tài khoản 36Flow và dữ liệu cá nhân của bạn. Tìm hiểu về chính sách lưu trữ dữ liệu và gửi yêu cầu gỡ bỏ dữ liệu.",
+    "keywords": "xóa dữ liệu, xóa tài khoản, quyền riêng tư, xóa bỏ dữ liệu, xóa tài khoản, quyền được lãng quên, 36Flow"
+  },
+  "dataProtection": {
+    "title": "Thỏa thuận bảo vệ dữ liệu - GDPR & Tuân thủ pháp lý",
+    "description": "Thỏa thuận bảo vệ dữ liệu của 36Flow phác thảo các tiêu chuẩn xử lý dữ liệu tuân thủ GDPR, các biện pháp bảo mật và quyền lợi của bạn đối với dữ liệu cá nhân.",
+    "keywords": "bảo vệ dữ liệu, tuân thủ GDPR, xử lý dữ liệu, an toàn dữ liệu, quyền riêng tư, bên kiểm soát dữ liệu, 36Flow"
+  },
+  "extensionPrivacy": {
+    "title": "Bảo mật của Tiện ích mở rộng - Cách dùng dữ liệu & Phân quyền",
+    "description": "Hiểu cách tiện ích mở rộng trình duyệt 36Flow xử lý dữ liệu của bạn. Tìm hiểu về các phân quyền, quy trình thu thập dữ liệu và các biện pháp bảo mật dành cho tiện ích mở rộng Chrome của chúng tôi.",
+    "keywords": "bảo mật tiện ích, tiện ích mở rộng trình duyệt, tiện ích Chrome, quyền truy cập dữ liệu, thu thập dữ liệu tiện ích, tiện ích 36Flow"
+  }
+}

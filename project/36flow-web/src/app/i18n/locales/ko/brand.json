@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "브랜드 | 36Flow",
+    "description": "브랜드 아이덴티티, 톤 앤 보이스, 색상과 비주얼을 관리해 AI가 모든 채널에서 일관된 콘텐츠를 만들도록 합니다.",
+    "keywords": "브랜드, 톤 앤 보이스, 브랜드 아이덴티티, 36flow, ai 마케팅"
+  },
+  "header": {
+    "title": "브랜드 관리",
+    "badge": "Brand Hub",
+    "subtitle": "브랜드 아이덴티티를 구축하여 AI가 모든 캠페인에서 톤, 색상, 메시지를 일관되게 유지하도록 합니다."
+  },
+  "actions": {
+
+    "edit": "편집",
+    "delete": "삭제",
+    "setDefault": "기본으로 설정",
+    "refresh": "새로고침"
+  },
+  "empty": {
+    "title": "아직 브랜드가 없습니다",
+    "desc": "첫 번째 브랜드를 만들어 AI가 콘텐츠에서 일관된 톤, 색상, 메시지를 사용하게 하세요.",
+    "create": "첫 번째 브랜드 만들기"},
+  "card": {
+    "default": "기본",
+    "tagline": "태그라인",
+    "toneOfVoice": "톤 앤 보이스",
+    "copyStyle": "카피 스타일",
+    "targetAudience": "타겟 고객",
+    "colors": "브랜드 색상",
+    "allowedWords": "사용 가능 단어",
+    "prohibitedWords": "금지 단어",
+    "noData": "데이터 없음"
+  },
+  "modal": {
+    "createTitle": "브랜드 만들기",
+    "editTitle": "브랜드 편집",
+    "nameLabel": "브랜드 이름",
+    "namePlaceholder": "예: Solifyn Cosmetics",
+    "taglineLabel": "태그라인 / 슬로건",
+    "taglinePlaceholder": "예: 베트남인을 위한 스마트 뷰티",
+    "descriptionLabel": "브랜드 설명",
+    "descriptionPlaceholder": "AI가 맥락을 이해하도록 브랜드 개요를 적으세요...",
+    "websiteUrlLabel": "웹사이트",
+    "websiteUrlPlaceholder": "https://myshop.com",
+    "logoUrlLabel": "로고 URL",
+    "logoUrlPlaceholder": "https://cdn.example.com/logo.png",
+    "toneOfVoiceLabel": "톤 앤 보이스",
+    "toneOfVoicePlaceholder": "예: 친근함, 전문적, 고급스러움...",
+    "copyStyleLabel": "카피 스타일",
+    "copyStylePlaceholder": "예: 짧고 강렬하게, 스토리텔링, 기술적...",
+    "targetAudienceLabel": "타겟 고객",
+    "targetAudiencePlaceholder": "예: 뷰티에 관심 있는 25-35세 여성",
+    "colorsLabel": "브랜드 색상",
+    "colorsPlaceholder": "예: #8B5CF6, #06B6D4 (Enter로 추가)",
+    "allowedWordsLabel": "사용 가능 단어",
+    "allowedWordsPlaceholder": "예: 자연, 순함 (Enter로 추가)",
+    "prohibitedWordsLabel": "금지 단어",
+    "prohibitedWordsPlaceholder": "예: 싸다, 나쁨, 스팸 (Enter로 추가)",
+    "brandDnaTitle": "브랜드 DNA (선택)",
+    "dnaVisionLabel": "비전",
+    "dnaMissionLabel": "미션",
+    "dnaPositioningLabel": "포지셔닝",
+    "dnaPersonalityLabel": "개성",
+    "dnaValuesLabel": "핵심 가치",
+    "save": "브랜드 저장",
+    "cancel": "취소",
+    "back": "이전",
+    "next": "다음",
+    "defaultToggle": "기본 브랜드로 설정"
+  },
+  "step": {
+    "identity": "정체성",
+    "identityDesc": "브랜드 이름, 태그라인, 로고 및 웹사이트.",
+    "voice": "보이스",
+    "voiceDesc": "톤 앤 보이스, 카피 스타일 및 타겟 고객.",
+    "vocabulary": "어휘",
+    "vocabularyDesc": "브랜드 색상 및 단어 목록.",
+    "dna": "DNA",
+    "dnaDesc": "비전, 미션, 포지셔닝 및 개성."
+  },
+  "select": {
+    "label": "브랜드",
+    "placeholder": "브랜드 없음"},
+  "toast": {
+    "created": "브랜드가 생성되었습니다",
+    "updated": "브랜드가 업데이트되었습니다",
+    "deleted": "브랜드가 삭제되었습니다",
+    "setDefault": "기본 브랜드로 설정되었습니다",
+    "nameRequired": "브랜드 이름을 입력하세요",
+    "error": "문제가 발생했습니다. 다시 시도하세요"
+  }
+}

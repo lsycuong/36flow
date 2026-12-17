@@ -1,0 +1,164 @@
+{
+  "prompts": {
+    "title1": "Bóng người trong thác mã kỹ thuật số",
+    "title2": "Phượng hoàng lửa tái sinh từ tro tàn",
+    "title3": "Tàu vũ trụ vượt hố sâu liên vì sao",
+    "title4": "Cyber Samurai tuốt kiếm trong đêm mưa",
+    "item1": "Model: Veo 3.1 Fast\nThời lượng: 6 giây\nĐộ phân giải: 720 × 1280 (Khung hình dọc 9:16)\n\nNgữ cảnh: Bóng người xuất hiện trong một thác mưa mã kỹ thuật số dòng thác đổ.\n\nYêu cầu khung hình đầu/ảnh bìa:\n- Các luồng mã màu xanh lá cây đổ xuống từ phía trên thành dòng dày đặc\n- Đường nét cơ thể người hiện rõ ở trung tâm, mang tính thẩm mỹ công nghệ cao (high-tech)\n\nDòng thời gian (Timeline):\n- 0-1s: Cơn mưa mã màu xanh lá dày đặc đổ xuống từ trên cao\n- 1-3s: Một bóng người dần hiện ra trong dòng chảy của mã, các ký tự mã chạy bao quanh cơ thể\n- 3-5s: Nhân vật mở mắt (phát ra ánh sáng xanh lam), đưa tay ra chạm vào các dòng mã\n- 5-6s: Ánh sáng bùng nổ tại điểm mã bị chạm vào, lan tỏa ra xung quanh và mờ dần (fade out)\n\nHiệu ứng: Mưa mã trận (Matrix), đường quét holographic, hạt dữ liệu, phản chiếu ray-traced\nBối cảnh: Không gian đen thuần túy, chỉ có ánh sáng phát ra từ các dòng mã\nPhong cách: Thẩm mỹ ma trận (Matrix), tông màu đen-xanh lá, kết cấu công nghệ cao\nCamera: Góc quay chính diện cố định, đẩy nhẹ ống kính vào trong (push-in)",
+    "item2": "Model: Veo 3.1 Fast\nThời lượng: 6 giây\nĐộ phân giải: 720 × 1280 (Khung hình dọc 9:16)\n\nNgữ cảnh: Phượng hoàng lửa tái sinh từ đống tro tàn\n\nYêu cầu khung hình đầu/ảnh bìa:\n- Bóng phượng hoàng nằm ở trung tâm, bao quanh bởi các hạt phân tử lửa\n- Nền tối tương phản mạnh với ánh lửa, tạo hiệu ứng thị giác mạnh mẽ\n- 0-1s: Tro tàn tích tụ trong bóng tối, những đốm lửa nhỏ le lói nhấp nháy\n- 1-3s: Ngọn lửa đột ngột bùng lên dữ dội, hình dáng phượng hoàng dần thành hình\n- 3-5s: Phượng hoàng tung cánh toàn diện, lông vũ bằng lửa bay tán loạn, các hạt lửa bắn tung tóe\n- 5-6s: Phượng hoàng vút bay lên cao, để lại vệt lửa phía sau, camera di chuyển hướng lên trên và mờ dần\n\nHiệu ứng: Hạt phân tử lửa, tàn lửa rơi, sóng nhiệt làm biến dạng không khí, ánh sáng động (dynamic lighting)\nBối cảnh: Vực sâu đen thuần túy, chỉ được chiếu sáng bởi ánh lửa phóng ra từ phượng hoàng\nPhong cách: Kỹ xảo CG sử thi, tông màu cam-đỏ-vàng kim, ánh sáng điện ảnh (cinematic)\nCamera: Góc thấp nhìn lên (low angle), lia máy chậm lên phía trên bám theo chuyển động",
+    "item3": "Model: Veo 3.1 Fast\nThời lượng: 6 giây\nĐộ phân giải: 1280 × 720 (Khung hình ngang 16:9)\n\nNgữ cảnh: Tàu vũ trụ băng qua hố sâu (wormhole) liên vì sao\n\nYêu cầu khung hình đầu/ảnh bìa:\n- Tàu vũ trụ nằm ở trung tâm, bao quanh bởi vòng năng lượng hố sâu\n- Bối cảnh bầu trời sao hùng vĩ, bố cục gây ấn tượng mạnh\n\nDòng thời gian (Timeline):\n- 0-1s: Tàu vũ trụ bay lơ lửng trước lối vào hố sâu khổng lồ, vòng xoáy năng lượng đang tự quay tròn\n- 1-3s: Động cơ tàu vũ trụ kích hoạt khai hỏa, lao thẳng vào hố sâu, không-thời gian bắt đầu biến dạng uốn cong\n- 3-5s: Trong quá trình di chuyển, các vệt sáng rực rỡ sắc màu lướt qua cực nhanh, các tinh vân bị kéo giãn và biến dạng\n- 5-6s: Tàu vũ trụ lao ra từ đầu bên kia, hướng về một thiên hà hoàn toàn mới, mờ dần\n\nHiệu ứng: Vòng xoáy năng lượng, hiệu ứng kéo giãn tốc độ ánh sáng, biến dạng không-thời gian, vệt động cơ đuôi, hạt tinh vân\nBối cảnh: Tinh vân không gian sâu, các thiên hà xa xôi, vòng năng lượng hố sâu\nPhong cách: Thẩm mỹ giả tưởng liên vì sao / Star Wars, cảm giác sử thi hoành tráng, dải động cao HDR\nCamera: Bám theo tàu vũ trụ, chuyển trạng thái từ đứng yên sang tăng tốc với tốc độ cực đại",
+    "item4": "Model: Veo 3.1 Fast\nThời lượng: 6 giây\nĐộ phân giải: 1280 × 720 (Khung hình ngang 16:9)\n\nNgữ cảnh: Cyber Samurai tuốt kiếm trong đêm mưa\n\nYêu cầu khung hình đầu/ảnh bìa:\n- Samurai đứng nghiêng người, tay đặt lên chuôi kiếm\n- Ánh đèn neon phản chiếu trên áo giáp, các giọt nước mưa như đóng băng trong không khí\n\nDòng thời gian (Timeline):\n- 0-1s: Phố đêm mưa, samurai đứng quay lưng về phía camera, ánh đèn neon nhấp nháy lập lòe\n- 1-2s: Samurai đột ngột quay người, tay nắm chặt chuôi kiếm (hiệu ứng slow motion)\n- 2-4s: Kiếm tuốt khỏi vỏ, ánh kiếm sắc bén chém đôi màn mưa, cắt đôi các giọt nước mưa (hiệu ứng siêu slow motion)\n- 4-5s: Kiếm tra lại vào vỏ, các giọt mưa tiếp tục rơi xuống bình thường\n- 5-6s: Samurai quay người bước đi, biến mất vào màn sương mưa, mờ dần\n\nHiệu ứng: Vệt sáng ánh kiếm, chi tiết giọt mưa bị cắt đôi, mưa rơi chậm, phản chiếu đèn neon, làn hơi nước nhạt\nBối cảnh: Đường phố Nhật Bản phong cách Cyberpunk, biển hiệu neon, phản chiếu trên mặt đường ướt nước\nPhong cách: Thẩm mỹ Samurai kiểu Devil May Cry / Cyberpunk, tông màu neon xanh lục bảo - tím, chuyển động chậm điện ảnh\nCamera: Góc quay trung cảnh từ bên hông, chuyển sang cận cảnh chính diện ngay khoảnh khắc tung đòn đánh"
+  },
+  "badge": "🎨 Thư viện Prompt mẫu",
+  "title": "Ví dụ nổi bật",
+  "titleHighlight": "Sáng tạo nhanh chóng",
+  "subtitle": "Khám phá các ví dụ nổi bật, áp dụng chỉ với một cú nhấp để bắt đầu khởi tạo",
+  "applyButton": "Áp dụng mẫu",
+  "collapseButton": "Thu gọn",
+  "expandButton": "Xem thêm",
+  "expandCount": "mục",
+  "appliedToast": "✓ Đã áp dụng mẫu Prompt",
+  "loadedAll": "Đã tải toàn bộ danh sách",
+  "promptsCount": "prompts mẫu",
+  "noResults": "Không tìm thấy mẫu prompt nào trùng khớp",
+  "tryOtherKeywords": "Hãy thử tìm kiếm với các từ khóa khác",
+  "modal": {
+    "promptLabel": "Prompt lệnh:",
+    "applyButton": "Áp dụng mẫu",
+    "materialsLabel": "Tài nguyên tham chiếu đi kèm",
+    "materialsHint": "Các tài nguyên này sẽ tự động được đính kèm vào hộp nhập liệu khi áp dụng"
+  },
+  "badges": {
+    "edit": "Chỉnh sửa ảnh",
+    "generate": "Văn bản thành Ảnh"
+  },
+  "categories": {
+    "all": "Tất cả",
+    "recommend": "Khuyến nghị",
+    "image": "Khởi tạo hình ảnh"
+  },
+  "filters": {
+    "all": "Tất cả",
+    "generate": "Văn bản thành Ảnh",
+    "edit": "Chỉnh sửa hình ảnh",
+    "searchPlaceholder": "Tìm kiếm tiêu đề..."
+  },
+  "apply": "Áp dụng",
+  "agentFeatures": {
+    "title": "Tính năng cốt lõi của 36Flow",
+    "subtitle": "Các tính năng đặc trưng của chúng tôi, sẵn sàng trong một cú nhấp",
+    "platforms": "Nền tảng hỗ trợ",
+    "helperTitle": "Đăng bài một dòng lệnh",
+    "helperExample": "Ví dụ: Tạo hình ảnh về \"món ăn đường phố\" theo phong cách tranh sơn dầu và gợi ý khung giờ đăng bài tối ưu trên Instagram",
+    "categories": {
+      "contentGeneration": "Khởi tạo nội dung",
+      "editing": "Biên tập & Hậu kỳ",
+      "localization": "Bản địa hóa & Tối ưu",
+      "publishing": "Đăng tải & Phân phối",
+      "automation": "Tự động hóa",
+      "analytics": "Phân tích số liệu & Báo cáo",
+      "interaction": "Tương tác & Vận hành"
+    },
+    "items": {
+      "inspiration": {
+        "title": "Cảm hứng sáng tạo",
+        "desc": "Tự động tạo ý tưởng chủ đề và các mẫu template sáng tạo dựa trên đặc tính tài khoản và xu hướng thị trường"
+      },
+      "oneClickScript": {
+        "title": "Kịch bản một cú nhấp",
+        "desc": "Tự động biên tạo kịch bản video ngắn / bài viết chi tiết và phân cảnh kịch bản phân đoạn từ từ khóa hoặc prompt lệnh"
+      },
+      "multiTemplates": {
+        "title": "Đa dạng phong cách Template",
+        "desc": "Cung cấp kho template đa dạng về phong cách video và văn bản chuyển đổi linh hoạt chỉ với một cú nhấp"
+      },
+      "imageGenerate": {
+        "title": "Khởi tạo hình ảnh",
+        "desc": "Tạo hình ảnh chất lượng cao từ các prompt lệnh mô tả, hỗ trợ đa dạng phong cách nghệ thuật và định dạng đầu ra"
+      },
+      "videoGenerate": {
+        "title": "Khởi tạo Video",
+        "desc": "Sản xuất các bản video nháp ngắn từ kịch bản viết hoặc prompt lệnh mô tả, bao gồm cả gợi ý nhạc nền và góc quay"
+      },
+      "highlight": {
+        "title": "Cắt ghép đoạn cao trào",
+        "desc": "Tự động nhận diện các phân cảnh bùng nổ, tạo điểm nhấn cao trào và xử lý thành clip highlight theo template"
+      },
+      "storyboard": {
+        "title": "Thiết kế phân cảnh (Storyboard)",
+        "desc": "Tự động thiết lập dòng thời gian kịch bản, lời thoại và danh sách checklist cho buổi quay phim, hỗ trợ xuất file dữ liệu"
+      },
+      "coverSuggestion": {
+        "title": "Gợi ý ảnh bìa & Thumbnail",
+        "desc": "Khởi tạo nhiều phương án ảnh bìa nghệ thuật tùy chọn và gợi ý thumbnail tối ưu hóa tỷ lệ nhấp chuột"
+      },
+      "download": {
+        "title": "Tải & Chuyển đổi tài nguyên",
+        "desc": "Kéo tệp video từ các nền tảng mạng xã hội, hỗ trợ tải hàng loạt với nhiều độ phân giải và chuyển đổi định dạng tệp thô"
+      },
+      "videoTranslation": {
+        "title": "Dịch thuật Video",
+        "desc": "Hỗ trợ công nghệ khớp khẩu hình cấp độ khuôn mặt (lip-sync), sao chép giọng nói (voice cloning) và xuất phụ đề cứng/mềm"
+      },
+      "platformAdapt": {
+        "title": "Tương thích hóa nền tảng",
+        "desc": "Tự động điều chỉnh độ dài văn bản mô tả, nhịp độ bài viết và định dạng tệp phù hợp với thuật toán của nền tảng đích"
+      },
+      "topicTag": {
+        "title": "Khuyến nghị Hashtag & Chủ đề",
+        "desc": "Đề xuất các chủ đề thịnh hành và thẻ hashtag có giá trị chuyển đổi cao dựa trên xu hướng thực tế và lịch sử tài khoản"
+      },
+      "seo": {
+        "title": "Tối ưu hóa SEO & Từ khóa",
+        "desc": "Cung cấp các đề xuất tối ưu hóa nội dung tìm kiếm và tăng khả năng hiển thị cho các bài viết mô tả sản phẩm"
+      },
+      "schedule": {
+        "title": "Lên lịch hẹn giờ đăng",
+        "desc": "Hỗ trợ thiết lập lịch đăng bài một lần, đăng định kỳ lặp lại và cấu hình múi giờ để tự động xuất bản"
+      },
+      "multiPlatform": {
+        "title": "Phân phối đa nền tảng",
+        "desc": "Cấu hình duy nhất một lần, hệ thống tự động đồng bộ và xuất bản nội dung đồng thời lên nhiều kênh mạng xã hội"
+      },
+      "smartTime": {
+        "title": "Gợi ý khung giờ thông minh",
+        "desc": "Đề xuất khung giờ đăng bài tối ưu dựa trên phân tích dữ liệu lịch sử tương tác nhằm tối đa hóa lượt tiếp cận"
+      },
+      "sse": {
+        "title": "Tác vụ dạng Streaming (SSE)",
+        "desc": "Truyền phát dữ liệu phản hồi theo thời gian thực giúp hiển thị kết quả tăng dần cuốn chiếu và hỗ trợ lệnh hủy tác vụ"
+      },
+      "taskManagement": {
+        "title": "Quản lý tác vụ hệ thống",
+        "desc": "Khởi tạo / dừng / xem / xóa các tác vụ, đánh giá xếp hạng và ghi nhận nhận xét; hỗ trợ nhân bản và chuyển tiếp tác vụ"
+      },
+      "workflow": {
+        "title": "Quy trình làm việc mở rộng",
+        "desc": "Hỗ trợ thiết lập các pipeline nhiều bước và các cấu hình xử lý hành động tùy chỉnh để chuỗi tự động hóa phức tạp"
+      },
+      "videoUnderstanding": {
+        "title": "Thấu hiểu nội dung Video",
+        "desc": "Tự động nhận diện sắc thái cảm xúc, nhận diện nhân vật và sự kiện để tự động tạo gắn thẻ tag và phân đoạn chương video"
+      },
+      "report": {
+        "title": "Báo cáo số liệu & Insights",
+        "desc": "Tự động xuất báo cáo hiệu suất phân phối bài viết và các gợi ý tăng trưởng phục vụ việc đánh giá và tối ưu hóa"
+      },
+      "commentAssistant": {
+        "title": "Trợ lý Bình luận & DM",
+        "desc": "Tự động tạo các gợi ý phản hồi bình luận thông minh và các mẫu tin nhắn trả lời hàng loạt nhằm tăng tỷ lệ tương tác giữ chân người dùng"
+      },
+      "audienceInsight": {
+        "title": "Thông tin chuyên sâu về Khán giả",
+        "desc": "Cung cấp hồ sơ chân dung khán giả tiềm năng và phân tích sở thích nội dung để định hướng xây dựng chủ đề mục tiêu"
+      }
+    }
+  },
+  "promptSpec": "Chi tiết cấu trúc Prompt",
+  "referenceAssets": "Tài liệu tham chiếu",
+  "filesCount": "{{count}} tệp",
+  "applyPromptBtn": "Áp dụng Prompt & Bắt đầu tạo",
+  "askAiForGuides": "Hỏi AI hướng dẫn",
+  "luxe3dTag": "Luxe 3D",
+  "everyPromptTitle": "Tất cả Prompt, ở cùng một nơi"
+}

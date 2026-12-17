@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "ブランド | 36Flow",
+    "description": "ブランドのアイデンティティ、トーンオブボイス、色、ビジュアルを管理し、AIがあらゆるチャンネルで一貫したコンテンツを作成できるようにします。",
+    "keywords": "ブランド, tone of voice, ブランドアイデンティティ, 36flow, ai マーケティング"
+  },
+  "header": {
+    "title": "ブランド管理",
+    "badge": "Brand Hub",
+    "subtitle": "ブランドアイデンティティを構築し、AIがあらゆるキャンペーンで一貫したトーン、色、メッセージを維持できるようにします。"
+  },
+  "actions": {
+
+    "edit": "編集",
+    "delete": "削除",
+    "setDefault": "デフォルトに設定",
+    "refresh": "更新"
+  },
+  "empty": {
+    "title": "ブランドがまだありません",
+    "desc": "最初のブランドを作成すると、AIがコンテンツで一貫したトーン、色、メッセージを使用します。",
+    "create": "最初のブランドを作成"},
+  "card": {
+    "default": "デフォルト",
+    "tagline": "タグライン",
+    "toneOfVoice": "トーンオブボイス",
+    "copyStyle": "コピースタイル",
+    "targetAudience": "ターゲット層",
+    "colors": "ブランドカラー",
+    "allowedWords": "使用可能な言葉",
+    "prohibitedWords": "禁止ワード",
+    "noData": "データがありません"
+  },
+  "modal": {
+    "createTitle": "ブランドを作成",
+    "editTitle": "ブランドを編集",
+    "nameLabel": "ブランド名",
+    "namePlaceholder": "例：Solifyn Cosmetics",
+    "taglineLabel": "タグライン / スローガン",
+    "taglinePlaceholder": "例：ベトナム人のためのスマートビューティー",
+    "descriptionLabel": "ブランド説明",
+    "descriptionPlaceholder": "ブランドの概要を記入してAIが文脈を理解できるようにします...",
+    "websiteUrlLabel": "ウェブサイト",
+    "websiteUrlPlaceholder": "https://myshop.com",
+    "logoUrlLabel": "ロゴURL",
+    "logoUrlPlaceholder": "https://cdn.example.com/logo.png",
+    "toneOfVoiceLabel": "トーンオブボイス",
+    "toneOfVoicePlaceholder": "例：親しみやすい、プロフェッショナル、高級感...",
+    "copyStyleLabel": "コピースタイル",
+    "copyStylePlaceholder": "例：簡潔、ストーリーテリング、技術的...",
+    "targetAudienceLabel": "ターゲット層",
+    "targetAudiencePlaceholder": "例：美容に関心のある25〜35歳の女性",
+    "colorsLabel": "ブランドカラー",
+    "colorsPlaceholder": "例：#8B5CF6, #06B6D4（Enterで追加）",
+    "allowedWordsLabel": "使用可能な言葉",
+    "allowedWordsPlaceholder": "例：自然、やさしい（Enterで追加）",
+    "prohibitedWordsLabel": "禁止ワード",
+    "prohibitedWordsPlaceholder": "例：安い、悪い、spam（Enterで追加）",
+    "brandDnaTitle": "ブランドDNA（任意）",
+    "dnaVisionLabel": "ビジョン",
+    "dnaMissionLabel": "ミッション",
+    "dnaPositioningLabel": "ポジショニング",
+    "dnaPersonalityLabel": "パーソナリティ",
+    "dnaValuesLabel": "コアバリュー",
+    "save": "ブランドを保存",
+    "cancel": "キャンセル",
+    "back": "戻る",
+    "next": "次へ",
+    "defaultToggle": "デフォルトブランドに設定"
+  },
+  "step": {
+    "identity": "アイデンティティ",
+    "identityDesc": "ブランド名、タグライン、ロゴ、ウェブサイト。",
+    "voice": "ボイス",
+    "voiceDesc": "トーンオブボイス、コピースタイル、ターゲット層。",
+    "vocabulary": "語彙",
+    "vocabularyDesc": "ブランドカラーと単語リスト。",
+    "dna": "DNA",
+    "dnaDesc": "ビジョン、ミッション、ポジショニング、パーソナリティ。"
+  },
+  "select": {
+    "label": "ブランド",
+    "placeholder": "ブランドを使用しない"},
+  "toast": {
+    "created": "ブランドを作成しました",
+    "updated": "ブランドを更新しました",
+    "deleted": "ブランドを削除しました",
+    "setDefault": "デフォルトに設定しました",
+    "nameRequired": "ブランド名を入力してください",
+    "error": "エラーが発生しました。もう一度お試しください"
+  }
+}

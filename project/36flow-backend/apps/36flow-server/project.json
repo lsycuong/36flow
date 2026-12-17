@@ -1,0 +1,81 @@
+{
+  "name": "36flow-server",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/36flow-server/src",
+  "projectType": "application",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/apps/36flow-server",
+        "tsConfig": "apps/36flow-server/tsconfig.app.json",
+        "packageJson": "apps/36flow-server/package.json",
+        "main": "apps/36flow-server/src/main.ts",
+        "assets": [
+          "apps/36flow-server/*.md",
+          "apps/36flow-server/src/views/**/*",
+          "apps/36flow-server/src/public/**/*"
+        ],
+        "generatePackageJson": true,
+        "clean": false
+      }
+    },
+    "prune-lockfile": {
+      "dependsOn": ["build"],
+      "cache": true,
+      "executor": "@nx/js:prune-lockfile",
+      "outputs": [
+        "{workspaceRoot}/dist/apps/36flow-server/package.json",
+        "{workspaceRoot}/dist/apps/36flow-server/pnpm-lock.yaml"
+      ],
+      "options": {
+        "buildTarget": "build"
+      }
+    },
+    "serve": {
+      "continuous": true,
+      "executor": "@nx/js:node",
+      "defaultConfiguration": "local",
+      "dependsOn": ["build"],
+      "options": {
+        "buildTarget": "36flow-server:build",
+        "runBuildTargetDependencies": false,
+        "inspect": false
+      },
+      "configurations": {
+        "local": {
+          "buildTarget": "36flow-server:build:development",
+          "args": [
+            "-c",
+            "{workspaceRoot}/apps/36flow-server/config/config.yaml"
+          ]
+        },
+        "dev": {
+          "buildTarget": "36flow-server:build:development",
+          "args": [
+            "-c",
+            "{workspaceRoot}/apps/36flow-server/config/dev.config.yaml"
+          ]
+        },
+        "prod": {
+          "buildTarget": "36flow-server:build:production",
+          "args": [
+            "-c",
+            "{workspaceRoot}/apps/36flow-server/config/prod.config.yaml"
+          ]
+        }
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "fix": true
+      }
+    },
+    "docker-context": {},
+    "docker-build": {}
+  }
+}

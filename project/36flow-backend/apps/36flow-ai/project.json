@@ -1,0 +1,84 @@
+{
+  "name": "36flow-ai",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/36flow-ai/src",
+  "projectType": "application",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/apps/36flow-ai",
+        "tsConfig": "apps/36flow-ai/tsconfig.app.json",
+        "packageJson": "apps/36flow-ai/package.json",
+        "main": "apps/36flow-ai/src/main.ts",
+        "assets": [
+          "apps/36flow-ai/*.md",
+          {
+            "glob": "**/*",
+            "input": "apps/36flow-ai/src/core/agent/skills",
+            "output": "src/core/agent/skills"
+          }
+        ],
+        "generatePackageJson": true,
+        "clean": false
+      }
+    },
+    "prune-lockfile": {
+      "dependsOn": ["build"],
+      "cache": true,
+      "executor": "@nx/js:prune-lockfile",
+      "outputs": [
+        "{workspaceRoot}/dist/apps/36flow-ai/package.json",
+        "{workspaceRoot}/dist/apps/36flow-ai/pnpm-lock.yaml"
+      ],
+      "options": {
+        "buildTarget": "build"
+      }
+    },
+    "serve": {
+      "continuous": true,
+      "executor": "@nx/js:node",
+      "defaultConfiguration": "local",
+      "dependsOn": ["build"],
+      "options": {
+        "buildTarget": "36flow-ai:build",
+        "runBuildTargetDependencies": false,
+        "inspect": false
+      },
+      "configurations": {
+        "local": {
+          "buildTarget": "36flow-ai:build:development",
+          "args": [
+            "-c",
+            "{workspaceRoot}/apps/36flow-ai/config/config.yaml"
+          ]
+        },
+        "dev": {
+          "buildTarget": "36flow-ai:build:development",
+          "args": [
+            "-c",
+            "{workspaceRoot}/apps/36flow-ai/config/dev.config.yaml"
+          ]
+        },
+        "prod": {
+          "buildTarget": "36flow-ai:build:production",
+          "args": [
+            "-c",
+            "{workspaceRoot}/apps/36flow-ai/config/prod.config.yaml"
+          ]
+        }
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "fix": true
+      }
+    },
+    "docker-context": {},
+    "docker-build": {}
+  }
+}

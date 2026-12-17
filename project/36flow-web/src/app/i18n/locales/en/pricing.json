@@ -1,0 +1,103 @@
+{
+  "title": "Credits & Service Pricing",
+  "subtitle": "Pay-as-you-go credit wallet with zero recurring monthly fees. Get up to 1,000 free social posts every month!",
+  "currentBalance": "Current Credit Balance:",
+  "creditsUnit": "Credits",
+  "monthlyPosts": "Monthly Posts:",
+  "free": "free",
+  "banner": {
+    "title": "Posting Policy & Account Perks",
+    "item1Title": "New Registered Accounts:",
+    "item1Desc": "Get 300 free social posts/month trial + 5,000 bonus Credits.",
+    "item2Title": "Unlock 1,000 posts/month:",
+    "item2Desc": "Deposit from 50,000 VND once to enjoy 1,000 free posts every month (resets on the 1st of each month).",
+    "item3Title": "Over 1,000 posts:",
+    "item3Desc": "Only 600 Credits/post."
+  },
+  "custom": {
+    "title": "Or Deposit Any Custom Amount",
+    "subtitle": "Bonus percentage will automatically apply based on your deposit tier",
+    "inputLabel": "Enter custom deposit amount (VND):",
+    "inputPlaceholder": "Enter amount (e.g. 600000, 1200000...)",
+    "quickSuggestions": "Quick suggestions:",
+    "summaryAmount": "Deposit Amount:",
+    "summaryBonus": "Bonus Tier:",
+    "summaryReceive": "Total Credits Received:",
+    "bonusBadge": "+{{percent}}% Bonus (+{{bonus}} cr)",
+    "noBonus": "Deposit from 100k to get % bonus",
+    "btnProceed": "Proceed to Deposit {{amount}} VND",
+    "minError": "Minimum deposit amount is 10,000 VND"
+  },
+  "packs": {
+    "title": "Choose Credit Top-up Package",
+    "subtitle": "Get up to +25% bonus credits on larger packs. Credits never expire.",
+    "bonusBadge": "+{{percent}}% Bonus",
+    "popular": "Most Popular",
+    "bestValue": "Best Value",
+    "vip": "Agency & VIP",
+    "btnSelect": "Top-up This Pack",
+    "pack50k": {
+      "name": "Starter Pack",
+      "price": "50,000 VND",
+      "credits": "50,000",
+      "bonusText": "Receive 50,000 Credits",
+      "desc": "Unlocks 1,000 free social posts/month quota immediately."
+    },
+    "pack100k": {
+      "name": "Standard Pack",
+      "price": "100,000 VND",
+      "credits": "105,000",
+      "bonusText": "+5,000 Bonus Credits (+5%)",
+      "desc": "Ideal for individual KOCs and content creators."
+    },
+    "pack200k": {
+      "name": "Popular Pack",
+      "price": "200,000 VND",
+      "credits": "220,000",
+      "bonusText": "+20,000 Bonus Credits (+10%)",
+      "desc": "The most popular choice for online store owners."
+    },
+    "pack500k": {
+      "name": "Growth Pack",
+      "price": "500,000 VND",
+      "credits": "575,000",
+      "bonusText": "+75,000 Bonus Credits (+15%)",
+      "desc": "Optimized cost for multi-channel sellers & marketing teams."
+    },
+    "pack1m": {
+      "name": "Pro Pack",
+      "price": "1,000,000 VND",
+      "credits": "1,200,000",
+      "bonusText": "+200,000 Bonus Credits (+20%)",
+      "desc": "Designed for creative studios and boutique agencies."
+    },
+    "pack2m": {
+      "name": "Enterprise Pack",
+      "price": "2,000,000 VND",
+      "credits": "2,500,000",
+      "bonusText": "+500,000 Bonus Credits (+25%)",
+      "desc": "Maximum benefits for e-commerce enterprises and MCNs."
+    }
+  },
+  "vietqr": {
+    "title": "Instant VietQR Top-up (ACB 24/7)",
+    "rate": "1 VND = 1 Credit",
+    "subtitle": "Scan the VietQR code using any mobile banking app. Credits will be automatically credited to your balance within 5 - 30 seconds.",
+    "balance": "Balance:",
+    "credits": "credits",
+    "scanPrompt": "Scan with any Mobile Banking App",
+    "btnBack": "← Back to select another package or amount",
+    "amountToPay": "Deposit Amount:",
+    "creditsWillReceive": "Credits to Receive:",
+    "bonusNote": "(Includes +{{percent}}% bonus)",
+    "bank": "Bank",
+    "bankName": "ACB (Asia Commercial Bank)",
+    "accountHolder": "Account Name",
+    "accountNumber": "Account Number",
+    "transferContent": "Transfer Memo (Required exactly):",
+    "copied": "Copied",
+    "copy": "Copy",
+    "copiedSuccess": "Copied {{field}}!",
+    "security": "Automated 24/7 bank transfer via VietQR Napas. Immediate support available."
+  }
+}

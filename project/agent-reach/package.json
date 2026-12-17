@@ -1,0 +1,14 @@
+{
+  "name": "agent-reach-web-ui",
+  "version": "1.0.0",
+  "description": "Web Dashboard for Agent Reach",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5"
+  }
+}

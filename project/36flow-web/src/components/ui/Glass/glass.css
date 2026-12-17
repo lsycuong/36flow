@@ -1,0 +1,402 @@
+/* ==================== OPTICAL GLASS PANEL COMPONENT (CHUẨN GỐC CHATINPUT / WAN VIDEO) ==================== */
+
+:where(.card-gradient-border-wrap) {
+    width: 100%;
+    height: 100%;
+}
+
+.card-gradient-border-wrap {
+    display: flex;
+    flex-direction: column;
+    border-radius: var(--card-radius, 24px);
+    border: 1px solid transparent;
+    background-image:
+        linear-gradient(transparent, transparent),
+        linear-gradient(337deg, rgba(255, 255, 255, 0.3) 5%, rgba(255, 255, 255, 0.04) 30%, rgba(255, 255, 255, 0.04) 70%, rgba(255, 255, 255, 0.3) 95%);
+    background-origin: border-box, border-box;
+    background-clip: content-box, border-box;
+    box-sizing: border-box;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(255, 255, 255, 0.03);
+    transition: box-shadow 0.25s ease;
+}
+
+/* 2. Viền Điểm Sáng Phản Quang (Quiet Luxury Optical Rim Light / Specular Highlights) */
+.border-glow {
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0.9;
+    padding: 1.5px;
+    position: absolute;
+    inset: -1px;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+    -webkit-mask-position: 0 0, 0 0;
+    -webkit-mask-size: auto, auto;
+    -webkit-mask-repeat: repeat, repeat;
+    -webkit-mask-clip: content-box, border-box;
+    -webkit-mask-origin: content-box, border-box;
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    z-index: 1;
+    transition: opacity 0.5s ease;
+}
+
+.chat-border-glow-blob {
+    background: radial-gradient(ellipse at center, #ffffff 0%, #e8eaef 6%, rgba(232, 234, 239, 0.75) 18%, rgba(232, 234, 239, 0.22) 38%, transparent 58%);
+    border-radius: 50%;
+    width: var(--border-glow-width, 320px);
+    height: var(--border-glow-height, 150px);
+    position: absolute;
+    pointer-events: none;
+}
+
+.chat-card-blob-1,
+#chat-card-blob-1 {
+    top: 4px;
+    left: 11px;
+    transform: translate(-50%, -50%);
+}
+
+.chat-card-blob-2,
+#chat-card-blob-2 {
+    bottom: 4px;
+    right: 11px;
+    transform: translate(50%, 50%);
+}
+
+/* 3. Container Thấu kính cách ly */
+.glass-panel-container {
+    isolation: isolate;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    border-radius: var(--card-radius, 24px);
+    overflow: visible;
+    background: transparent;
+}
+
+/* 4. Lớp Thấu kính Khúc xạ Kính Quang học (SVG Displacement Map) */
+.glass-panel-effect {
+    position: absolute;
+    z-index: -2;
+    inset: 0px;
+    border-radius: var(--card-radius, 24px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    opacity: 1;
+    transition: opacity 0.3s;
+    break-before: inherit;
+    backdrop-filter: var(--filter-id, url(#glass-filter--r1f-)) saturate(1);
+    -webkit-backdrop-filter: var(--filter-id, url(#glass-filter--r1f-)) saturate(1);
+}
+
+/* 5. Lớp Background Tint gốc của Wan Video */
+.glass-panel-background-tint {
+    position: absolute;
+    inset: 0px;
+    z-index: 0;
+    border-radius: var(--card-radius, 24px);
+    background: radial-gradient(50% 50%, rgba(19, 19, 20, 0.64) 0%, rgba(19, 19, 20, 0.56) 100%);
+    pointer-events: none;
+}
+
+/* 6. Lớp Chrome Blur tăng cường quang sai viền */
+.glass-panel-chrome-blur {
+    position: absolute;
+    z-index: -1;
+    inset: 0px;
+    border-radius: var(--card-radius, 24px);
+    pointer-events: none;
+    backdrop-filter: blur(2px) saturate(1.15);
+    -webkit-backdrop-filter: blur(2px) saturate(1.15);
+}
+
+/* 7. Hộp nội dung với Inset Shadow quang học nguyên bản */
+.glass-panel-box {
+    box-sizing: border-box;
+    border-radius: var(--card-radius, 24px);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 1;
+    background: transparent;
+    box-shadow: rgba(255, 255, 255, 0.08) 0px 0px 10px 0px inset;
+    width: 100%;
+    height: 100%;
+    flex: 1 1 auto;
+}
+
+/* ==================== NAVSECTION LIGHT MODE SCOPED OVERRIDES ==================== */
+:root:not(.dark) .nav-section-glass,
+html:not(.dark) .nav-section-glass {
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    background-image:
+        linear-gradient(transparent, transparent),
+        linear-gradient(135deg, rgba(0, 0, 0, 0.192) 0%, rgba(0, 0, 0, 0.082) 40%, rgba(0, 0, 0, 0.03) 60%, rgba(0, 0, 0, 0.171) 100%);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.089), 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+:root:not(.dark) .nav-section-glass .glass-panel-background-tint,
+html:not(.dark) .nav-section-glass .glass-panel-background-tint {
+    background: radial-gradient(50% 50%, rgba(248, 249, 251, 0.95) 0%, rgba(236, 238, 243, 0.92) 100%);
+}
+
+:root:not(.dark) .nav-section-glass.nav-section-glass-active,
+html:not(.dark) .nav-section-glass.nav-section-glass-active {
+    border-color: rgba(0, 0, 0, 0.247);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.144);
+}
+
+:root:not(.dark) .nav-section-glass.nav-section-glass-active .glass-panel-background-tint,
+html:not(.dark) .nav-section-glass.nav-section-glass-active .glass-panel-background-tint {
+    background: radial-gradient(50% 50%, rgba(245, 246, 249, 0.98) 0%, rgba(230, 233, 239, 0.96) 100%);
+}
+
+:root:not(.dark) .nav-section-glass.nav-section-glass-hover:not(.nav-section-glass-active) .glass-panel-background-tint,
+html:not(.dark) .nav-section-glass.nav-section-glass-hover:not(.nav-section-glass-active) .glass-panel-background-tint {
+    background: radial-gradient(50% 50%, rgba(246, 247, 250, 0.88) 0%, rgba(233, 235, 241, 0.82) 100%);
+}
+
+:root:not(.dark) .nav-section-glass .glass-panel-box,
+html:not(.dark) .nav-section-glass .glass-panel-box {
+    box-shadow: rgba(255, 255, 255, 0.95) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.03) 0px 0px 6px 0px inset;
+}
+
+/* ==================== GENERAL GLASS LIGHT MODE STYLES ==================== */
+:root:not(.dark) .card-gradient-border-wrap:not(.force-dark),
+html:not(.dark) .card-gradient-border-wrap:not(.force-dark) {
+    border: 1px solid rgba(0, 0, 0, 0.09);
+    background-image:
+        linear-gradient(transparent, transparent),
+        linear-gradient(135deg, rgba(0, 0, 0, 0.12) 0%, rgba(0, 0, 0, 0.04) 40%, rgba(0, 0, 0, 0.02) 60%, rgba(0, 0, 0, 0.10) 100%);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+:root:not(.dark) .card-gradient-border-wrap:not(.force-dark) .glass-panel-background-tint,
+html:not(.dark) .card-gradient-border-wrap:not(.force-dark) .glass-panel-background-tint {
+    background: radial-gradient(50% 50%, rgba(255, 255, 255, 0.96) 0%, rgba(246, 247, 250, 0.92) 100%);
+}
+
+:root:not(.dark) .card-gradient-border-wrap:not(.force-dark) .glass-panel-box,
+html:not(.dark) .card-gradient-border-wrap:not(.force-dark) .glass-panel-box {
+    box-shadow: rgba(255, 255, 255, 0.95) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.03) 0px 0px 8px 0px inset;
+}
+
+:root:not(.dark) .card-gradient-border-wrap:not(.force-dark) .chat-border-glow-blob {
+    background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.12) 0%, rgba(0, 0, 0, 0.06) 18%, transparent 58%);
+}
+
+/* ==================== SINGLE-LINE PLACEHOLDER TRUNCATION ==================== */
+textarea.chat-input-textarea::placeholder {
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    display: block !important;
+}
+
+textarea.chat-input-textarea:focus,
+textarea.chat-input-textarea:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    background: transparent !important;
+}
+
+/* ==================== CHAT INPUT CARD LIGHT MODE: CRISP ZINC ==================== */
+:root:not(.dark) #chat-input-card .card-gradient-border-wrap,
+html:not(.dark) #chat-input-card .card-gradient-border-wrap {
+    border: 1px solid #d4d4d8 !important;
+    background-color: #ffffff !important;
+    background-image: none !important;
+    background-origin: padding-box !important;
+    background-clip: border-box !important;
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    filter: none !important;
+}
+
+:root:not(.dark) #chat-input-card .card-gradient-border-wrap:focus-within,
+html:not(.dark) #chat-input-card .card-gradient-border-wrap:focus-within {
+    border-color: #d4d4d8 !important;
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    outline: none !important;
+}
+
+:root:not(.dark) #chat-input-card .glass-panel-box,
+html:not(.dark) #chat-input-card .glass-panel-box {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    filter: none !important;
+}
+
+:root:not(.dark) #chat-input-card .glass-panel-container,
+html:not(.dark) #chat-input-card .glass-panel-container {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    isolation: auto !important;
+}
+
+:root:not(.dark) #chat-input-card .glass-panel,
+html:not(.dark) #chat-input-card .glass-panel {
+    background-color: #ffffff !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    filter: none !important;
+    box-shadow: none !important;
+}
+
+:root:not(.dark) #chat-input-card .glass-panel-effect,
+html:not(.dark) #chat-input-card .glass-panel-effect {
+    display: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    filter: none !important;
+}
+
+:root:not(.dark) #chat-input-card .glass-panel-chrome-blur,
+html:not(.dark) #chat-input-card .glass-panel-chrome-blur {
+    display: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    filter: none !important;
+}
+
+:root:not(.dark) #chat-input-card .glass-panel-background-tint,
+html:not(.dark) #chat-input-card .glass-panel-background-tint {
+    background: #ffffff !important;
+    box-shadow: none !important;
+}
+
+:root:not(.dark) #chat-input-card .border-glow,
+html:not(.dark) #chat-input-card .border-glow {
+    display: none !important;
+}
+
+/* ==================== MOBILE / TABLET LIGHTWEIGHT GLASS-CARD ==================== */
+.glass-card {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+        inset 0 0 0px 0px rgba(255, 255, 255, 0);
+    position: relative;
+    overflow: hidden;
+}
+
+.glass-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.8),
+        transparent
+    );
+}
+
+.glass-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 100%;
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.8),
+        transparent,
+        rgba(255, 255, 255, 0.3)
+    );
+}
+
+.dark .glass-card {
+    background: rgba(24, 24, 27, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.15),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.dark .glass-card::before {
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.3),
+        transparent
+    );
+}
+
+.dark .glass-card::after {
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.3),
+        transparent,
+        rgba(255, 255, 255, 0.1)
+    );
+}
+
+/* ==================== AUTONOMOUS GROWTH ENGINE: NO SHADOWS IN LIGHT MODE ==================== */
+:root:not(.dark) #autonomous-growth-engine .card-gradient-border-wrap,
+html:not(.dark) #autonomous-growth-engine .card-gradient-border-wrap {
+    border: 1px solid #d4d4d8 !important;
+    background-image: none !important;
+    background-color: rgba(255, 255, 255, 0.9) !important;
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    filter: none !important;
+}
+
+:root:not(.dark) #autonomous-growth-engine .glass-panel-box,
+html:not(.dark) #autonomous-growth-engine .glass-panel-box,
+:root:not(.dark) #autonomous-growth-engine .glass-panel-container,
+html:not(.dark) #autonomous-growth-engine .glass-panel-container,
+:root:not(.dark) #autonomous-growth-engine .glass-panel-background-tint,
+html:not(.dark) #autonomous-growth-engine .glass-panel-background-tint {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    filter: none !important;
+}
+
+:root:not(.dark) #autonomous-growth-engine .glass-card,
+html:not(.dark) #autonomous-growth-engine .glass-card,
+:root:not(.dark) .glass-card {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    filter: none !important;
+    border: 1px solid #d4d4d8 !important;
+    background: rgba(255, 255, 255, 0.9) !important;
+}
+
+:root:not(.dark) #autonomous-growth-engine .glass-card::before,
+html:not(.dark) #autonomous-growth-engine .glass-card::before,
+:root:not(.dark) #autonomous-growth-engine .glass-card::after,
+html:not(.dark) #autonomous-growth-engine .glass-card::after,
+:root:not(.dark) .glass-card::before,
+html:not(.dark) .glass-card::before,
+:root:not(.dark) .glass-card::after,
+html:not(.dark) .glass-card::after {
+    display: none !important;
+}
+
+:root:not(.dark) #autonomous-growth-engine .border-glow,
+html:not(.dark) #autonomous-growth-engine .border-glow {
+    display: none !important;
+}

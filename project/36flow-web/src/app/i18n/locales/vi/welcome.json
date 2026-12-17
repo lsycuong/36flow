@@ -1,0 +1,184 @@
+{
+  "common": {
+    "previous": "Trước",
+    "next": "Tiếp theo"
+  },
+  "seo": {
+    "title": "Nền tảng mạng xã hội & Sáng tạo nội dung ứng dụng AI",
+    "description": "36Flow AI cung cấp dịch vụ khởi tạo video bằng AI tiện lợi nhất, hỗ trợ thúc đẩy lưu lượng truy cập cho các cửa hàng ngoại tuyến, đồng thời cung cấp giải pháp lưu trữ tài khoản mạng xã hội để đăng tải nội dung và tương tác bình luận tự động.",
+    "keywords": "tạo video bằng AI, quản lý mạng xã hội, đăng bài đa nền tảng, tiếp thị AI, sáng tạo nội dung, tự động hóa mạng xã hội, 36Flow AI, quảng bá thương hiệu, xuất bản một cú nhấp"
+  },
+  "navbar": {
+    "pricing": "Bảng giá",
+    "docs": "Tài liệu",
+    "brandPromotion": "Sản phẩm",
+    "aiSocial": "Đăng tải bằng AI",
+    "login": "Đăng nhập",
+    "getDemo": "Trải nghiệm miễn phí"
+  },
+  "hero": {
+    "badge": "Tăng trưởng nhà hàng bằng AI",
+    "title": "Hệ thống vận hành tăng trưởng AI cho hộ kinh doanh cá thể",
+    "subtitle": "Với 36Flow AI, bạn có thể dễ dàng thúc đẩy lưu lượng khách hàng đến với các cửa hàng ngoại tuyến của mình. 36Flow AI cung cấp dịch vụ khởi tạo video bằng AI tiện lợi nhất. Bạn cũng có thể ủy quyền lưu trữ các tài khoản mạng xã hội trên 36Flow AI để chúng tôi hỗ trợ bạn đăng tải nội dung và quản lý tương tác bình luận.",
+    "placeholder": "Tìm kiếm nhà hàng của bạn",
+    "cta": "Kích hoạt AI Agent của tôi",
+    "selectFirst": "Vui lòng chọn một nhà hàng trước",
+    "tags": {
+      "aiVideo": "Khởi tạo Video bằng AI",
+      "socialMedia": "Ủy quyền lưu trữ Mạng xã hội"
+    },
+    "error": {
+      "draftFailed": "Khởi tạo bài viết nháp thất bại, vui lòng thử lại"
+    }
+  },
+  "owners": {
+    "title": "Được tin dùng bởi hàng ngàn chủ doanh nghiệp",
+    "subtitle": "Đồng hành cùng Owner giúp bạn có nhiều lưu lượng truy cập hơn, doanh số cao hơn và tỷ lệ giữ chân khách hàng quay lại tốt hơn"
+  },
+  "features": {
+    "title": "Đồng hành cùng Owner giúp bạn có nhiều lưu lượng truy cập hơn, doanh số cao hơn và tỷ lệ giữ chân khách hàng quay lại tốt hơn",
+    "onlineOrdering": {
+      "title": "Đặt hàng trực tuyến",
+      "description": "Hệ thống đặt hàng không tính phí hoa hồng, giúp tối ưu hóa lợi nhuận thực tế vào túi bạn"
+    },
+    "mobileApp": {
+      "title": "Ứng dụng Di động",
+      "description": "Ứng dụng mang dấu ấn thương hiệu riêng của bạn, tích hợp sẵn hệ thống quà tặng tích điểm thành viên thân thiết"
+    },
+    "marketing": {
+      "title": "Chiến dịch Tiếp thị",
+      "description": "Các chiến dịch marketing tự động hóa giúp thúc đẩy khách hàng phát sinh đơn hàng lặp lại"
+    }
+  },
+  "reviews": {
+    "title": "Khách hàng nói gì về chúng tôi",
+    "subtitle": "Tham gia cùng hàng ngàn nhà khởi nghiệp cá thể đã đặt trọn niềm tin vào 36Flow AI",
+    "viewOnGithub": "Xem trên GitHub",
+    "review1": {
+      "content": "Cuối cùng cũng có một công cụ mã nguồn mở xử lý được bài toán đăng bài đa nền tảng! Một cú nhấp chuột đưa bài lên đồng thời cả Douyin, TikTok, YouTube - tiết kiệm cho tôi hàng giờ đồng hồ mỗi tuần."
+    },
+    "review2": {
+      "content": "Là một nhà khởi nghiệp cá thể, 36Flow AI chính là công cụ thay đổi cuộc chơi. AI tự tạo nội dung, tự đăng tải, thậm chí xử lý luôn cả phần bình luận. Giờ đây các kênh mạng xã hội của tôi tự vận hành trơn tru."
+    },
+    "review3": {
+      "content": "Tính năng AI Agent thật sự kinh ngạc. Nó tự viết, tự tối ưu hóa và đăng nội dung tự động. Chi phí sản xuất nội dung của tôi đã giảm tới 90%."
+    },
+    "review4": {
+      "content": "Điểm tuyệt vời nhất? Đó là mã nguồn mở. Tôi có thể tùy chỉnh sâu cho phù hợp với nhận diện thương hiệu của mình. Hỗ trợ đầy đủ các nền tảng lớn — cả nội địa lẫn quốc tế."
+    },
+    "review5": {
+      "content": "Mô hình tính phí dựa trên lượt xem (Pay-per-view) rất hợp lý. Chỉ trả tiền cho kết quả thực tế, chứ không chỉ cho việc tạo nội dung thuần túy. Minh bạch và công bằng."
+    },
+    "review6": {
+      "content": "Tôi rất thích việc tích hợp các công cụ MCP. Từ biên tập video, dịch thuật cho đến xuất bản — tất cả đều được vận hành bằng AI. Quá hoàn hảo cho mô hình doanh nghiệp một thành viên."
+    },
+    "review7": {
+      "content": "Tính năng Quét mã đăng bài đã biến chính khách hàng của tôi thành các đại sứ thương hiệu. Họ rất thích chia sẻ và tôi thì nhận được lưu lượng marketing hoàn toàn miễn phí!"
+    },
+    "review8": {
+      "content": "Tự động phản hồi bình luận giúp tôi tiết kiệm được rất nhiều thời gian. AI sẽ xử lý các câu hỏi cơ bản, trong khi tôi có thể tập trung hoàn toàn vào việc phát triển kinh doanh."
+    },
+    "review9": {
+      "content": "Hỗ trợ tới hơn 14 nền tảng! Từ TikTok cho đến WeChat, mọi thứ đều đồng bộ tự động. Một giải pháp một điểm dừng đúng nghĩa."
+    }
+  },
+  "tech": {
+    "title": "Video nhà hàng khởi tạo bằng AI",
+    "subtitle": "Quét mã & Đăng tải, giảm thiểu hơn 90% chi phí cho mỗi bài viết",
+    "description": "Nội dung chất lượng được khởi tạo tự động biến mỗi lượt check-in của khách hàng thành độ hiển thị lan tỏa trên mạng xã hội",
+    "playVideo": "Phát Video",
+    "video1": {
+      "title": "Vlog Check-in Blacklock"
+    },
+    "video2": {
+      "title": "Khám phá nhà hàng"
+    },
+    "video3": {
+      "title": "Nhà hàng Anh Quốc The Shed"
+    }
+  },
+  "testimonials": {
+    "title": "Lắng nghe chia sẻ từ những chủ nhà hàng như bạn",
+    "watchVideo": "Xem video"
+  },
+  "beliefs": {
+    "title": "Tại sao nên chọn 36Flow AI",
+    "subtitle": "Được xây dựng chuyên biệt cho hộ kinh doanh cá thể và doanh nghiệp nhỏ",
+    "belief1": {
+      "title": "Thiết kế tối ưu cho Hộ kinh doanh cá thể",
+      "description": "Tính năng tinh gọn, thao tác đơn giản, tập trung vào kết quả thực tế. Bạn không cần thuê một đội ngũ cồng kềnh hay lãng phí ngân sách vào các hoạt động quảng cáo kém hiệu quả."
+    },
+    "belief2": {
+      "title": "Quản lý bằng AI toàn quy trình",
+      "description": "Lên kế hoạch, sáng tạo, tối ưu hóa, đăng tải và tương tác bình luận — tất cả đều được tự động hóa. AI sẽ xử lý các tác vụ lặp đi lặp lại để bạn rảnh tay tập trung vào kinh doanh."
+    },
+    "belief4": {
+      "title": "Dùng bao nhiêu trả bấy nhiêu, Giá cả minh bạch",
+      "description": "Không cần đăng ký gói định kỳ bắt buộc, không chi phí ẩn. Chỉ trả tiền cho những gì bạn thực sự sử dụng, credit có thời hạn tới 12 tháng, định giá bám sát chi phí gốc — cam kết không đội giá nâng sập."
+    }
+  },
+  "guides": {
+    "title": "Tính năng cốt lõi",
+    "subtitle": "Ba năng lực mạnh mẽ thúc đẩy sự tăng trưởng thương hiệu của bạn",
+    "viewDocs": "Xem tài liệu hướng dẫn",
+    "learnMore": "Tìm hiểu thêm",
+    "feature1": {
+      "title": "Tiếp thị Check-in Ngoại tuyến",
+      "subtitle": "Quét mã để phát hành nội dung chất lượng cao",
+      "description": "Khách hàng quét mã, AI tự động tạo nội dung chuyên nghiệp. Giảm hơn 90% chi phí cho mỗi bài đăng, biến chính khách hàng thành đại sứ thương hiệu của bạn."
+    },
+    "feature2": {
+      "title": "Giao dịch bản quyền nội dung",
+      "subtitle": "Trả tiền theo kết quả, quyết toán theo lượt xem",
+      "description": "Thu mua hoặc ủy thác nội dung từ các nhà sáng tạo, chi trả dựa trên lượt xem thực tế. Ví dụ: $1 cho mỗi 1.000 lượt xem."
+    },
+    "feature3": {
+      "title": "Quản lý mạng xã hội bằng AI",
+      "subtitle": "Một nội dung, tự động đăng tải đa nền tảng",
+      "description": "Hỗ trợ hơn 14 nền tảng mạng xã hội lớn, tự động tương tác phản hồi bình luận, tích hợp sâu với các mô hình AI hàng đầu thế giới."
+    }
+  },
+  "experience": {
+    "title": "Với 36Flow AI, Bạn có nhiều Lưu lượng hơn, Doanh số cao hơn, Khách hàng đông hơn",
+    "subtitle": "Từ tiếp thị ngoại tuyến đến đăng tải đa nền tảng, hãy để AI đảm nhận những phần việc nặng nhọc nhất",
+    "tab1": {
+      "title": "Tiếp thị Check-in Ngoại tuyến",
+      "subtitle": "Quét mã để đăng bài",
+      "description": "Người dùng quét mã QR quảng dịch chiến dịch của bạn, AI sẽ tự động tạo nội dung chuyên nghiệp (video, hình ảnh, văn bản) được tối ưu hóa cấu trúc thuật toán và xuất bản tự động."
+    },
+    "tab2": {
+      "title": "Phát hành đa nền tảng",
+      "subtitle": "Một nội dung, Phân phối mọi nền tảng",
+      "description": "Đăng bài một lần, hiển thị ở khắp mọi nơi. Hỗ trợ đầy đủ tất cả các nền tảng sau đây:"
+    },
+    "tab3": {
+      "title": "Khởi tạo Video bằng AI",
+      "subtitle": "Quy trình làm việc AI toàn diện",
+      "description": "Từ khâu lập ý tưởng, khởi tạo cho đến tối ưu hóa hậu kỳ, hãy để AI quản lý toàn bộ quy trình sản xuất nội dung với các mô hình hàng đầu như Claude, Veo và Sora."
+    },
+    "tab4": {
+      "title": "Tự động tương tác giữ chân",
+      "subtitle": "Vận hành bởi sức mạnh của Tiện ích mở rộng",
+      "description": "Tiện ích mở rộng trình duyệt mạnh mẽ của chúng tôi giúp tự động hóa các hoạt động tương tác mạng xã hội trên bất kỳ nền tảng nào. Tự động thích, bình luận, theo dõi và kết nối với khán giả — tiết kiệm hàng giờ thao tác thủ công mỗi ngày."
+    }
+  },
+  "footer": {
+    "ctaTitle": "Bắt đầu ngay — Nhận ngay 100 Free Credits khi đăng ký tài khoản!",
+    "startTrial": "Bắt đầu ngay",
+    "resources": "Tài nguyên",
+    "account": "Tài khoản",
+    "legal": "Pháp lý",
+    "docs": "Tài liệu hướng dẫn",
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "privacy": "Chính sách bảo mật",
+    "terms": "Điều khoản dịch vụ",
+    "dataProtection": "Thỏa thuận bảo vệ dữ liệu",
+    "dataDeletion": "Yêu cầu xóa dữ liệu",
+    "pluginGuide": "Hướng dẫn Tiện ích mở rộng",
+    "extensionPrivacy": "Chính sách bảo mật Tiện ích",
+    "contact": "Liên hệ với chúng tôi",
+    "supportedPlatforms": "Nền tảng hỗ trợ",
+    "copyright": "© 2026 Bản quyền thuộc về 36Flow AI. Bảo lưu mọi quyền."
+  }
+}

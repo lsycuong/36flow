@@ -1,0 +1,27 @@
+{
+  "name": "36flow-ai-shared",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/36flow-ai-shared/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/36flow-ai-shared",
+        "tsConfig": "libs/36flow-ai-shared/tsconfig.lib.json",
+        "packageJson": "libs/36flow-ai-shared/package.json",
+        "main": "libs/36flow-ai-shared/src/index.ts",
+        "assets": ["libs/36flow-ai-shared/*.md"]
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "fix": true
+      }
+    }
+  }
+}

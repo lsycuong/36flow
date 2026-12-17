@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Thương hiệu | 36Flow",
+    "description": "Quản lý nhận diện thương hiệu, tone of voice, màu sắc và hình ảnh để AI tạo nội dung nhất quán trên mọi kênh.",
+    "keywords": "thương hiệu, brand, tone of voice, nhận diện thương hiệu, 36flow, ai marketing"
+  },
+  "header": {
+    "title": "Quản Lý Thương Hiệu",
+    "badge": "Brand Hub",
+    "subtitle": "Xây dựng bộ nhận diện thương hiệu để AI giữ nhất quán giọng văn, màu sắc và thông điệp trên mọi chiến dịch."
+  },
+  "actions": {
+    "create": "Tạo thương hiệu mới",
+    "edit": "Chỉnh sửa",
+    "delete": "Xóa",
+    "setDefault": "Đặt mặc định",
+    "refresh": "Làm mới"
+  },
+  "empty": {
+    "title": "Chưa có thương hiệu nào",
+    "desc": "Tạo thương hiệu đầu tiên để AI sử dụng giọng văn, màu sắc và thông điệp nhất quán trong nội dung của bạn.",
+    "create": "Tạo thương hiệu đầu tiên"},
+  "card": {
+    "default": "Mặc định",
+    "tagline": "Tagline",
+    "toneOfVoice": "Tone of Voice",
+    "copyStyle": "Phong cách viết",
+    "targetAudience": "Đối tượng mục tiêu",
+    "colors": "Màu sắc thương hiệu",
+    "allowedWords": "Từ được dùng",
+    "prohibitedWords": "Từ cấm",
+    "noData": "Chưa có dữ liệu"
+  },
+  "modal": {
+    "createTitle": "Tạo Thương Hiệu",
+    "editTitle": "Chỉnh sửa Thương Hiệu",
+    "nameLabel": "Tên thương hiệu",
+    "namePlaceholder": "VD: Solifyn Cosmetics",
+    "taglineLabel": "Tagline / Slogan",
+    "taglinePlaceholder": "VD: Làm đẹp thông minh cho người Việt",
+    "descriptionLabel": "Mô tả thương hiệu",
+    "descriptionPlaceholder": "Mô tả ngắn về thương hiệu để AI hiểu ngữ cảnh...",
+    "websiteUrlLabel": "Website",
+    "websiteUrlPlaceholder": "https://myshop.com",
+    "logoUrlLabel": "Logo URL",
+    "logoUrlPlaceholder": "https://cdn.example.com/logo.png",
+    "toneOfVoiceLabel": "Tone of Voice",
+    "toneOfVoicePlaceholder": "VD: thân thiện, chuyên nghiệp, sang trọng...",
+    "copyStyleLabel": "Phong cách viết",
+    "copyStylePlaceholder": "VD: ngắn gọn súc tích, kể chuyện, kỹ thuật...",
+    "targetAudienceLabel": "Đối tượng mục tiêu",
+    "targetAudiencePlaceholder": "VD: phụ nữ 25-35 tuổi quan tâm làm đẹp",
+    "colorsLabel": "Màu sắc thương hiệu",
+    "colorsPlaceholder": "VD: #8B5CF6, #06B6D4 (Enter để thêm)",
+    "allowedWordsLabel": "Từ được dùng",
+    "allowedWordsPlaceholder": "VD: tự nhiên, lành tính (Enter để thêm)",
+    "prohibitedWordsLabel": "Từ cấm",
+    "prohibitedWordsPlaceholder": "VD: rẻ, xấu, spam (Enter để thêm)",
+    "brandDnaTitle": "Brand DNA (Tùy chọn)",
+    "dnaVisionLabel": "Tầm nhìn",
+    "dnaMissionLabel": "Sứ mệnh",
+    "dnaPositioningLabel": "Định vị",
+    "dnaPersonalityLabel": "Cá tính",
+    "dnaValuesLabel": "Giá trị cốt lõi",
+    "save": "Lưu Thương Hiệu",
+    "cancel": "Hủy",
+    "back": "Quay lại",
+    "next": "Tiếp theo",
+    "defaultToggle": "Đặt làm thương hiệu mặc định"
+  },
+  "step": {
+    "identity": "Định danh",
+    "identityDesc": "Tên thương hiệu, tagline, logo và website.",
+    "voice": "Giọng văn",
+    "voiceDesc": "Tone of voice, phong cách viết và đối tượng mục tiêu.",
+    "vocabulary": "Từ vựng",
+    "vocabularyDesc": "Màu sắc thương hiệu và danh sách từ.",
+    "dna": "DNA",
+    "dnaDesc": "Tầm nhìn, sứ mệnh, định vị và cá tính."
+  },
+  "select": {
+    "label": "Thương hiệu",
+    "placeholder": "Không dùng thương hiệu",
+    "createNewBrand": "+ Thêm thương hiệu mới"
+  },
+  "toast": {
+    "created": "Đã tạo thương hiệu thành công",
+    "updated": "Đã cập nhật thương hiệu",
+    "deleted": "Đã xóa thương hiệu",
+    "setDefault": "Đã đặt thương hiệu mặc định",
+    "nameRequired": "Vui lòng nhập tên thương hiệu",
+    "error": "Có lỗi xảy ra, vui lòng thử lại"
+  }
+}

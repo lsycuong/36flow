@@ -1,0 +1,835 @@
+{
+  "dropToUpload": "Kéo thả vào đây để tải lên",
+  "announcement": {
+    "text": "36Flow sử dụng Agent để đáp ứng toàn bộ nhu cầu nội dung của bạn. Quá trình thực thi sẽ gọi nhiều công cụ và có thể mất một khoảng thời gian. Bạn có thể thoát ra bất cứ lúc nào và kiểm tra tiến độ tác vụ sau."
+  },
+  "releaseBanner": {
+    "tag": "Phiên bản v0.8.0",
+    "text": "Xây dựng và mở rộng quy trình làm việc AI với các Plugin và Chợ ứng dụng (Marketplace) đang phát triển mạnh mẽ."
+  },
+  "header": {
+    "logo": "36Flow",
+    "nav": {
+      "home": "Trang chủ",
+      "marketplace": "Chợ ứng dụng",
+      "pricing": "Bảng giá",
+      "status": "Trạng thái hệ thống",
+      "docs": "Tài liệu",
+      "blog": "Blog",
+      "download": "Tải xuống",
+      "brand": "Thương hiệu",
+      "resources": "Tài nguyên"
+    },
+    "getStarted": "Bắt đầu ngay"
+  },
+  "hero": {
+    "stars": "105.2k",
+    "starsText": "stars trên",
+    "github": "GitHub",
+    "title": "AI Agent Tiếp thị Nội dung\nXuất sắc nhất",
+    "subtitle": "Từ hôm nay, việc quản lý mạng xã hội bằng AI trở nên dễ dàng hơn bao giờ hết. 36Flow cung cấp giải pháp toàn diện từ khơi nguồn cảm hứng, sáng tạo nội dung, phân phối đa kênh cho đến quản lý tương tác, đưa công nghệ AI đến ngay trong tầm tay bạn.",
+    "getStarted": "Bắt đầu ngay",
+    "useMobilePhone": "Sử dụng trên điện thoại"
+  },
+  "seo": {
+    "title": "36Flow - AI Agent Tự Động Nuôi Kênh, Làm Video Ngắn & Đăng Bài Và Tăng Tương Tác Đa Nền Tảng",
+    "description": "AI Agent giúp bạn nuôi kênh hàng loạt và đăng bài đa nền tảng: Lên lịch đăng bài nhiều tháng, tự viết bài thu hút, tự tạo video ngắn bắt trend và đăng đồng loạt lên TikTok, Facebook, YouTube, Instagram, trực kênh và tăng tương tác, chỉ với 1 câu lệnh.",
+    "keywords": "AI Agent nuôi kênh tự động, AI Agent làm video ngắn, đăng bài đa kênh, tăng tương tác đa nền tảng, tự động đăng bài facebook tiktok, viết bài bán hàng AI, AI marketing cho người mới, quản lý fanpage tự động, 36Flow"
+  },
+  "agentGenerator": {
+    "title": "Tôi có thể giúp gì cho bạn?",
+    "subtitle": "Điều phối tầm ảnh hưởng. Tăng trưởng không giới hạn.",
+    "description": "AI agent tự hành phủ sóng đa nền tảng, kiến tạo tăng trưởng 24/7."
+  },
+  "aiGeneration": {
+    "inputPlaceholder": "Nhập ý tưởng nội dung của bạn, AI sẽ khởi tạo một tác phẩm hoàn chỉnh...",
+    "generateButton": "Bắt đầu sáng tạo",
+    "generating": "Đang sáng tạo...",
+    "emptyPromptAlert": "Vui lòng nhập prompt để khởi tạo nội dung",
+    "createTaskFailed": "Khởi tạo tác vụ thất bại",
+    "uploadSuccess": "Tải lên hình ảnh thành công",
+    "uploadFailed": "Tải lên hình ảnh thất bại, vui lòng thử lại",
+    "taskCreatedSuccess": "Tạo tác vụ thành công",
+    "thinking": "AI đang suy nghĩ...",
+    "topicPrefix": "Chủ đề sáng tạo: ",
+    "generatedTitlePrefix": "Tiêu đề đã tạo: ",
+    "descriptionPrefix": "📄 ",
+    "failedReasonPrefix": "Lý do thất bại: ",
+    "taskTimeout": "Tác vụ quá thời gian quy định, vui lòng thử lại sau",
+    "status": {
+      "thinking": "AI đang suy nghĩ...",
+      "waiting": "Đang chờ...",
+      "generatingContent": "Đang tạo nội dung",
+      "generatingImage": "Đang tạo hình ảnh",
+      "generatingVideo": "Đang tạo video",
+      "generatingText": "Đang tạo văn bản",
+      "completed": "Đã hoàn thành!",
+      "failed": "Thất bại",
+      "cancelled": "Đã hủy"
+    },
+    "channelAuthRequired": "Vui lòng thêm và ủy quyền kênh trước",
+    "channelAuthExpired": "Ủy quyền kênh đã hết hạn, vui lòng xác thực lại",
+    "channelNotSupported": "Nền tảng này không hỗ trợ phương thức đăng tải trực tiếp",
+    "taskStopped": "Đã dừng tiến trình khởi tạo",
+    "stopTaskFailed": "Dừng tác vụ thất bại",
+    "newConversation": "Đã bắt đầu cuộc hội thoại mới",
+    "generatingWarning": "Tiến trình khởi tạo đang chạy, vui lòng dừng tác vụ hiện tại trước",
+    "conversationId": "ID cuộc hội thoại",
+    "startNewConversation": "Bắt đầu cuộc hội thoại mới",
+    "currentCost": "Chi phí hiện tại",
+    "aiGenerationProcess": "Tiến trình khởi tạo bằng AI",
+    "waitingAiResponse": "Đang chờ phản hồi từ AI...",
+    "uploadImage": "Tải ảnh lên",
+    "removeImage": "Xóa ảnh",
+    "agentMode": "Chế độ Agent",
+    "imageGeneration": "Khởi tạo hình ảnh",
+    "videoGeneration": "Khởi tạo video",
+    "draftBox": "Hộp thư nháp",
+    "batchPublish": "Đăng tải hàng loạt",
+    "stopGeneration": "Dừng khởi tạo",
+    "sendMessage": "Gửi tin nhắn",
+    "inspirationPrompt": "Đã có ý tưởng? Bắt đầu sáng tạo chỉ với một câu nói",
+    "onboardingTitle": "Chưa biết phải bắt đầu sáng tạo từ đâu?",
+    "onboardingDescription": "Bắt đầu sáng tạo chỉ với một câu nói",
+    "gotIt": "Đã hiểu",
+    "saveDraftFailed": "Lưu bản nháp thất bại",
+    "saveDraftSuccess": "Đã lưu bản nháp thành công",
+    "noDraftGroupFound": "Không tìm thấy nhóm bản nháp khả dụng nào, vui lòng tạo một nhóm trước",
+    "noDraftGroup": "Không tìm thấy nhóm bản nháp khả dụng",
+    "unknownError": "Lỗi không xác định",
+    "needAddChannel": "Yêu cầu thêm kênh",
+    "channelNotAdded": "Chúng tôi phát hiện bạn chưa thêm kênh {platform}. Bạn có muốn thêm kênh này không?",
+    "goAdd": "Đi tới thêm",
+    "cancel": "Hủy bỏ",
+    "channelAuthExpiredTitle": "Ủy quyền kênh hết hạn",
+    "channelAuthExpiredContent": "Ủy quyền kênh của bạn đã hết hạn. Bạn có muốn tiến hành ủy quyền lại không?",
+    "reauthorize": "Ủy quyền lại",
+    "needLoginChannel": "Yêu cầu đăng nhập kênh",
+    "needLogin": "Yêu cầu đăng nhập",
+    "pleaseLoginChannel": "Vui lòng đăng nhập vào tài khoản kênh này trước",
+    "goLogin": "Đi tới đăng nhập",
+    "needBindChannel": "Kết nối kênh",
+    "needBindChannelTitle": "Kết nối kênh",
+    "needBindChannelContent": "Không tìm thấy tài khoản {{platform}}. Vui lòng thêm tài khoản {{platform}} để đăng bài.",
+    "goBind": "Thêm kênh",
+    "platformRequiresPlugin": "Nền tảng này yêu cầu xuất bản qua tiện ích (plugin), vui lòng cấp quyền cho tiện ích trước",
+    "needAuthorizePlugin": "Yêu cầu cấp quyền tiện ích",
+    "pluginAuthorizeDescription": "Nền tảng này yêu cầu đăng bài qua tiện ích, vui lòng nhấp vào đây để cấp quyền cho tiện ích mở rộng",
+    "noAccountFound": "Không tìm thấy tài khoản nào cho nền tảng này, vui lòng thêm tài khoản trước",
+    "publishTaskSubmitted": "Tác vụ đăng bài đã được chuyển tới tiện ích mở rộng",
+    "publishingViaPlugin": "Đang đăng tải thông qua tiện ích...",
+    "pluginPublishFailed": "Đăng tải qua tiện ích thất bại"
+  },
+  "plugin": {
+    "platformNeedsPlugin": "Nền tảng này yêu cầu xuất bản qua tiện ích, vui lòng cấp quyền cho tiện ích trước",
+    "authorizePluginTitle": "Yêu cầu cấp quyền tiện ích",
+    "authorizePluginDescription": "Nền tảng này yêu cầu đăng bài qua tiện ích, vui lòng nhấp vào đây để cấp quyền cho tiện ích mở rộng",
+    "noAccountFound": "Không tìm thấy tài khoản nào cho nền tảng này, vui lòng thêm tài khoản trước",
+    "publishTaskSubmitted": "Tác vụ đăng bài đã được chuyển tới tiện ích mở rộng",
+    "publishingViaPlugin": "Đang đăng tải thông qua tiện ích...",
+    "publishFailed": "Đăng tải qua tiện ích thất bại"
+  },
+  "status": {
+    "generatingInProcess": "Tiến trình khởi tạo đang chạy, vui lòng dừng tác vụ hiện tại trước",
+    "stopGenerating": "Dừng khởi tạo",
+    "sendMessage": "Gửi tin nhắn"
+  },
+  "messages": {
+    "generatingInProcessStopFirst": "Tiến trình khởi tạo đang chạy, vui lòng dừng tác vụ hiện tại trước",
+    "newConversationStarted": "Đã bắt đầu cuộc hội thoại mới",
+    "draftSavedSuccessfully": "Đã lưu bản nháp thành công",
+    "saveDraftFailed": "Lưu bản nháp thất bại",
+    "noDraftGroupFound": "Không tìm thấy nhóm bản nháp khả dụng nào, vui lòng tạo một nhóm trước",
+    "createDraftGroupFirst": "Không tìm thấy nhóm bản nháp khả dụng"
+  },
+  "platformNames": {
+    "douyin": "Douyin",
+    "xhs": "Xiaohongshu",
+    "wxSph": "WeChat Channels",
+    "KWAI": "Kwai",
+    "youtube": "YouTube",
+    "wxGzh": "WeChat Official Account",
+    "bilibili": "Bilibili",
+    "twitter": "Twitter (X)",
+    "tiktok": "TikTok",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "threads": "Threads",
+    "pinterest": "Pinterest",
+    "linkedin": "LinkedIn"
+  },
+  "channel": {
+    "addChannelRequiredTitle": "Yêu cầu thêm kênh",
+    "addChannelRequiredContent": "Chúng tôi phát hiện bạn chưa thêm kênh {platform}. Bạn có muốn thêm kênh này không?",
+    "goToAdd": "Đi tới thêm",
+    "authExpiredTitle": "Ủy quyền kênh hết hạn",
+    "authExpiredContent": "Ủy quyền kênh của bạn đã hết hạn. Bạn có muốn tiến hành ủy quyền lại không?",
+    "reauthorize": "Ủy quyền lại",
+    "loginRequiredTitle": "Yêu cầu đăng nhập kênh",
+    "loginRequiredContent": "Vui lòng đăng nhập vào tài khoản kênh này trước",
+    "goToLogin": "Đi tới đăng nhập"
+  },
+  "guide": {
+    "aiInputTitle": "Chưa biết phải bắt đầu sáng tạo từ đâu?",
+    "aiInputDescription": "Bắt đầu sáng tạo chỉ với một câu nói"
+  },
+  "download": {
+    "downloadNow": "Tải xuống ngay"
+  },
+  "wechat": {
+    "officialAccount": "WeChat Official Account",
+    "communityOfficialAccount": "Community Official Account"
+  },
+  "brandBar": {
+    "title": "Nền tảng mạng xã hội được hỗ trợ"
+  },
+  "buildSection": {
+    "badge": "Tính năng 1",
+    "title": "Đăng tải nội dung",
+    "titleBlue": " — Đa nền tảng với một cú nhấp chuột",
+    "features": {
+      "hotTopic": {
+        "title": "Phân phối toàn cầu",
+        "description": "Đăng tải lên hệ thống các nền tảng đa dạng nhất trên toàn cầu (Douyin, Kwai, WeChat, Bilibili, Rednote, Facebook, Instagram, TikTok, LinkedIn, Threads, YouTube, Pinterest, X)."
+      },
+      "international": {
+        "title": "Lên lịch dạng Lịch",
+        "description": "Lập kế hoạch và điều phối nội dung trực quan dưới dạng lịch trên tất cả các nền tảng. Bảng điều khiển tập trung: Quản lý mọi tương tác tại một nơi duy nhất."
+      }
+    },
+    "carouselHint": "Sử dụng con lăn chuột để chuyển đổi hình ảnh"
+  },
+  "hotspotSection": {
+    "badge": "Tính năng 2",
+    "title": "Nội dung Hotspot — Công cụ gợi ý xu hướng viral",
+    "titleBlue": "Thư viện case study & Radar bắt xu hướng",
+    "features": {
+      "hotTopic": {
+        "title": "Thư viện case study",
+        "description": "Khám phá cách những người khác xây dựng và sáng tạo các bài viết thu hút hơn 10.000+ lượt thích."
+      },
+      "international": {
+        "title": "Radar bắt xu hướng",
+        "description": "Khám phá ngay các xu hướng viral mới nhất, giúp giảm thiểu sự lo âu của nhà sáng tạo nội dung."
+      }
+    },
+    "carouselHint": "Sử dụng con lăn chuột để chuyển đổi hình ảnh"
+  },
+  "searchSection": {
+    "badge": "Tính năng 3",
+    "title": "Tìm kiếm nội dung — Thông tin chuyên sâu về thương hiệu & thị trường",
+    "titleBlue": "Giám sát thương hiệu & Khám phá nội dung",
+    "features": {
+      "hotTopic": {
+        "title": "Giám sát thương hiệu",
+        "description": "Theo dõi các cuộc thảo luận và thảo luận về thương hiệu của bạn theo thời gian thực."
+      },
+      "international": {
+        "title": "Khám phá nội dung",
+        "description": "Tìm kiếm các bài viết, chủ đề và cộng đồng để thực hiện chiến lược tương tác mục tiêu."
+      }
+    },
+    "carouselHint": "Sử dụng con lăn chuột để chuyển đổi hình ảnh"
+  },
+  "commentsSection": {
+    "badge": "Tính năng 4",
+    "title": "Tìm kiếm bình luận — Khai thác người dùng chính xác",
+    "titleBlue": "Tìm kiếm bình luận thông minh & Tăng tốc chuyển đổi",
+    "features": {
+      "hotTopic": {
+        "title": "Tìm kiếm bình luận thông minh",
+        "description": "Phát hiện các tín hiệu có tỷ lệ chuyển đổi cao như \"xin link\" hoặc \"mua thế nào\"."
+      },
+      "international": {
+        "title": "Tăng tốc chuyển đổi",
+        "description": "Phản hồi ngay lập tức, thúc đẩy tỷ lệ tương tác và gia tăng doanh số bán hàng."
+      }
+    },
+    "carouselHint": "Sử dụng con lăn chuột để chuyển đổi hình ảnh"
+  },
+  "connectSection": {
+    "badge": "Tính năng 5",
+    "title": "Tương tác nội dung — Động cơ tăng trưởng",
+    "titleBlue": "Bảng điều khiển tập trung & Tương tác chủ động",
+    "features": {
+      "creation": {
+        "title": "Bảng điều khiển tập trung",
+        "description": "Quản lý toàn bộ các hoạt động tương tác tại một nơi duy nhất."
+      },
+      "distribution": {
+        "title": "Tương tác chủ động",
+        "description": "Tham gia vào các cuộc hội thoại xu hướng, kết nối với khách hàng tiềm năng. Biến các hoạt động vận hành thụ động thành sự tăng trưởng lưu lượng truy cập chủ động."
+      }
+    },
+    "carouselHint": "Sử dụng con lăn chuột để chuyển đổi hình ảnh"
+  },
+  "upcomingSection": {
+    "badge": "Sắp ra mắt",
+    "title": "Nền tảng Full-Stack tăng trưởng & thương mại hóa nội dung bằng AI",
+    "titleBlue": "Các tính năng sắp ra mắt, hãy cùng chờ đón",
+    "features": {
+      "smartImport": {
+        "title": "Nhập dữ liệu thông minh (Smart Import)",
+        "description": "Nhập nội dung lịch sử để nhanh chóng tái biên tập và phân phối lại. Ví dụ: Đồng bộ hóa bài đăng Xiaohongshu sang YouTube chỉ với một cú nhấp."
+      },
+      "analytics": {
+        "title": "Phân tích nội dung — Dữ liệu toàn phễu",
+        "description": "So sánh chéo nền tảng: Nền tảng này có thể bóp tương tác, nhưng các nền tảng khác thì không. Giám sát end-to-end: Theo dõi hiệu suất và xây dựng lộ trình đạt hơn 1 triệu người theo dõi."
+      },
+      "aiCreation": {
+        "title": "Sáng tạo nội dung AI — Trợ lý End-to-End",
+        "description": "AI Copywriting: Tự động tạo tiêu đề, chú thích và mô tả. AI Commenting: Tương tác chủ động để thu hút traffic. Bộ tạo hình ảnh và thẻ: Đẩy nhanh quy trình xử lý nội dung. Hỗ trợ đầy đủ các mô hình AI Video và AI Image hàng đầu."
+      },
+      "marketplace": {
+        "title": "Chợ nội dung — Giao dịch & Thương mại hóa",
+        "description": "Nhà sáng tạo: Bán trực tiếp nội dung của bạn, tìm kiếm người mua nhanh chóng. Thương hiệu: Thu mua các nội dung chất lượng cao có sẵn. Tăng trưởng bằng AI: Hãy sử dụng AI để kiếm tiền. Cùng nhau tạo ra giá trị!"
+      }
+    }
+  },
+  "downloadSection": {
+    "title": "Bắt đầu sáng tạo mọi lúc, mọi nơi",
+    "titleBlue": "Quản lý dễ dàng ngay trên di động",
+    "description": "Với ứng dụng di động AI ToEarn, khả năng sáng tạo của bạn không còn bị giới hạn trên máy tính để bàn. Chúng tôi cung cấp các ứng dụng di động cho cả iOS và Android để bạn giải phóng sức sáng tạo mọi lúc mọi nơi, chỉ với một chiếc điện thoại!",
+    "qrCodeText": "Quét mã QR để tải xuống",
+    "appStore": {
+      "text": "Tải xuống trên",
+      "store": "App Store"
+    },
+    "googlePlay": {
+      "text": "TẢI VỀ TRÊN",
+      "store": "Google Play"
+    }
+  },
+  "enterpriseSection": {
+    "badge": "Dịch vụ Doanh nghiệp",
+    "title": "Giải pháp AI chuyên nghiệp cho các kênh mạng xã hội",
+    "titleBlue": "Thúc đẩy thành công tiếp thị của Doanh nghiệp",
+    "subtitle": "Quá trình chuyển đổi tiếp thị bằng AI của doanh nghiệp không chỉ cần công cụ, mà cần một cơ sở hạ tầng vững chắc. AI ToEarn cung cấp một nền tảng đáng tin cậy để phân phối năng lực sáng tạo nội dung AI đến nhiều bộ phận, mang lại hiệu suất tiếp thị vượt trội."
+  },
+  "statsSection": {
+    "stats": {
+      "users": {
+        "number": "50K+",
+        "label": "Người dùng"
+      },
+      "platforms": {
+        "number": "15+",
+        "label": "Nền tảng mạng xã hội"
+      },
+      "countries": {
+        "number": "100+",
+        "label": "Quốc gia"
+      },
+      "content": {
+        "number": "5M+",
+        "label": "Nội dung đã đăng"
+      }
+    },
+    "testimonial": {
+      "quote": "Trong bối cảnh tiếp thị nội dung cạnh tranh khốc liệt hiện nay, các công cụ sáng tạo và kiểm chứng nhanh không chỉ mang tính hỗ trợ — chúng là yếu tố sống còn. Đối với các công ty marketing như chúng tôi, AI ToEarn mang lại giá trị không thể thay thế trong làn sóng công nghệ AI này.",
+      "author": "John Smith",
+      "title": "Giám đốc Vận hành Nội dung tại Agency MCN hàng đầu"
+    },
+    "caseStudies": {
+      "timeSaved": {
+        "title": "Ước tính thời gian sáng tạo nội dung tiết kiệm được hàng năm",
+        "number": "50.000 giờ"
+      },
+      "aiAssistant": {
+        "title": "Trợ lý tiếp thị AI: Phục vụ hơn 500+ khách hàng doanh nghiệp phân phối nội dung chéo nền tảng"
+      }
+    }
+  },
+  "communitySection": {
+    "badge": "Hệ sinh thái cộng đồng",
+    "title": "Tham gia vào",
+    "titleBlue": "Cộng đồng nhà sáng tạo sôi động",
+    "subtitle": "AI ToEarn được thúc đẩy bởi một cộng đồng toàn cầu gồm các nhà sáng tạo nội dung AI. Hãy tham gia cùng chúng tôi để khám phá những giới hạn vô tận của tiếp thị nội dung bằng AI.",
+    "buttons": {
+      "wechat": "Nhóm WeChat",
+      "community": "Cộng đồng nhà sáng tạo"
+    },
+    "wechatPopup": "Quét mã QR để theo dõi WeChat Official Account",
+    "communityPopup": "Quét mã QR để tham gia nhóm cộng đồng",
+    "stats": {
+      "downloads": {
+        "number": "200K+",
+        "label": "Lượt tải xuống"
+      },
+      "members": {
+        "number": "15K",
+        "label": "Thành viên cộng đồng"
+      },
+      "creators": {
+        "number": "500+",
+        "label": "Nhà sáng tạo tích cực"
+      }
+    }
+  },
+  "footer": {
+    "resources": {
+      "title": "Tài nguyên",
+      "links": {
+        "docs": "Tài liệu hướng dẫn",
+        "blog": "Blog",
+        "download": "Tải xuống",
+        "education": "Đào tạo",
+        "partner": "Đối tác",
+        "support": "Hỗ trợ kỹ thuật",
+        "roadmap": "Lộ trình phát triển"
+      }
+    },
+    "company": {
+      "title": "Công ty",
+      "links": {
+        "talk": "Liên hệ với chúng tôi",
+        "terms": "Điều khoản dịch vụ",
+        "privacy": "Chính sách bảo mật",
+        "cookies": "Cài đặt Cookie",
+        "data": "Thỏa thuận bảo vệ dữ liệu",
+        "marketplace": "Thỏa thuận chợ ứng dụng",
+        "brand": "Hướng dẫn thương hiệu"
+      }
+    },
+    "description": "Giải pháp nền tảng quản lý mạng xã hội toàn diện AI ToEarn, từ ý tưởng sáng tạo đến khởi tạo nội dung, từ phân phối đa kênh đến quản lý tương tác nội dung",
+    "social": {
+      "github": "GitHub",
+      "discord": "Discord",
+      "youtube": "YouTube",
+      "linkedin": "LinkedIn",
+      "twitter": "Twitter (X)"
+    },
+    "bigText": "Let's Use AI To",
+    "copyright": "© 2025 Bản quyền thuộc về 36Flow, Corp.",
+    "tagline": "",
+    "dataDeletion": {
+      "title": "Hướng dẫn yêu cầu xóa dữ liệu",
+      "prelaunch": "Ứng dụng của chúng tôi hiện đang trong giai đoạn thử nghiệm tiền ra mắt và không lưu trữ dữ liệu người dùng thực tế. Nếu bạn đã từng tương tác với các hệ thống thử nghiệm của chúng tôi, hãy liên hệ để yêu cầu gỡ bỏ dữ liệu.",
+      "standardTitle": "Quy trình tiêu chuẩn (Sau khi chính thức ra mắt):",
+      "standardSteps": [
+        "Đăng nhập vào tài khoản 36Flow của bạn",
+        "Đi tới Cài đặt > Quyền riêng tư",
+        "Nhấp vào \"Yêu cầu xóa tài khoản\"",
+        "Thư xác nhận sẽ được gửi về email đã đăng ký của bạn"
+      ],
+      "contactTitle": "Liên hệ hỗ trợ:",
+      "contactEmail": "Email: metat@36flowing.com (Chỉ dành cho các câu hỏi trong giai đoạn tiền ra mắt)"
+    }
+  },
+  "ecosystemDiagram": {
+    "titlePrefix": "Quy Trình Tạo Video",
+    "titleHighlight": "Tự Động 100%",
+    "subtitle": "Biến ý tưởng thành chuỗi video viral trên 12+ nền tảng mạng xã hội chỉ với vài bước đơn giản, không cần kinh nghiệm kỹ thuật.",
+    "stat1Val": "Nhanh Gấp 10 Lần",
+    "stat1Label": "So với làm thủ công",
+    "stat2Val": "12+ Nền Tảng",
+    "stat2Label": "Đăng tự động cùng lúc",
+    "stat3Val": "Tự Động 24/7",
+    "stat3Label": "Không cần trực máy",
+    "stat4Val": "+340% Lượt Xem",
+    "stat4Label": "Tăng trưởng tương tác",
+    "stepLabel": "BƯỚC",
+    "impactBadge": "Hiệu Quả Mang Lại",
+    "oneClickOperation": "Thao tác đơn giản 1-Click",
+    "fullyAutomated": "Tự động hóa hoàn toàn",
+    "stage1": {
+      "title": "Tạo Kịch Bản & Render Video",
+      "subtitle": "Tự động tìm kiếm ý tưởng hot trend, viết kịch bản thu hút và tạo video 3D độc đáo",
+      "badge": "Tạo Video AI",
+      "feat1": "Tự động quét ý tưởng video xu hướng từ Douyin, TikTok, YouTube",
+      "feat2": "AI viết kịch bản thu hút người xem ngay trong 3 giây đầu tiên",
+      "feat3": "Lồng tiếng AI cảm xúc, tự nhiên như giọng đọc MC chuyên nghiệp",
+      "feat4": "Biến hình ảnh thô thành hiệu ứng Hoạt hình 3D sắc nét",
+      "summaryQuote": "Chỉ cần cung cấp 1 đường link hoặc chủ đề, AI sẽ hoàn thiện video chất lượng cao cho bạn trong 30 giây.",
+      "m1Label": "Tốc độ tạo video",
+      "m1Val": "< 30 Giây",
+      "m2Label": "Giọng đọc AI",
+      "m2Val": "Tự nhiên 99%",
+      "m3Label": "Phong cách 3D",
+      "m3Val": "24+ Mẫu đẹp"
+    },
+    "stage2": {
+      "title": "Tự Động Edit & Chèn Vietsub",
+      "subtitle": "Tự động dịch thuật, chèn phụ đề hoạt hình bắt mắt và tối ưu kích thước video",
+      "badge": "Biên Tập Tự Động",
+      "feat1": "Dịch thuật chính xác đa ngôn ngữ (Trung, Anh, Việt, Nhật)",
+      "feat2": "Tự động tạo phụ đề hoạt hình sinh động, nổi bật từng câu chữ",
+      "feat3": "Xóa logo cũ và tự động chèn logo thương hiệu của bạn",
+      "feat4": "Cắt ghép và tối ưu chuẩn tỷ lệ Video Ngắn (TikTok/Shorts/Reels)",
+      "summaryQuote": "Không cần kĩ năng dựng phim, AI sẽ tự làm sạch hình ảnh và gắn phụ đề thu hút thay bạn.",
+      "m1Label": "Độ chính xác dịch",
+      "m1Val": "99.4%",
+      "m2Label": "Hiệu ứng phụ đề",
+      "m2Val": "Sinh động",
+      "m3Label": "Tốc độ xử lý",
+      "m3Val": "Tức thì"
+    },
+    "stage3": {
+      "title": "Đăng Bài & Tự Trả Lời Bình Luận",
+      "subtitle": "Lên lịch đăng bài đa nền tảng, AI tự động chăm sóc và phản hồi khách hàng",
+      "badge": "Tự Động Đăng Bài",
+      "feat1": "Đăng bài tự động lên YouTube Shorts, TikTok, Facebook Fanpage",
+      "feat2": "Gợi ý khung giờ vàng có lượng người xem cao nhất",
+      "feat3": "Trợ lý AI tự động phản hồi bình luận khách hàng 24/7",
+      "feat4": "Báo cáo phân tích số liệu tăng trưởng tương tác chi tiết",
+      "summaryQuote": "Hệ thống tự vận hành 24/7, giúp kênh của bạn liên tục có bài viết mới và tăng trưởng người theo dõi.",
+      "m1Label": "Nền tảng hỗ trợ",
+      "m1Val": "12+ Mạng xã hội",
+      "m2Label": "Tăng trưởng View",
+      "m2Val": "+340% View",
+      "m3Label": "Thời gian chạy",
+      "m3Val": "24/7 Tự động"
+    }
+  },
+  "ecosystem": {
+    "title": "Tìm hiểu về 36Flow",
+    "subtitle": "Hệ sinh thái sáng tạo nội dung & Thương mại hóa dựa trên AI",
+    "creator": "Nhà sáng tạo nội dung",
+    "consumer": "Người tiêu thụ nội dung",
+    "publish": "Đăng tải nội dung",
+    "publishDesc": "Phân phối đa nền tảng chỉ với một cú nhấp",
+    "publishDetails": [
+      "Douyin, Xiaohongshu (Rednote), WeChat Video, Kuaishou, Bilibili, WeChat Official Account",
+      "TikTok, YouTube, Facebook, Instagram, Threads, Twitter (X), Pinterest, LinkedIn"
+    ],
+    "create": "Sáng tạo nội dung",
+    "createDesc": "AI khởi tạo video, hình ảnh và văn bản",
+    "createDetails": [
+      "Khởi tạo Video: Veo3.1, Sora-2",
+      "Khởi tạo & Chỉnh sửa hình ảnh: Nano banana Pro, GPT-image-1.5",
+      "Biên tập Video: Dựng hình, trộn video, xoay, chia cắt, tốc độ, cắt cúp (crop), hiệu ứng chuyển cảnh, kỹ xảo, âm thanh, văn bản, bộ lọc và các tính năng khác",
+      "Hiểu sâu Video: Khả năng thấu hiểu video dựa trên AI đa phương thức (Multimodal)",
+      "Chuyển đổi phong cách Video: Chuyển đổi video thực tế sang phong cách anime, hoạt hình hoặc tranh phác thảo",
+      "Dịch thuật Video: Sao chép giọng nói (voice cloning), khớp khẩu hình (lip-sync), hỗ trợ tiếng Trung, tiếng Anh, tiếng Nhật, tiếng Hàn, tiếng Đức, tiếng Pháp, tiếng Nga, tiếng Thái, tiếng Tây Ban Nha, tiếng Bồ Đào Nha, tiếng Ý và nhiều ngôn ngữ khác",
+      "Cắt ghép thông minh: Trích xuất thông minh các đoạn cao trào, điểm nhấn từ phim truyền hình, chương trình TV, livestream và các video dài"
+    ],
+    "manage": "Quản lý nội dung",
+    "manageDesc": "Tự động tương tác thích, lưu, bình luận",
+    "manageDetails": [
+      "Tự động thả tim, lưu bài viết và để lại bình luận trên các nội dung chỉ định"
+    ],
+    "analyze": "Phân tích nội dung",
+    "analyzeDesc": "Xu hướng toàn cầu & Khơi nguồn cảm hứng sáng tạo",
+    "analyzeDetails": [
+      "Các chủ đề xu hướng toàn cầu",
+      "Khơi nguồn cảm hứng sáng tạo"
+    ],
+    "dashboard": "Bảng dữ liệu",
+    "dashboardDesc": "Phân tích dữ liệu hợp nhất giữa các nền tảng",
+    "dashboardDetails": [
+      "Hệ thống phân tích dữ liệu đồng bộ trên tất cả các nền tảng mạng xã hội"
+    ],
+    "trade": "Giao dịch nội dung",
+    "sell": "Bán nội dung",
+    "buy": "Mua nội dung",
+    "platforms": "Nền tảng hỗ trợ",
+    "features": {
+      "video": "Khởi tạo Video: Veo3.1, Sora-2",
+      "image": "Khởi tạo & Chỉnh sửa hình ảnh: Nano banana Pro, GPT-image-1.5",
+      "edit": "Biên tập Video: Dựng hình, trộn video, xoay, chia cắt, tốc độ, cắt cúp (crop), hiệu ứng chuyển cảnh, kỹ xảo, âm thanh, văn bản, bộ lọc và các tính năng khác",
+      "understand": "Hiểu sâu Video: Khả năng thấu hiểu video dựa trên AI đa phương thức (Multimodal)",
+      "style": "Chuyển đổi phong cách Video: Chuyển đổi video thực tế sang phong cách anime, hoạt hình hoặc tranh phác thảo",
+      "translate": "Dịch thuật Video: Sao chép giọng nói, khớp khẩu hình, hỗ trợ tiếng Trung, tiếng Anh, tiếng Nhật, tiếng Hàn, tiếng Đức, tiếng Pháp, tiếng Nga, tiếng Thái, tiếng Tây Ban Nha, tiếng Bồ Đào Nha, tiếng Ý và nhiều ngôn ngữ khác",
+      "clip": "Cắt ghép thông minh: Trích xuất thông minh các đoạn cao trào, điểm nhấn từ phim truyền hình, chương trình TV, livestream và các video dài"
+    }
+  },
+  "exploreFeatures": "Khám phá",
+  "collapseFeatures": "Thu gọn",
+  "growthEngine": {
+    "header": {
+      "title": "AI Agent Tự Động Vận Hành & Phát Triển Kênh",
+      "subtitle": "Thay bạn làm trọn gói từ A-Z: lên chiến dịch nuôi kênh, viết bài, dựng video, tự động đăng tải đa nền tảng và chăm sóc khách hàng 24/7."
+    },
+    "marquee": {
+      "title": "28 Kỹ Năng Tự Động Hóa Vận Hành",
+      "subtitle": "Đầy đủ mọi kỹ năng từ lên ý tưởng, viết bài, dựng video đến đăng tải đa kênh và trực chat thay bạn."
+    },
+    "layers": {
+      "strategy": {
+        "title": "Lập Kế Hoạch Chiến Dịch & Nuôi Kênh Tự Động",
+        "subtitle": "Tự động lên lịch bài đăng dài hạn theo tuần, nhiều tháng liên tục, viết kịch bản thu hút và đồng bộ phong cách thương hiệu mà không lo cạn ý tưởng.",
+        "cap1": "Lập lịch nuôi kênh tự động dài hạn: Chuẩn bị sẵn lộ trình bài đăng nhiều tuần, nhiều tháng liên tục, phân bổ hợp lý giữa chia sẻ giá trị và bán hàng.",
+        "cap2": "Tự động viết bài & kịch bản thu hút: Tạo bài viết bán hàng và kịch bản video ngắn đánh trúng tâm lý người mua chỉ với 1 chạm.",
+        "cap3": "Định hình phong cách thương hiệu riêng: Đảm bảo mọi bài đăng đều đồng nhất giọng văn, phong cách và thông điệp của bạn.",
+        "metric1Val": "Dài hạn",
+        "metric1Lbl": "Nuôi kênh theo tuần, tháng, quý",
+        "metric2Val": "1 Chạm",
+        "metric2Lbl": "Tạo bài & kịch bản",
+        "metric3Val": "+45%",
+        "metric3Lbl": "Tăng trưởng tương tác"
+      },
+      "distribution": {
+        "title": "Đăng Bài Đa Kênh & Tự Động Hóa Vận Hành",
+        "subtitle": "Đăng tải đồng loạt lên mọi mạng xã hội chỉ với một cú click, tự động nuôi tương tác và chăm sóc kênh 24/7.",
+        "cap1": "Đăng bài đa kênh hàng loạt: Xuất bản đồng thời lên Facebook, TikTok, YouTube Shorts và Instagram trong cùng một nơi.",
+        "cap2": "Tự động kéo tương tác mở đầu: Tạo bình luận gợi mở tự nhiên để kích thích thảo luận, giúp bài đăng nhanh lên xu hướng.",
+        "cap3": "Trực kênh & Trả lời khách 24/7: Tự động trả lời thắc mắc về giá, tư vấn sản phẩm và lọc sạch các bình luận rác.",
+        "metric1Val": "8+ Kênh",
+        "metric1Lbl": "Đăng bài đồng loạt",
+        "metric2Val": "24/7",
+        "metric2Lbl": "Tự động trực & chăm kênh",
+        "metric3Val": "0 Giây",
+        "metric3Lbl": "Tốc độ phản hồi khách"
+      },
+      "creative": {
+        "title": "Tự Động Tạo Video Ngắn & Hình Ảnh",
+        "subtitle": "Biến ý tưởng thành video ngắn hoàn chỉnh và hình ảnh quảng cáo bắt mắt mà không cần biết dựng phim hay thiết kế.",
+        "cap1": "Tự tạo video ngắn hoàn chỉnh (Shorts, Reels, TikTok): Đầy đủ kịch bản, phân cảnh sinh động, giọng đọc AI và phụ đề đẹp.",
+        "cap2": "Thiết kế hình ảnh bài đăng & ảnh bìa thu hút: Tạo ảnh sản phẩm và đồ họa sắc nét, tăng mạnh tỷ lệ người xem bấm vào.",
+        "cap3": "Cắt khoảnh khắc đắt giá từ video dài: Tự động tìm đoạn cao trào nhất để cắt thành các clip ngắn triệu view.",
+        "metric1Val": "2K / 4K",
+        "metric1Lbl": "Độ nét hình ảnh chuẩn",
+        "metric2Val": "Tự động",
+        "metric2Lbl": "Lồng tiếng & làm phụ đề",
+        "metric3Val": "Đa dạng",
+        "metric3Lbl": "Khung hình dọc / ngang"
+      },
+      "intel": {
+        "title": "Săn Tin Hot & Nắm Bắt Xu Hướng Đối Thủ",
+        "subtitle": "Cập nhật liên tục các trào lưu mới nhất, phân tích video triệu view của đối thủ để kênh của bạn luôn đón đầu làn sóng.",
+        "cap1": "Săn chủ đề hot đang lên xu hướng: Biết ngay trào lưu nào đang viral trên TikTok, Facebook để làm nội dung bắt trend kịp thời.",
+        "cap2": "Phân tích video triệu view của đối thủ: Học hỏi cách đối thủ mở đầu thu hút và giữ chân người xem để áp dụng cho kênh.",
+        "cap3": "Lắng nghe tâm lý khách mua hàng: Nắm bắt các câu hỏi, băn khoăn về giá cả và chất lượng của người mua để tư vấn đúng trọng tâm.",
+        "metric1Val": "Realtime",
+        "metric1Lbl": "Cập nhật trend mới nhất",
+        "metric2Val": "Đa kênh",
+        "metric2Lbl": "Theo dõi mạng xã hội",
+        "metric3Val": "100%",
+        "metric3Lbl": "Gợi ý ý tưởng thực chiến"
+      }
+    },
+    "scenarios": {
+      "title": "Giao Việc Cho AI Agent Bằng Kịch Bản Mẫu",
+      "subtitle": "Bấm vào kịch bản bên dưới để nạp câu lệnh vào khung chat và bắt đầu ngay.",
+      "toastSuccess": "Đã nạp câu lệnh vào khung chat phía trên!",
+      "s1Title": "Lên chiến dịch nuôi kênh dài hạn & Tự động đăng bài",
+      "s1Prompt": "Hãy lập kế hoạch nuôi kênh dài hạn nhiều tháng cho tôi, tự động viết bài và lên lịch đăng đều đặn lên Facebook và TikTok vào khung giờ nhiều người xem nhất.",
+      "s2Title": "Đăng bài đa kênh hàng loạt & Kéo tương tác tự động",
+      "s2Prompt": "Soạn thảo bài viết giới thiệu ưu đãi mới, đăng đồng loạt lên Fanpage, Instagram và tự động trả lời các bình luận hỏi giá của khách hàng.",
+      "s3Title": "Tự động tạo video ngắn bắt trend từ kịch bản",
+      "s3Prompt": "Tìm chủ đề đang hot trong ngành của tôi, viết kịch bản video ngắn thu hút trong 3 giây đầu và tạo video hoàn chỉnh có giọng đọc AI cùng phụ đề.",
+      "s4Title": "Săn tin hot & Phân tích bí quyết của đối thủ",
+      "s4Prompt": "Hãy phân tích các video có nhiều lượt xem nhất của đối thủ tuần qua, chỉ ra lý do video đó thu hút và gợi ý cho tôi 3 ý tưởng làm tương tự."
+    },
+    "ribbon": {
+      "stat1Val": "10x",
+      "stat1Lbl": "Tiết kiệm thời gian quản lý kênh",
+      "stat2Val": "+300%",
+      "stat2Lbl": "Gia tăng phạm vi tiếp cận tự nhiên",
+      "stat3Val": "8+ Nền tảng",
+      "stat3Lbl": "Đăng bài đồng loạt chỉ với 1 click",
+      "stat4Val": "24/7",
+      "stat4Lbl": "Tự động trực kênh & chăm sóc khách"
+    },
+    "capabilities": {
+      "cmoStrategy": {
+        "title": "Lập Kế Hoạch Nuôi Kênh Tự Động Dài Hạn",
+        "desc": "Lên lịch bài đăng chi tiết theo tuần, nhiều tháng liên tục, phân bổ nội dung hợp lý giữa chia sẻ giá trị và bán hàng."
+      },
+      "oneClickScript": {
+        "title": "Soạn Kịch Bản & Bài Viết 1 Chạm",
+        "desc": "Tự động tạo kịch bản video ngắn và bài viết hấp dẫn, đánh trúng tâm lý người mua chỉ từ một ý tưởng ban đầu."
+      },
+      "brandDna": {
+        "title": "Định Hình Bản Sắc Thương Hiệu",
+        "desc": "Giữ vững phong cách, giọng văn và thông điệp nhất quán trên mọi bài đăng để khách hàng nhớ đến bạn."
+      },
+      "storyboard": {
+        "title": "Gợi Ý Phân Cảnh Quay Video",
+        "desc": "Hướng dẫn chi tiết từng góc máy, hành động, lời thoại và danh sách đạo cụ để quay dựng dễ dàng nhất."
+      },
+      "topicTag": {
+        "title": "Đề Xuất Chủ Đề & Hashtag Lên Xu Hướng",
+        "desc": "Gợi ý bộ thẻ hashtag và chủ đề phù hợp nhất với thuật toán của từng nền tảng để tăng lượt xem."
+      },
+      "seo": {
+        "title": "Tối Ưu Bài Viết Dễ Tìm Kiếm (SEO)",
+        "desc": "Lồng ghép khéo léo từ khóa tìm kiếm vào tiêu đề và bài viết giúp khách hàng gõ là thấy ngay."
+      },
+      "multiPlatform": {
+        "title": "Đăng Bài Đa Nền Tảng Hàng Loạt",
+        "desc": "Xuất bản đồng thời lên Facebook, TikTok, YouTube Shorts và Instagram trong cùng một giao diện duy nhất."
+      },
+      "botAutoReply": {
+        "title": "Trực Kênh & Trả Lời Bình Luận 24/7",
+        "desc": "Tự động giải đáp các câu hỏi thường gặp của khách hàng về giá, tư vấn sản phẩm và lọc sạch bình luận rác."
+      },
+      "smartTime": {
+        "title": "Tự Chọn Khung Giờ Đăng Bài Nhiều Khách Nhất",
+        "desc": "Tự động nhận diện thời điểm khách hàng của bạn online đông nhất trong ngày để lên lịch đăng bài tối ưu."
+      },
+      "platformAdapt": {
+        "title": "Tự Căn Chỉnh Định Dạng Cho Từng Kênh",
+        "desc": "Tự điều chỉnh kích thước video dọc/ngang, độ dài văn bản và bố cục phù hợp hoàn hảo với từng mạng xã hội."
+      },
+      "commentAssistant": {
+        "title": "Hộp Thư Quản Lý Tương Tác Tập Trung",
+        "desc": "Gom toàn bộ bình luận và tin nhắn từ các trang về một nơi, gợi ý câu trả lời nhanh chóng chốt đơn."
+      },
+      "schedule": {
+        "title": "Lịch Đăng Bài Trực Quan Dễ Quản Lý",
+        "desc": "Theo dõi toàn bộ kế hoạch bài viết theo tuần và tháng với giao diện lịch biểu thông minh, rõ ràng."
+      },
+      "workflow": {
+        "title": "Quy Trình Vận Hành Tự Động Khép Kín",
+        "desc": "Tự động hóa từ khâu lên ý tưởng, viết kịch bản, làm video cho đến đăng tải và báo cáo hiệu quả."
+      },
+      "videoGenerate": {
+        "title": "Tự Động Tạo Video Ngắn Hoàn Chỉnh",
+        "desc": "Tự chuyển kịch bản thành video ngắn hoàn chỉnh với phân cảnh sinh động, giọng đọc truyền cảm và phụ đề đẹp mắt."
+      },
+      "imageGenerate": {
+        "title": "Thiết Kế Hình Ảnh Bài Đăng Bắt Mắt",
+        "desc": "Tạo hình ảnh quảng cáo và sản phẩm sắc nét, chuẩn nhận diện thương hiệu để thu hút người xem từ cái nhìn đầu tiên."
+      },
+      "highlight": {
+        "title": "Cắt Đoạn Hay Nhất Từ Video Dài (Highlight)",
+        "desc": "Tự động phát hiện các khoảnh khắc hấp dẫn nhất trong video dài để cắt thành các clip ngắn triệu view."
+      },
+      "videoTranslation": {
+        "title": "Lồng Tiếng & Dịch Phụ Đề Đa Ngôn Ngữ",
+        "desc": "Dịch phụ đề chuẩn xác và lồng tiếng tự nhiên sang nhiều thứ tiếng để tiếp cận khách hàng nước ngoài."
+      },
+      "coverSuggestion": {
+        "title": "Thiết Kế Ảnh Bìa & Thumbnail Hút Click",
+        "desc": "Tối ưu ảnh bìa video với tiêu đề nổi bật, giúp tăng mạnh tỷ lệ người bấm vào xem video của bạn."
+      },
+      "multiTemplates": {
+        "title": "Thư Viện Mẫu Bài Đăng Dùng Sẵn",
+        "desc": "Kho mẫu kịch bản và bố cục nội dung đã được chứng minh hiệu quả, chỉ cần chọn là có bài ngay."
+      },
+      "download": {
+        "title": "Quản Lý & Tải Tài Nguyên Tiện Lợi",
+        "desc": "Lưu trữ và tải về toàn bộ hình ảnh, video với chất lượng sắc nét nhất để sử dụng mọi lúc mọi nơi."
+      },
+      "inspiration": {
+        "title": "Săn Chủ Đề Hot Đang Lên Xu Hướng",
+        "desc": "Cập nhật ngay các trào lưu mới nổi trên TikTok, Facebook để kịp thời làm nội dung đón đầu làn sóng."
+      },
+      "videoUnderstanding": {
+        "title": "Phân Tích Video Triệu View Của Đối Thủ",
+        "desc": "Học hỏi công thức mở đầu (hook), nội dung và cách đối thủ giữ chân người xem để áp dụng cho kênh của bạn."
+      },
+      "audienceInsight": {
+        "title": "Thấu Hiểu Tâm Lý & Nhu Cầu Người Mua",
+        "desc": "Nắm bắt câu hỏi, băn khoăn về giá cả và chất lượng của người mua để tư vấn đúng trọng tâm."
+      },
+      "socialCrawl": {
+        "title": "Lắng Nghe Đánh Giá & Bình Luận Khách Hàng",
+        "desc": "Tổng hợp ý kiến thực tế của người tiêu dùng trên mạng xã hội để cải thiện sản phẩm và nội dung bài viết."
+      },
+      "report": {
+        "title": "Báo Cáo Tăng Trưởng Kênh Trực Quan",
+        "desc": "Theo dõi lượt xem, lượng tương tác và nhận lời khuyên thiết thực từ AI để kênh phát triển nhanh hơn."
+      }
+    }
+  },
+  "landing": {
+    "meta": {
+      "title": "36Flow - Nền Tảng AI Agent Quản Lý Kênh & Đăng Bài Đa Nền Tảng (Facebook, TikTok, Instagram, Threads)",
+      "description": "36Flow là giải pháp AI Agent do CÔNG TY TNHH CÔNG NGHỆ FYNTECH SOLUTIONS phát triển, giúp doanh nghiệp tự động hóa viết bài, tạo video ngắn, thiết kế hình ảnh và lên lịch xuất bản đồng loạt lên Facebook, TikTok, Instagram và Threads an toàn, chuẩn Official API.",
+      "keywords": "36Flow, AI Agent, quản lý kênh, đăng bài facebook, đăng bài tiktok, đăng bài instagram, đăng bài threads, lên lịch đăng bài đa kênh, tự động hóa mạng xã hội, AI marketing, Fyntech Solutions"
+    },
+    "header": {
+      "nav": {
+        "features": "Tính năng",
+        "workflow": "Quy trình",
+        "compliance": "Bảo mật & Official API",
+        "company": "Thông tin công ty"
+      },
+      "openApp": "Vào ứng dụng"
+    },
+    "hero": {
+      "badge": "Chuẩn Official API · Facebook, TikTok, Instagram, Threads",
+      "title": "Nền Tảng AI Agent Quản Lý Kênh & Đăng Bài Đa Nền Tảng Tự Động",
+      "desc": "36Flow là sản phẩm công nghệ do CÔNG TY TNHH CÔNG NGHỆ FYNTECH SOLUTIONS phát triển, hỗ trợ các doanh nghiệp và nhà sáng tạo tự động hóa quy trình viết bài, sản xuất video ngắn, tạo hình ảnh và lên lịch xuất bản bài đăng đồng loạt lên Facebook, TikTok, Instagram và Threads một cách an toàn, chính thức và chuyên nghiệp.",
+      "ctaPrimary": "Bắt đầu quản lý kênh với AI",
+      "ctaSecondary": "Tìm hiểu tính năng"
+    },
+    "platforms": {
+      "title": "Hỗ trợ xuất bản đồng loạt đa nền tảng chính thức",
+      "facebook": "Facebook Fanpage & Group",
+      "tiktok": "TikTok Business & Creator",
+      "instagram": "Instagram Business & Reels",
+      "threads": "Threads Profile"
+    },
+    "features": {
+      "heading": "Tính Năng Cốt Lõi Vận Hành Đa Kênh",
+      "subheading": "Tối ưu hóa toàn diện vòng đời nội dung mạng xã hội: Từ ý tưởng ban đầu, kịch bản video ngắn đến bài viết hoàn chỉnh và xuất bản tự động.",
+      "f1": {
+        "title": "Kết Nối Kênh Chính Thức Qua Meta & TikTok API",
+        "desc": "Ủy quyền đăng bài trực tiếp thông qua cổng OAuth 2.0 chính thức của Meta (Facebook, Instagram, Threads) và TikTok. Toàn bộ tiến trình liên kết diễn ra minh bạch, an toàn tuyệt đối và bảo toàn quyền sở hữu tài khoản của bạn.",
+        "bullet1": "Hỗ trợ Facebook Pages, Instagram Business, Threads và TikTok",
+        "bullet2": "Tự động quản lý và làm mới OAuth Token định kỳ theo chuẩn nhà phát triển"
+      },
+      "f2": {
+        "title": "AI Agent Soạn Thảo & Tối Ưu Từng Nền Tảng",
+        "desc": "Trợ lý AI phân tích định dạng và văn phong tối ưu cho từng kênh: Caption bán hàng Facebook, kịch bản video ngắn TikTok, bài đăng carousel Instagram và chia sẻ ngắn trên Threads với văn phong tự nhiên, bắt trend.",
+        "bullet1": "Tự động tạo tiêu đề thu hút (Hook), kịch bản video và lời kêu gọi hành động (CTA)",
+        "bullet2": "Tạo hình ảnh & video ngắn bằng AI khớp chuẩn kích thước từng mạng xã hội"
+      },
+      "f3": {
+        "title": "Lên Lịch Đăng Bài & Quản Lý Lịch Biểu Trực Quan",
+        "desc": "Lên kế hoạch phát hành nội dung trước nhiều tuần hoặc nhiều tháng cho tất cả các kênh từ một bảng lịch biểu duy nhất. Hệ thống hàng đợi (Queue) tự động xuất bản đúng khung giờ vàng tương tác cao.",
+        "bullet1": "Hỗ trợ đăng tức thì (Direct Post) hoặc lập lịch hẹn giờ xuất bản đa kênh",
+        "bullet2": "Bảng lịch biểu trực quan dễ dàng kéo thả, lọc theo từng kênh mạng xã hội"
+      },
+      "f4": {
+        "title": "Quản Lý Đa Kênh Tập Trung & Báo Cáo Xuất Bản",
+        "desc": "Quản lý nhiều kênh truyền thông cùng lúc từ một dashboard. Theo dõi trạng thái từng bài viết kèm liên kết bài đăng thực tế (Live URL) trên Facebook, TikTok, Instagram và Threads ngay sau khi đăng thành công.",
+        "bullet1": "Theo dõi lịch sử xuất bản và nhật ký chi tiết theo thời gian thực",
+        "bullet2": "Phân nhóm các kênh truyền thông theo từng dự án hoặc thương hiệu"
+      }
+    },
+    "workflow": {
+      "heading": "Quy Trình Hoạt Động Minh Bạch",
+      "subheading": "Doanh nghiệp duy trì toàn quyền kiểm soát nội dung trước khi xuất bản lên các nền tảng mạng xã hội.",
+      "step1": {
+        "title": "Ủy Quyền Kết Nối An Toàn",
+        "desc": "Người dùng đăng nhập và ủy quyền kết nối Facebook, TikTok, Instagram, Threads thông qua màn hình cấp quyền bảo mật chính thức của từng nền tảng."
+      },
+      "step2": {
+        "title": "Soạn Thảo & Duyệt Bài",
+        "desc": "AI Agent tạo nội dung, kịch bản video và hình ảnh theo yêu cầu. Người dùng kiểm duyệt, chỉnh sửa và cấu hình thời gian phát hành bài viết."
+      },
+      "step3": {
+        "title": "Tự Động Xuất Bản Đa Nền Tảng",
+        "desc": "Hệ thống thực thi lệnh gửi bài viết trực tiếp lên đúng kênh thông qua Official APIs và trả về liên kết bài viết thực tế để kiểm tra ngay."
+      }
+    },
+    "compliance": {
+      "heading": "Cam Kết Tuân Thủ Chính Sách Nền Tảng Meta & TikTok",
+      "intro": "CÔNG TY TNHH CÔNG NGHỆ FYNTECH SOLUTIONS cam kết vận hành nền tảng 36Flow tuân thủ nghiêm ngặt Chính sách dành cho nhà phát triển của Meta và TikTok:",
+      "rule1Title": "Chỉ dùng Official API",
+      "rule1Desc": "Chỉ sử dụng API chính thức được Meta và TikTok phê duyệt, tuyệt đối không dùng phương thức thu thập dữ liệu trái phép (scraping).",
+      "rule2Title": "Nói không với tương tác ảo",
+      "rule2Desc": "Nền tảng thuần túy hỗ trợ sáng tạo nội dung và quản lý lịch xuất bản, hoàn toàn không cung cấp bất kỳ dịch vụ mua bán tương tác hay botting nào.",
+      "rule3Title": "Bảo mật thông tin đăng nhập",
+      "rule3Desc": "Không lưu trữ mật khẩu mạng xã hội của người dùng. Mọi thao tác đều được xác thực qua chuẩn OAuth token mã hóa nhiều lớp an toàn.",
+      "rule4Title": "Quyền riêng tư & Xóa dữ liệu",
+      "rule4Desc": "Người dùng có toàn quyền ngắt kết nối tài khoản và yêu cầu xóa toàn bộ dữ liệu lưu trữ trên hệ thống bất kỳ lúc nào."
+    },
+    "company": {
+      "title": "Thông Tin Doanh Nghiệp",
+      "name": "CÔNG TY TNHH CÔNG NGHỆ FYNTECH SOLUTIONS",
+      "intl": "FYNTECH SOLUTIONS TECHNOLOGY COMPANY LIMITED",
+      "tax": "0111223594",
+      "issued": "Ngày cấp: 19/09/2025 · Nơi cấp: Sở Kế hoạch và Đầu tư Thành phố Hà Nội",
+      "address": "Tầng 8, Tòa nhà Licogi 13, Số 164 Đường Khuất Duy Tiến, Phường Thanh Xuân, Thành phố Hà Nội, Việt Nam",
+      "email": "fyntechsolution@gmail.com"
+    },
+    "footer": {
+      "legalHeading": "Chính Sách & Pháp Lý",
+      "terms": "Điều khoản dịch vụ (Terms of Service)",
+      "privacy": "Chính sách quyền riêng tư (Privacy Policy)",
+      "dpa": "Thỏa thuận bảo vệ dữ liệu (DPA)",
+      "dataDeletion": "Hướng dẫn xóa dữ liệu (Data Deletion)",
+      "platformHeading": "Nền Tảng 36Flow",
+      "startTask": "Khởi tạo tác vụ AI Agent",
+      "login": "Đăng nhập tài khoản",
+      "featuresOverview": "Tổng quan tính năng đa kênh",
+      "copyright": "© 2026 36Flow. Một sản phẩm của CÔNG TY TNHH CÔNG NGHỆ FYNTECH SOLUTIONS. Bảo lưu mọi quyền.",
+      "officialSite": "Trang web chính thức: https://opthousand.com"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Marke | 36Flow",
+    "description": "Verwalte Markenidentität, Tonalität, Farben und Visuals, damit KI auf allen Kanälen konsistente Inhalte erstellt.",
+    "keywords": "Marke, Tonalität, Markenidentität, 36flow, ai marketing"
+  },
+  "header": {
+    "title": "Markenverwaltung",
+    "badge": "Brand Hub",
+    "subtitle": "Baue eine Markenidentität auf, damit KI in jeder Kampagne Stimme, Farben und Botschaft konsistent hält."
+  },
+  "actions": {
+
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "setDefault": "Als Standard setzen",
+    "refresh": "Aktualisieren"
+  },
+  "empty": {
+    "title": "Noch keine Marke",
+    "desc": "Erstelle deine erste Marke, damit KI in deinen Inhalten eine konsistente Stimme, Farben und Botschaft verwendet.",
+    "create": "Erste Marke erstellen"},
+  "card": {
+    "default": "Standard",
+    "tagline": "Tagline",
+    "toneOfVoice": "Tonalität",
+    "copyStyle": "Textstil",
+    "targetAudience": "Zielgruppe",
+    "colors": "Markenfarben",
+    "allowedWords": "Erlaubte Wörter",
+    "prohibitedWords": "Verbotene Wörter",
+    "noData": "Noch keine Daten"
+  },
+  "modal": {
+    "createTitle": "Marke erstellen",
+    "editTitle": "Marke bearbeiten",
+    "nameLabel": "Markenname",
+    "namePlaceholder": "z. B. Solifyn Cosmetics",
+    "taglineLabel": "Tagline / Slogan",
+    "taglinePlaceholder": "z. B. Smarte Schönheit für Vietnam",
+    "descriptionLabel": "Markenbeschreibung",
+    "descriptionPlaceholder": "Kurze Markenbeschreibung, damit KI den Kontext versteht...",
+    "websiteUrlLabel": "Website",
+    "websiteUrlPlaceholder": "https://myshop.com",
+    "logoUrlLabel": "Logo-URL",
+    "logoUrlPlaceholder": "https://cdn.example.com/logo.png",
+    "toneOfVoiceLabel": "Tonalität",
+    "toneOfVoicePlaceholder": "z. B. freundlich, professionell, luxuriös...",
+    "copyStyleLabel": "Textstil",
+    "copyStylePlaceholder": "z. B. kurz & prägnant, storytelling, technisch...",
+    "targetAudienceLabel": "Zielgruppe",
+    "targetAudiencePlaceholder": "z. B. Frauen 25-35, interessiert an Beauty",
+    "colorsLabel": "Markenfarben",
+    "colorsPlaceholder": "z. B. #8B5CF6, #06B6D4 (Enter zum Hinzufügen)",
+    "allowedWordsLabel": "Erlaubte Wörter",
+    "allowedWordsPlaceholder": "z. B. natürlich, sanft (Enter zum Hinzufügen)",
+    "prohibitedWordsLabel": "Verbotene Wörter",
+    "prohibitedWordsPlaceholder": "z. B. billig, schlecht, spam (Enter zum Hinzufügen)",
+    "brandDnaTitle": "Brand DNA (optional)",
+    "dnaVisionLabel": "Vision",
+    "dnaMissionLabel": "Mission",
+    "dnaPositioningLabel": "Positionierung",
+    "dnaPersonalityLabel": "Persönlichkeit",
+    "dnaValuesLabel": "Kernwerte",
+    "save": "Marke speichern",
+    "cancel": "Abbrechen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "defaultToggle": "Als Standardmarke festlegen"
+  },
+  "step": {
+    "identity": "Identität",
+    "identityDesc": "Markenname, Tagline, Logo und Website.",
+    "voice": "Stimme",
+    "voiceDesc": "Tonalität, Textstil und Zielgruppe.",
+    "vocabulary": "Vokabular",
+    "vocabularyDesc": "Markenfarben und Wortlisten.",
+    "dna": "DNA",
+    "dnaDesc": "Vision, Mission, Positionierung und Persönlichkeit."
+  },
+  "select": {
+    "label": "Marke",
+    "placeholder": "Keine Marke"},
+  "toast": {
+    "created": "Marke erfolgreich erstellt",
+    "updated": "Marke aktualisiert",
+    "deleted": "Marke gelöscht",
+    "setDefault": "Marke als Standard festgelegt",
+    "nameRequired": "Bitte Markennamen eingeben",
+    "error": "Etwas ist schiefgelaufen, bitte erneut versuchen"
+  }
+}

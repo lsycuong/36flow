@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "品牌 | 36Flow",
+    "description": "管理品牌识别、语气语调、色彩与视觉，让 AI 在所有渠道生成一致的内容。",
+    "keywords": "品牌, 品牌识别, 语气语调, 品牌色调, 36flow, ai 营销"
+  },
+  "header": {
+    "title": "品牌管理",
+    "badge": "Brand Hub",
+    "subtitle": "建立品牌识别，让 AI 在每场营销中保持一致的语气、色彩与信息。"
+  },
+  "actions": {
+    "create": "创建品牌",
+    "edit": "编辑",
+    "delete": "删除",
+    "setDefault": "设为默认",
+    "refresh": "刷新"
+  },
+  "empty": {
+    "title": "还没有品牌",
+    "desc": "创建你的第一个品牌，让 AI 在内容中使用一致的语气、色彩与信息。",
+    "create": "创建第一个品牌"},
+  "card": {
+    "default": "默认",
+    "tagline": "标语",
+    "toneOfVoice": "语气语调",
+    "copyStyle": "写作风格",
+    "targetAudience": "目标受众",
+    "colors": "品牌色彩",
+    "allowedWords": "允许用词",
+    "prohibitedWords": "禁用词",
+    "noData": "暂无数据"
+  },
+  "modal": {
+    "createTitle": "创建品牌",
+    "editTitle": "编辑品牌",
+    "nameLabel": "品牌名称",
+    "namePlaceholder": "例如：Solifyn 美妆",
+    "taglineLabel": "标语 / Slogan",
+    "taglinePlaceholder": "例如：为越南人打造的智能美妆",
+    "descriptionLabel": "品牌描述",
+    "descriptionPlaceholder": "品牌简介，让 AI 理解上下文...",
+    "websiteUrlLabel": "网站",
+    "websiteUrlPlaceholder": "https://myshop.com",
+    "logoUrlLabel": "Logo URL",
+    "logoUrlPlaceholder": "https://cdn.example.com/logo.png",
+    "toneOfVoiceLabel": "语气语调",
+    "toneOfVoicePlaceholder": "例如：友好、专业、高端...",
+    "copyStyleLabel": "写作风格",
+    "copyStylePlaceholder": "例如：简短有力、讲故事、技术流...",
+    "targetAudienceLabel": "目标受众",
+    "targetAudiencePlaceholder": "例如：25-35 岁关注美妆的女性",
+    "colorsLabel": "品牌色彩",
+    "colorsPlaceholder": "例如：#8B5CF6, #06B6D4（回车添加）",
+    "allowedWordsLabel": "允许用词",
+    "allowedWordsPlaceholder": "例如：自然、温和（回车添加）",
+    "prohibitedWordsLabel": "禁用词",
+    "prohibitedWordsPlaceholder": "例如：廉价、差劲、垃圾（回车添加）",
+    "brandDnaTitle": "品牌 DNA（可选）",
+    "dnaVisionLabel": "愿景",
+    "dnaMissionLabel": "使命",
+    "dnaPositioningLabel": "定位",
+    "dnaPersonalityLabel": "个性",
+    "dnaValuesLabel": "核心价值观",
+    "save": "保存品牌",
+    "cancel": "取消",
+    "back": "上一步",
+    "next": "下一步",
+    "defaultToggle": "设为默认品牌"
+  },
+  "step": {
+    "identity": "基本信息",
+    "identityDesc": "品牌名称、标语、Logo 与网站。",
+    "voice": "语气风格",
+    "voiceDesc": "语气语调、写作风格与目标受众。",
+    "vocabulary": "词汇色彩",
+    "vocabularyDesc": "品牌色彩与词汇列表。",
+    "dna": "品牌 DNA",
+    "dnaDesc": "愿景、使命、定位与个性。"
+  },
+  "select": {
+    "label": "品牌",
+    "placeholder": "不使用品牌",
+    "createNewBrand": "+ 创建新品牌"
+  },
+  "toast": {
+    "created": "品牌创建成功",
+    "updated": "品牌已更新",
+    "deleted": "品牌已删除",
+    "setDefault": "已设为默认品牌",
+    "nameRequired": "请输入品牌名称",
+    "error": "出错了，请重试"
+  }
+}

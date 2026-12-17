@@ -1,0 +1,144 @@
+{
+  "seo": {
+    "title": "Hướng dẫn Tiện ích trình duyệt - Cài đặt Plugin 36Flow",
+    "description": "Hướng dẫn từng bước để cài đặt và sử dụng tiện ích mở rộng trình duyệt 36Flow nhằm tự động hóa quy trình đăng tải và quản lý nội dung mạng xã hội.",
+    "keywords": "tiện ích mở rộng trình duyệt, hướng dẫn tiện ích, hướng dẫn cài đặt, tiện ích Chrome, tự động hóa mạng xã hội, 36Flow"
+  },
+  "title": "Hướng dẫn Tiện ích trình duyệt",
+  "lastUpdated": "Cập nhật lần cuối",
+  "introduction": "Tài liệu này sẽ hướng dẫn bạn từng bước cách cài đặt và sử dụng tiện ích mở rộng (plugin) trình duyệt 36Flow, giúp bạn quản lý các tài khoản mạng xã hội và đăng tải nội dung một cách thuận tiện hơn.",
+  "recommendedBrowser": {
+    "title": "Trình duyệt khuyến nghị",
+    "content": "Microsoft Edge và Google Chrome. Các ví dụ trong bài hướng dẫn dưới đây được thực hiện trên Google Chrome."
+  },
+  "tableOfContents": "Mục lục",
+  "sections": {
+    "installation": "Cài đặt Tiện ích",
+    "manualInstall": "Cài đặt thủ công",
+    "manualInstallDesc": "Áp dụng khi tải bản mới nhất từ kênh GitHub hoặc site nội địa",
+    "authorize": "Cấp quyền cho Tiện ích",
+    "loginAccount": "Đăng nhập tài khoản mạng xã hội",
+    "syncAccount": "Đồng bộ tài khoản"
+  },
+  "steps": {
+    "step1": {
+      "title": "Bước 1: Mở hộp thoại quản lý Tiện ích",
+      "content": "Tại trang giao diện của nền tảng 36Flow, nhấp vào biểu tượng tiện ích ở góc trên bên phải để mở hộp thoại quản lý tiện ích trình duyệt.",
+      "caption": "Nhấp vào nút Tiện ích mở rộng ở góc trên bên phải"
+    },
+    "step2": {
+      "title": "Bước 2: Tải xuống Tiện ích mở rộng",
+      "content": "Lựa chọn phương thức tải xuống trong hộp thoại và nhấp để tải gói cài đặt tiện ích về máy.",
+      "caption": "Chọn một kênh tải xuống trong hộp thoại tiện ích",
+      "note": "Lưu ý về các kênh tải xuống:",
+      "channels": {
+        "chrome": {
+          "title": "Cửa hàng Chrome trực tuyến:",
+          "content": " Chúng tôi khuyến nghị cài đặt từ Cửa hàng Chrome trực tuyến, tuy nhiên quá trình duyệt ứng dụng của chợ có thể mất thời gian. Khi các tính năng mới được phát hành sớm, phiên bản trên Cửa hàng Chrome trực tuyến có thể vẫn là bản cũ hơn. Nếu bạn chưa cần trải nghiệm ngay các tính năng mới nhất, bạn có thể chờ chợ duyệt xong. Phiên bản cài từ Cửa hàng Chrome trực tuyến cũng sẽ tự động cập nhật. Nếu bạn cần gói cài đặt mới nhất ngay lập tức, vui lòng sử dụng kênh Tải xuống từ site nội địa hoặc Tải xuống từ GitHub."
+        },
+        "github": {
+          "title": "Tải xuống từ phiên bản GitHub mới nhất:",
+          "content": " Kênh này luôn cung cấp gói cài đặt tiện ích mới nhất. Các bản cập nhật tiện ích trình duyệt mới sẽ được phát hành tại đây trước, sau đó mới nộp lên Cửa hàng Chrome trực tuyến (nơi thường mất thêm 4-5 ngày để xét duyệt)."
+        },
+        "china": {
+          "title": "Tải xuống từ site nội địa mới nhất:",
+          "content": " Dành cho người dùng tại Trung Quốc đại lục không thể truy cập Cửa hàng Chrome trực tuyến, bạn có thể tải xuống gói cài đặt tiện ích mới nhất từ kênh này."
+        }
+      },
+      "updateNote": {
+        "prefix": "Lưu ý: Người dùng cài đặt từ site nội địa hoặc GitHub vẫn sẽ nhận được các bản tự động cập nhật từ Cửa hàng Chrome trực tuyến sau khi chợ hoàn tất xét duyệt. Nếu muốn cập nhật sớm hơn, vui lòng tham khảo",
+        "linkText": "hướng dẫn cập nhật thủ công",
+        "suffix": "."
+      }
+    },
+    "step3": {
+      "title": "Bước 3: Kiểm tra trạng thái cài đặt",
+      "content": "Sau khi cài đặt xong, nhấp vào nút tiện ích mở rộng của trình duyệt để kiểm tra xem quá trình cài đặt đã thành công hay chưa.",
+      "caption": "Tìm tiện ích 36Flow trên thanh tiện ích mở rộng của trình duyệt"
+    },
+    "step4": {
+      "title": "Bước 4: Vào trang chi tiết Tiện ích",
+      "content": "Sau khi cài đặt thành công, nhấp vào biểu tượng tiện ích để truy cập vào trang thông tin chi tiết của tiện ích."
+    },
+    "step5": {
+      "title": "Bước 5: Cấp quyền cho Tiện ích mở rộng",
+      "notLoggedInContent": "Nếu bạn chưa đăng nhập trên trang chủ 36Flow, nhấp vào \"Đi tới Trang chủ\" để quay lại trang chủ 36Flow và tiến hành đăng nhập.",
+      "notLoggedInCaption": "Nhấp 'Đi tới Trang chủ' để đăng nhập tài khoản trước",
+      "loggedInContent": "Nếu bạn đã đăng nhập sẵn trên trang chủ 36Flow, nhấp vào \"Ủy quyền ngay\" để hoàn tất cấp quyền.",
+      "loggedInCaption": "Nhấp 'Ủy quyền ngay' để cấp quyền hệ thống cho tiện ích"
+    },
+    "step6": {
+      "title": "Bước 6: Xác nhận Tiện ích đã sẵn sàng",
+      "content": "Phân quyền đã được cấp thành công. Tiếp theo, mở nền tảng 36Flow, tải lại trang và bạn sẽ thấy trạng thái tiện ích hiển thị đã sẵn sàng. Nhấp vào đó để xem chi tiết.",
+      "caption1": "Ủy quyền thành công",
+      "caption2": "Quay lại nền tảng 36Flow để kiểm tra trạng thái tiện ích"
+    },
+    "step7": {
+      "title": "Bước 7: Xem thông tin tài khoản liên kết",
+      "content": "Nếu bạn đã đăng nhập vào các nền tảng mạng xã hội được tiện ích hỗ trợ, bạn sẽ thấy tiện ích đã tự động nhận diện các tài khoản tương ứng.",
+      "loginContent": "Nhấp vào nút \"Tiện ích mở rộng\" để xem trạng thái đăng nhập của tài khoản. Nếu hiển thị chưa đăng nhập, vui lòng truy cập và đăng nhập vào nền tảng mạng xã hội tương ứng trước.",
+      "caption": "Kiểm tra trạng thái đăng nhập tài khoản Xiaohongshu"
+    },
+    "step7b": {
+      "title": "Đăng nhập tài khoản Xiaohongshu",
+      "content": "Nhấp \"Đăng nhập ngay\" để chuyển hướng sang trang chủ Xiaohongshu và thao tác đăng nhập. Sau khi đăng nhập trang chủ, bạn cần đăng nhập thêm vào Trung tâm nhà sáng tạo.",
+      "caption1": "Truy cập nhanh vào Trung tâm nhà sáng tạo từ góc trên bên phải",
+      "caption2": "Sau khi đăng nhập, tải lại trang để thấy tài khoản đã được xác thực thành công",
+      "importantNote": "Lưu ý quan trọng",
+      "importantNoteContent": "Trang chủ Xiaohongshu và Trung tâm nhà sáng tạo yêu cầu đăng nhập riêng biệt. Các tính năng của tiện ích chỉ hoạt động bình thường sau khi cả hai cổng này đều đã đăng nhập thành công."
+    },
+    "step8": {
+      "title": "Bước 8: Đồng bộ tài khoản",
+      "content": "Bạn có thể tiến hành đồng bộ các tài khoản đã nhận diện về hệ thống quản lý tài khoản tại đây. Nhấp vào nút [Đồng bộ], tài khoản sẽ được đồng bộ trực tiếp vào cơ sở dữ liệu của chúng tôi.",
+      "caption": "Nhấp nút 'Đồng bộ' để đưa tài khoản lên hệ thống"
+    },
+    "step9": {
+      "title": "Xem kết quả đồng bộ tài khoản",
+      "content": "Quay lại trang chủ 36Flow và nhấp vào mục \"Kênh của tôi\" để truy cập vào trang quản lý tài khoản.",
+      "caption1": "Nhấp 'Kênh của tôi' để vào trang quản lý tài khoản",
+      "caption2": "Bạn có thể thấy tài khoản Xiaohongshu đã được đồng bộ thành công"
+    },
+    "complete": {
+      "title": "Hoàn tất",
+      "content": "Giờ đây bạn đã có thể bắt đầu sử dụng nền tảng 36Flow một cách bình thường!"
+    }
+  },
+  "manualInstall": {
+    "tip": "Gợi ý",
+    "tipPrefix": "Nếu bạn đã cài đặt thành công tiện ích từ Cửa hàng Chrome trực tuyến, bạn có thể bỏ qua phần này và chuyển ngay tới mục",
+    "tipLinkText": "Cấp quyền cho Tiện ích",
+    "tipSuffix": "để tiếp tục.",
+    "step1": {
+      "title": "Truy cập trang quản lý Tiện ích mở rộng",
+      "content": "Nhấp vào menu biểu tượng ba dấu chấm ở góc trên bên phải của trình duyệt, sau đó nhấp chọn để truy cập vào trang \"Quản lý các tiện ích mở rộng\"."
+    },
+    "step2": {
+      "title": "Kích hoạt Chế độ nhà phát triển",
+      "content": "Tại góc trên bên phải của trang quản lý tiện ích mở rộng, tiến hành bật công tắc \"Chế độ dành cho nhà phát triển\" (Developer mode)."
+    },
+    "step3": {
+      "title": "Tìm tệp tin cài đặt đã tải về",
+      "content": "Mở thư mục tải xuống (Downloads) trên máy tính của bạn và tìm tệp tin gói cài đặt tiện ích có định dạng đuôi `.crx`."
+    },
+    "step4": {
+      "title": "Kéo thả gói cài đặt vào trình duyệt",
+      "content": "Thực hiện kéo tệp tin tiện ích `.crx` từ thư mục máy tính và thả trực tiếp vào vùng không gian quản lý tiện ích của trình duyệt."
+    },
+    "step5": {
+      "title": "Xác nhận cài đặt Tiện ích mở rộng",
+      "content": "Nhấp vào nút \"Thêm tiện ích mở rộng\" (Add extension) trong hộp thoại xác nhận để hoàn tất cài đặt."
+    },
+    "step6": {
+      "title": "Tắt Chế độ nhà phát triển",
+      "content": "Sau khi quá trình cài đặt hoàn tất thành công, bạn có thể tắt cấu hình Chế độ dành cho nhà phát triển để trình duyệt hoạt động ổn định hơn."
+    }
+  },
+  "faq": {
+    "title": "Câu hỏi thường gặp (FAQ)",
+    "q1": {
+      "question": "Tại sao tôi đã đăng nhập vào Xiaohongshu nhưng tiện ích vẫn báo chưa đăng nhập?",
+      "answer": "Có thể bạn mới chỉ đăng nhập vào Trang chủ Xiaohongshu mà chưa đăng nhập vào Trung tâm nhà sáng tạo. Trên giao diện trang chủ Xiaohongshu, vui lòng nhấp vào nút ở góc trên bên phải để chuyển hướng nhanh và đăng nhập vào Trung tâm nhà sáng tạo Xiaohongshu."
+    }
+  },
+  "viewGuide": "Xem hướng dẫn"
+}

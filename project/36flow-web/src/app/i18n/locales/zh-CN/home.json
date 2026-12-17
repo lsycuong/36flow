@@ -1,0 +1,727 @@
+{
+  "dropToUpload": "松手上传文件",
+  "announcement": {
+    "text": "36Flow 使用 Agent 来完成你所有的内容需求，期间会调用大量工具，执行时间会稍久，您可以随时退出，稍后再来查看任务的完成情况。"
+  },
+  "releaseBanner": {
+    "tag": "Release v0.8.0",
+    "text": "通过插件和繁荣的市场构建和扩展AI工作流程。"
+  },
+  "header": {
+    "logo": "36Flow",
+    "nav": {
+      "home": "首页",
+      "marketplace": "市场",
+      "pricing": "价格",
+      "status": "状态",
+      "docs": "文档",
+      "blog": "博客",
+      "download": "下载",
+      "brand": "品牌",
+      "resources": "资源"
+    },
+    "getStarted": "立即开始"
+  },
+  "hero": {
+    "stars": "105.2k",
+    "starsText": "stars on",
+    "github": "GitHub",
+    "title": "成为最好用的内容营销\nAI Agent",
+    "subtitle": "从今天起，使用AI轻松管理你的社交媒体。36FLOW提供从灵感创意、内容制作，内容分发内容互动管理等一站式能力，让AI触手可及。",
+    "getStarted": "立即开始",
+    "useMobilePhone": "使用移动设备"
+  },
+  "seo": {
+    "title": "36Flow - AI Agent 全自动社媒运营：批量养号、爆款短视频生成、多平台矩阵分发与互动增长",
+    "description": "AI Agent 助您实现批量矩阵养号与多平台一键发布：长效规划数月排期、自动撰写高转化文案、轻松生成爆款短视频，一键同步分发至抖音/视频号/小红书/快手并自动互动暖场，只需一句指令即可全自动运转。",
+    "keywords": "AI Agent批量养号, AI Agent短视频, 多平台矩阵发布, 一键分发, 跨平台互动增长, AI营销Agent, 自动写文案, 36Flow"
+  },
+  "agentGenerator": {
+    "title": "有什么可以帮你的？",
+    "subtitle": "你的AI运营员工",
+    "description": "描述你的想法，AI将自动创作内容并一键发布到15+个平台。"
+  },
+  "aiGeneration": {
+    "inputPlaceholder": "输入你想创作的内容，AI将为你生成完整的作品...",
+    "generateButton": "开始创作",
+    "generating": "创作中...",
+    "emptyPromptAlert": "请输入生成内容的提示词",
+    "createTaskFailed": "创建任务失败",
+    "uploadSuccess": "图片上传成功",
+    "uploadFailed": "图片上传失败，请重试",
+    "taskCreatedSuccess": "任务创建成功",
+    "thinking": "AI思考中...",
+    "topicPrefix": "创作主题：",
+    "generatedTitlePrefix": "生成主题：",
+    "descriptionPrefix": "📄 ",
+    "failedReasonPrefix": "失败原因: ",
+    "taskTimeout": "任务超时，请稍后重试",
+    "status": {
+      "thinking": "AI思考中...",
+      "waiting": "等待处理...",
+      "generatingContent": "内容生成中",
+      "generatingImage": "图片生成中",
+      "generatingVideo": "视频生成中",
+      "generatingText": "文本生成中",
+      "completed": "生成完成！",
+      "failed": "生成失败",
+      "cancelled": "已取消"
+    },
+    "channelAuthRequired": "请先添加并授权频道",
+    "channelAuthExpired": "频道授权已过期，请重新授权",
+    "channelNotSupported": "该平台暂不支持直接发布",
+    "taskStopped": "已停止生成",
+    "stopTaskFailed": "停止任务失败",
+    "newConversation": "已开启新对话",
+    "generatingWarning": "正在生成中，请先停止当前任务",
+    "conversationId": "对话ID",
+    "startNewConversation": "开启新对话",
+    "currentCost": "本次耗费",
+    "aiGenerationProcess": "AI 生成过程",
+    "waitingAiResponse": "等待 AI 响应...",
+    "uploadImage": "上传图片",
+    "removeImage": "移除图片",
+    "agentMode": "Agent 模式",
+    "imageGeneration": "图片生成",
+    "videoGeneration": "视频生成",
+    "draftBox": "草稿箱",
+    "batchPublish": "批次发布",
+    "stopGeneration": "停止生成",
+    "sendMessage": "发送消息",
+    "inspirationPrompt": "灵感来了?一句话帮你开始创作",
+    "onboardingTitle": "想要创作不知道如何下手？",
+    "onboardingDescription": "一句话帮你创作",
+    "gotIt": "知道了",
+    "saveDraftFailed": "保存草稿失败",
+    "saveDraftSuccess": "草稿保存成功",
+    "noDraftGroupFound": "未找到可用的草稿分组，请先创建分组",
+    "noDraftGroup": "未找到可用的草稿分组",
+    "unknownError": "未知错误",
+    "needAddChannel": "需要添加频道",
+    "channelNotAdded": "检测到您还没有添加{platform}频道，是否前往添加？",
+    "goAdd": "去添加",
+    "cancel": "取消",
+    "channelAuthExpiredTitle": "频道授权已过期",
+    "channelAuthExpiredContent": "您的频道授权已过期，是否重新授权？",
+    "reauthorize": "重新授权",
+    "needLoginChannel": "需要登录频道",
+    "needLogin": "需要登录",
+    "pleaseLoginChannel": "请先登录该频道账号",
+    "goLogin": "去登录",
+    "needBindChannel": "连接频道",
+    "needBindChannelTitle": "连接频道",
+    "needBindChannelContent": "未找到 {{platform}} 账号，请先添加 {{platform}} 账号后再发布",
+    "goBind": "添加频道",
+    "platformRequiresPlugin": "该平台需要使用插件发布，请先授权插件",
+    "needAuthorizePlugin": "需要授权插件",
+    "pluginAuthorizeDescription": "该平台需要使用插件发布，请点击这里授权插件",
+    "noAccountFound": "未找到该平台的账号，请先添加账号",
+    "publishTaskSubmitted": "发布任务已提交到插件",
+    "publishingViaPlugin": "正在通过插件发布...",
+    "pluginPublishFailed": "插件发布失败"
+  },
+  "plugin": {
+    "platformNeedsPlugin": "该平台需要使用插件发布，请先授权插件",
+    "authorizePluginTitle": "需要授权插件",
+    "authorizePluginDescription": "该平台需要使用插件发布，请点击这里授权插件",
+    "noAccountFound": "未找到该平台的账号，请先添加账号",
+    "publishTaskSubmitted": "发布任务已提交到插件",
+    "publishingViaPlugin": "正在通过插件发布...",
+    "publishFailed": "插件发布失败"
+  },
+  "status": {
+    "generatingInProcess": "正在生成中，请先停止当前任务",
+    "stopGenerating": "停止生成",
+    "sendMessage": "发送消息"
+  },
+  "messages": {
+    "generatingInProcessStopFirst": "正在生成中，请先停止当前任务",
+    "newConversationStarted": "已开启新对话",
+    "draftSavedSuccessfully": "草稿保存成功",
+    "saveDraftFailed": "保存草稿失败",
+    "noDraftGroupFound": "未找到可用的草稿分组，请先创建分组",
+    "createDraftGroupFirst": "未找到可用的草稿分组"
+  },
+  "platformNames": {
+    "douyin": "抖音",
+    "xhs": "小红书",
+    "wxSph": "微信视频号",
+    "KWAI": "快手",
+    "youtube": "YouTube",
+    "wxGzh": "微信公众号",
+    "bilibili": "B站",
+    "twitter": "Twitter",
+    "tiktok": "TikTok",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "threads": "Threads",
+    "pinterest": "Pinterest",
+    "linkedin": "LinkedIn"
+  },
+  "channel": {
+    "addChannelRequiredTitle": "需要添加频道",
+    "addChannelRequiredContent": "检测到您还没有添加{platform}频道，是否前往添加？",
+    "goToAdd": "去添加",
+    "authExpiredTitle": "频道授权已过期",
+    "authExpiredContent": "您的频道授权已过期，是否重新授权？",
+    "reauthorize": "重新授权",
+    "loginRequiredTitle": "需要登录频道",
+    "loginRequiredContent": "请先登录该频道账号",
+    "goToLogin": "去登录"
+  },
+  "guide": {
+    "aiInputTitle": "想要创作不知道如何下手？",
+    "aiInputDescription": "一句话帮你创作"
+  },
+  "download": {
+    "downloadNow": "立即下载"
+  },
+  "wechat": {
+    "officialAccount": "微信公众号",
+    "communityOfficialAccount": "社区公众号"
+  },
+  "brandBar": {
+    "title": "支持的社交媒体平台"
+  },
+  "buildSection": {
+    "badge": "功能1",
+    "title": "Content Publishing — 一键发布 · 多平台触达",
+    "titleBlue": "从创意灵感到多平台分发，再到数据分析和商业化",
+    "features": {
+      "hotTopic": {
+        "title": "多平台分发",
+        "description": "支持全球最多主流社交平台（Douyin, Kwai, Wechat, Bilibili, Rednote, Facebook, Instagram, TikTok, LinkedIn, Threads, YouTube, Pinterest, X）。"
+      },
+      "international": {
+        "title": "日历编排",
+        "description": "像操作日历一样规划内容，实现多平台协同发布。"
+      }
+    },
+    "carouselHint": "使用滚轮切换图片"
+  },
+  "hotspotSection": {
+    "badge": "功能2",
+    "title": "Content Hotspot — 爆款灵感引擎",
+    "titleBlue": "爆款案例库与趋势捕捉",
+    "features": {
+      "hotTopic": {
+        "title": "爆款案例库",
+        "description": "随时查看他人如何打造 10,000+ 点赞的内容。"
+      },
+      "international": {
+        "title": "趋势捕捉",
+        "description": "快速发现流行趋势，降低创作焦虑。"
+      }
+    },
+    "carouselHint": "使用滚轮切换图片"
+  },
+  "searchSection": {
+    "badge": "功能3",
+    "title": "Content Search — 品牌与市场洞察",
+    "titleBlue": "品牌监控与内容搜索",
+    "features": {
+      "hotTopic": {
+        "title": "品牌监控",
+        "description": "实时追踪品牌相关讨论，第一时间响应。"
+      },
+      "international": {
+        "title": "内容搜索",
+        "description": "找到目标帖子和话题，高效互动，精准拓展市场。"
+      }
+    },
+    "carouselHint": "使用滚轮切换图片"
+  },
+  "commentsSection": {
+    "badge": "功能4",
+    "title": "Comments Search — 精准用户挖掘",
+    "titleBlue": "智能评论搜索与精准转化",
+    "features": {
+      "hotTopic": {
+        "title": "智能评论搜索",
+        "description": "快速发现\"求链接\"\"怎么购买\"等高转化信号。"
+      },
+      "international": {
+        "title": "精准转化",
+        "description": "主动回复，提升流量变现效率。"
+      }
+    },
+    "carouselHint": "使用滚轮切换图片"
+  },
+  "connectSection": {
+    "badge": "功能5",
+    "title": "Content Engagement — 互动与增长引擎",
+    "titleBlue": "统一后台与主动运营",
+    "features": {
+      "creation": {
+        "title": "统一后台",
+        "description": "集中管理所有内容，互动零遗漏。"
+      },
+      "distribution": {
+        "title": "主动运营",
+        "description": "参与热门话题，与潜在用户双向互动。把\"被动内容运营\"变成\"主动流量经营\"。"
+      }
+    },
+    "carouselHint": "使用滚轮切换图片"
+  },
+  "upcomingSection": {
+    "badge": "即将上线",
+    "title": "AI 驱动的全链路内容增长与变现平台",
+    "titleBlue": "即将上线功能，敬请期待",
+    "features": {
+      "smartImport": {
+        "title": "智能导入",
+        "description": "直接导入历史内容，快速编辑、二次分发。例如：小红书创作者可一键同步到 YouTube，让更多用户看到。"
+      },
+      "analytics": {
+        "title": "Content Analytics — 全景化数据视图",
+        "description": "多平台对比：一个平台不给流量，不代表所有平台不给。全链路监控：追踪内容表现，助力打造下一个百万博主。"
+      },
+      "aiCreation": {
+        "title": "AI Content Creation — 全流程 AI 助手",
+        "description": "AI 文案生成：自动生成标题、描述，高效产出。AI 评论生成：主动出击，获取流量。图文卡片生成，全流程加速创作。支持主流 AI 视频模型和图片模型。"
+      },
+      "marketplace": {
+        "title": "Content Marketplace — 内容交易与变现",
+        "description": "创作者变现：在平台直接出售内容，让优质作品快速找到买家。品牌采购：企业可直接购买现成内容，节省时间与成本。让创作变成收益 —— Let's use AI to earn. Let's earn money together!"
+      }
+    }
+  },
+  "downloadSection": {
+    "title": "随时随地开始创作",
+    "titleBlue": "移动端也能轻松管理",
+    "description": "借助 AI ToEarn 移动应用，您的创作不再局限于桌面端。我们还为您提供App移动应用，随时随地释放您的创造力，仅需一部手机即可！",
+    "qrCodeText": "扫描二维码下载",
+    "appStore": {
+      "text": "Download on the",
+      "store": "App Store"
+    },
+    "googlePlay": {
+      "text": "GET IT ON",
+      "store": "Google Play"
+    }
+  },
+  "enterpriseSection": {
+    "badge": "企业级服务",
+    "title": "专业的AI自媒体解决方案",
+    "titleBlue": "助力企业营销成功",
+    "subtitle": "企业级AI营销转型不仅需要工具，更需要稳固的基础设施。AI ToEarn 提供可靠的平台，将AI内容创作能力分发到多个部门，实现无与伦比的营销效率。"
+  },
+  "statsSection": {
+    "stats": {
+      "users": {
+        "number": "50K+",
+        "label": "用户"
+      },
+      "platforms": {
+        "number": "15+",
+        "label": "社交平台"
+      },
+      "countries": {
+        "number": "100+",
+        "label": "国家地区"
+      },
+      "content": {
+        "number": "5M+",
+        "label": "内容发布"
+      }
+    },
+    "testimonial": {
+      "quote": "在内容营销竞争激烈的今天，快速验证和创作工具不仅有帮助，更是生存必需品。对于我们这样的营销公司来说，AI ToEarn 在这个AI前沿为我们提供了不可或缺的价值。",
+      "author": "李明",
+      "title": "某知名MCN机构 内容运营总监"
+    },
+    "caseStudies": {
+      "timeSaved": {
+        "title": "预计每年节省创作时间",
+        "number": "50,000 小时"
+      },
+      "aiAssistant": {
+        "title": "AI营销助手：为500+企业客户提供跨平台内容分发服务"
+      }
+    }
+  },
+  "communitySection": {
+    "badge": "社区生态",
+    "title": "加入我们的",
+    "titleBlue": "活跃创作者社区",
+    "subtitle": "AI ToEarn 由全球AI内容创作者社区共同推动。加入我们，一起探索AI内容营销的无限边界。",
+    "buttons": {
+      "wechat": "微信群组",
+      "community": "创作者交流群"
+    },
+    "wechatPopup": "扫码关注微信公众号",
+    "communityPopup": "扫码加入社区群",
+    "stats": {
+      "downloads": {
+        "number": "20万+",
+        "label": "下载量"
+      },
+      "members": {
+        "number": "15K",
+        "label": "社区成员"
+      },
+      "creators": {
+        "number": "500+",
+        "label": "活跃创作者"
+      }
+    }
+  },
+  "footer": {
+    "resources": {
+      "title": "资源",
+      "links": {
+        "docs": "文档",
+        "blog": "博客",
+        "download": "下载",
+        "education": "教育",
+        "partner": "合作伙伴",
+        "support": "服务支持",
+        "roadmap": "产品线路图"
+      }
+    },
+    "company": {
+      "title": "公司",
+      "links": {
+        "talk": "联系我们",
+        "terms": "服务条款",
+        "privacy": "隐私政策",
+        "cookies": "Cookie 设置",
+        "data": "数据删除引导",
+        "marketplace": "市场协议",
+        "brand": "品牌指南"
+      }
+    },
+    "description": "AI ToEarn 自媒体运营平台一站式解决方案，从灵感创意到内容制作，从内容分发到内容互动管理",
+    "social": {
+      "github": "GitHub",
+      "discord": "Discord",
+      "youtube": "YouTube",
+      "linkedin": "LinkedIn",
+      "twitter": "Twitter"
+    },
+    "bigText": "Let's Use AI To",
+    "copyright": "© 2025 36Flow, Corp.",
+    "tagline": "",
+    "dataDeletion": {
+      "title": "Data Deletion Instructions",
+      "prelaunch": "Our application is currently in pre-launch phase and does not store real user data. If you have interacted with our test systems, contact us for data removal.",
+      "standardTitle": "Standard Procedure (Post-Launch):",
+      "standardSteps": [
+        "Log in to your 36Flow account",
+        "Navigate to Settings > Privacy",
+        "Click \"Request Account Deletion\"",
+        "Confirmation will be sent to your registered email"
+      ],
+      "contactTitle": "Contact for Assistance:",
+      "contactEmail": "Email: metat@36flowing.com (Pre-launch inquiries only)"
+    }
+  },
+  "ecosystemDiagram": {
+    "titlePrefix": "100% 自动",
+    "titleHighlight": "视频制作流程",
+    "subtitle": "无需技术经验，只需简单几步即可将创意转化为跨12+社交平台的爆款视频流。",
+    "stat1Val": "快 10 倍",
+    "stat1Label": "对比人工制作",
+    "stat2Val": "12+ 平台",
+    "stat2Label": "全网一键同步发布",
+    "stat3Val": "24/7 全自动",
+    "stat3Label": "无需人工守候",
+    "stat4Val": "+340% 播放量",
+    "stat4Label": "互动爆发式增长",
+    "stepLabel": "步骤",
+    "impactBadge": "实际效果",
+    "oneClickOperation": "一键极简操作",
+    "fullyAutomated": "全自动运行",
+    "stage1": {
+      "title": "生成脚本与视频渲染",
+      "subtitle": "自动扫描热门趋势灵感，撰写吸睛脚本并渲染3D视频",
+      "badge": "AI 视频生成",
+      "feat1": "自动扫描抖音、TikTok、YouTube热门视频灵感",
+      "feat2": "AI撰写3秒黄金黄金开头黄金吸睛脚本",
+      "feat3": "情感化AI配音，媲美专业主持人的自然音色",
+      "feat4": "将普通图片转化为清晰的3D动画效果",
+      "summaryQuote": "只需提供1个链接或主题，AI将在30秒内为你完成高质量视频。",
+      "m1Label": "生成速度",
+      "m1Val": "< 30 秒",
+      "m2Label": "AI 配音",
+      "m2Val": "99% 自然",
+      "m3Label": "3D 风格",
+      "m3Val": "24+ 精选模板"
+    },
+    "stage2": {
+      "title": "自动剪辑与字幕压制",
+      "subtitle": "自动翻译多语种，压制炫酷花字字幕并优化视频比例",
+      "badge": "自动剪辑",
+      "feat1": "准确的多语种翻译 (中、英、越、日等)",
+      "feat2": "自动生成高亮逐字生动花字字幕",
+      "feat3": "自动擦除旧Logo并打上你的品牌水印",
+      "feat4": "智能裁剪并优化短视频标准比例 (TikTok/Shorts/Reels)",
+      "summaryQuote": "无需剪辑技巧，AI自动清理画面并压制吸睛字幕。",
+      "m1Label": "翻译准确率",
+      "m1Val": "99.4%",
+      "m2Label": "字幕特效",
+      "m2Val": "炫酷生动",
+      "m3Label": "处理速度",
+      "m3Val": "实时处理"
+    },
+    "stage3": {
+      "title": "自动发布与评论互动",
+      "subtitle": "多平台定时发布，AI助手全天候维护并回复粉丝评论",
+      "badge": "自动发布",
+      "feat1": "自动发布至 YouTube Shorts, TikTok, Facebook 粉丝专页",
+      "feat2": "智能推荐流量最高的高峰黄金发布时段",
+      "feat3": "AI助手24/7自动回复客户评论",
+      "feat4": "详细的粉丝互动与数据增长分析报告",
+      "summaryQuote": "系统24/7全自动运转，让你的频道持续更新并保持涨粉。",
+      "m1Label": "支持平台",
+      "m1Val": "12+ 主流平台",
+      "m2Label": "播放增长",
+      "m2Val": "+340% 播放",
+      "m3Label": "运行模式",
+      "m3Val": "24/7 全自动"
+    }
+  },
+  "ecosystem": {
+    "title": "一图解读 36Flow",
+    "subtitle": "AI驱动的内容创作与变现生态闭环",
+    "creator": "内容创作者",
+    "consumer": "内容需求者",
+    "publish": "内容发布",
+    "publishDesc": "一键多平台分发",
+    "publishDetails": [
+      "抖音、小红书（Rednote）、视频号、快手、哔哩哔哩、微信公众号",
+      "TikTok、YouTube、Facebook、Instagram、Threads、Twitter（X）、Pinterest、LinkedIn"
+    ],
+    "create": "内容制作",
+    "createDesc": "AI生成视频、图片、文案",
+    "createDetails": [
+      "视频生成：Veo3.1、Sora-2",
+      "图片生成与编辑：Nano banana Pro、GPT-image-1.5",
+      "视频剪辑：视频合成、混编、旋转、分割、变速、裁剪、出入场动画、特效、音效、花字、转场、滤镜等",
+      "视频理解：基于多模态大模型的视频理解",
+      "视频转绘：将真人视频转绘为动漫风、卡通风、素描风",
+      "视频翻译：音色克隆、口型匹配，支持中、英、日、韩、德、法、俄、泰、西班牙、葡萄牙、意大利等多语种输出",
+      "智能切片：从短剧、电视、直播等长视频中智能提取高光精彩片段"
+    ],
+    "manage": "内容管理",
+    "manageDesc": "自动点赞、收藏、评论",
+    "manageDetails": [
+      "自动对特定内容进行点赞、收藏、评论等操作"
+    ],
+    "analyze": "内容分析",
+    "analyzeDesc": "全网热点与创意灵感",
+    "analyzeDetails": [
+      "全网热点",
+      "创意灵感"
+    ],
+    "dashboard": "数据看板",
+    "dashboardDesc": "全网数据一站式整合分析",
+    "dashboardDetails": [
+      "全网数据一站式整合分析"
+    ],
+    "trade": "内容交易",
+    "sell": "卖",
+    "buy": "买",
+    "platforms": "支持平台",
+    "features": {
+      "video": "视频生成：Veo3.1、Sora-2",
+      "image": "图片生成与编辑：Nano banana Pro、GPT-image-1.5",
+      "edit": "视频剪辑：视频合成、混编、旋转、分割、变速、裁剪、出入场动画、特效、音效、花字、转场、滤镜等",
+      "understand": "视频理解：基于多模态大模型的视频理解",
+      "style": "视频转绘：将真人视频转绘为动漫风、卡通风、素描风",
+      "translate": "视频翻译：音色克隆、口型匹配，支持中、英、日、韩、德、法、俄、泰、西班牙、葡萄牙、意大利等多语种输出",
+      "clip": "智能切片：从短剧、电视、直播等长视频中智能提取高光精彩片段"
+    }
+  },
+  "exploreFeatures": "探索",
+  "collapseFeatures": "收起",
+  "growthEngine": {
+    "header": {
+      "title": "AI Agent 全自动运营与自增长引擎",
+      "subtitle": "全流程自动化接管：长效养号战役、文案撰写、爆款视频生成、多平台一键发布与24/7全天候私域互动获客。"
+    },
+    "marquee": {
+      "title": "28 项全自动化运营实战技能",
+      "subtitle": "涵盖从灵感构思、文案撰写、短视频制作到多渠道矩阵分发和全天候自动客服的全套能力。"
+    },
+    "layers": {
+      "strategy": {
+        "title": "战役规划与长效自动养号",
+        "subtitle": "自动化规划数周至数月的长效内容日历，撰写高转化销售文案与爆款短视频脚本，告别灵感枯竭。",
+        "cap1": "长效自动养号日程规划：提前拟定数周或数月的内容发布路线，科学配比价值干货与带货转化内容。",
+        "cap2": "一键自动撰写文案与分镜脚本：根据目标客户画像一键生成高转化营销文案与黄金3秒开头脚本。",
+        "cap3": "品牌风格与人设统一度：确保所有发布的文案、画面与语气风格高度契合您的品牌调性。",
+        "metric1Val": "长效规划",
+        "metric1Lbl": "按周、月、季度自动排期",
+        "metric2Val": "一键生成",
+        "metric2Lbl": "爆款文案与分镜脚本",
+        "metric3Val": "+45%",
+        "metric3Lbl": "自然互动率显著提升"
+      },
+      "distribution": {
+        "title": "多平台矩阵分发与自动化运营",
+        "subtitle": "一键同步发布至全网主流社交媒体，自动暖场互动，全天候全自动看店守号。",
+        "cap1": "多平台矩阵批量发布：一键同时分发至微信视频号、抖音、快手、小红书及海外各大社媒平台。",
+        "cap2": "自动化互动控评与暖场：自动在评论区生成真实自然的引导评论，激活互动热度，带动算法推流。",
+        "cap3": "24/7 全天候自动客服与答疑：全天候实时回复产品咨询与询价私信，秒级响应并自动过滤垃圾广告。",
+        "metric1Val": "8+ 平台",
+        "metric1Lbl": "一键矩阵同步分发",
+        "metric2Val": "24/7",
+        "metric2Lbl": "全自动看店与私域互动",
+        "metric3Val": "0 秒",
+        "metric3Lbl": "线索秒级响应"
+      },
+      "creative": {
+        "title": "自动化短视频与视觉生成",
+        "subtitle": "将创意瞬间转化为成品爆款短视频与高点击吸睛海报，无需剪辑或设计基础。",
+        "cap1": "端到端短视频全自动生成：包含完整脚本分镜、拟真AI情感配音、高品质画面与动态花字字幕。",
+        "cap2": "高点击率商品海报与封面制作：一键生成清晰抓人眼球的营销海报与视频封面，大幅提升点击率。",
+        "cap3": "长视频高光片段智能切片：自动抓取访谈、直播或播客中的高潮爆点，快速剪裁为多条吸睛短视频。",
+        "metric1Val": "2K / 4K",
+        "metric1Lbl": "高清超清画质输出",
+        "metric2Val": "全自动",
+        "metric2Lbl": "拟真配音与动态字幕",
+        "metric3Val": "全兼容",
+        "metric3Lbl": "竖版短视频/横版大片"
+      },
+      "intel": {
+        "title": "热点雷达与竞品情报洞察",
+        "subtitle": "全天候追踪全网最新爆款趋势，逆向拆解竞品百万播放视频逻辑，让您的账号永远走在风口前沿。",
+        "cap1": "热门话题与趋势雷达捕捉：敏锐发现抖音与小红书新兴爆款话题、流行BGM，助您抢先借势跟进。",
+        "cap2": "竞品百万爆款视频拆解：深度分析竞品爆款视频的黄金开头与留存技巧，复制成功经验。",
+        "cap3": "买家情绪与心理诉求监听：深度捕捉意向买家在价格、质量上的真实顾虑与痛点，精准优化营销策略。",
+        "metric1Val": "实时更新",
+        "metric1Lbl": "最新全网热点趋势",
+        "metric2Val": "全平台",
+        "metric2Lbl": "社媒全景监控",
+        "metric3Val": "100%",
+        "metric3Lbl": "落地实操创意方案"
+      }
+    },
+    "scenarios": {
+      "title": "一键调用 AI Agent 预设作战剧本",
+      "subtitle": "点击下方任意剧本即可自动填入上方聊天框并立即开始执行。",
+      "toastSuccess": "已将指令成功加载至上方输入框！",
+      "s1Title": "长效养号运营方案与自动定时发帖",
+      "s1Prompt": "请为我制定一份为期数月的自动化长效养号规划，自动撰写文案并在每日高互动黄金时段定时发布至各大平台。",
+      "s2Title": "多平台矩阵批量发布与互动暖场",
+      "s2Prompt": "撰写一篇新产品促销优惠推文，一键同步发布至全部关联的社媒主页，并在评论区自动回复客户询价。",
+      "s3Title": "追随最新行业热点生成爆款短视频",
+      "s3Prompt": "搜寻我所在行业当下的热门趋势，撰写前3秒强抓人眼球的脚本，并生成包含AI配音与字幕的完整短视频。",
+      "s4Title": "竞品爆款拆解与爆单套路逆向分析",
+      "s4Prompt": "分析同行过去一周播放量最高的爆款视频，剖析其爆火原因并为我的账号提供3个极具实操性的改进思路。"
+    },
+    "ribbon": {
+      "stat1Val": "10x",
+      "stat1Lbl": "大幅节省账号运营时间",
+      "stat2Val": "+300%",
+      "stat2Lbl": "自然流量触达显著增加",
+      "stat3Val": "8+ 平台",
+      "stat3Lbl": "一键多端极速分发",
+      "stat4Val": "24/7",
+      "stat4Lbl": "全天候自动看守与互动"
+    },
+    "capabilities": {
+      "cmoStrategy": {
+        "title": "长效自动养号规划与排期",
+        "desc": "制定详细的跨周、跨月内容排期表，合理分配干货分享与商业转化内容比例。"
+      },
+      "oneClickScript": {
+        "title": "一键自动撰写文案与分镜脚本",
+        "desc": "一键快速生成击中客户痛点的营销文案、促销推文与短视频分镜剧本。"
+      },
+      "brandDna": {
+        "title": "品牌人设与调性风格塑造",
+        "desc": "确保发布的每一条图文与视频都严格保持品牌专属的语气口吻与视觉格调。"
+      },
+      "storyboard": {
+        "title": "视频分镜与拍摄脚本规划",
+        "desc": "提供详细的分镜机位、动作台词与道具指引，新手也能轻松拍摄大片。"
+      },
+      "topicTag": {
+        "title": "热门标签与爆款选题推荐",
+        "desc": "智能挖掘最易被算法抓取的行业热门标签与选题，大幅提升自然曝光量。"
+      },
+      "seo": {
+        "title": "社媒搜索关键词排名优化",
+        "desc": "巧妙融入高频搜索关键词，让目标客户一搜就能排在前列找到您的主页。"
+      },
+      "multiPlatform": {
+        "title": "多平台矩阵批量发布",
+        "desc": "一键同步分发至抖音、快手、视频号、小红书及海外各大社媒，节省90%时间。"
+      },
+      "botAutoReply": {
+        "title": "24/7 全天候自动客服与答疑",
+        "desc": "全天候实时解答价格咨询与产品疑问，秒级响应并自动过滤垃圾不良广告。"
+      },
+      "smartTime": {
+        "title": "智能黄金发帖时段推荐",
+        "desc": "自动分析粉丝与目标人群在线高峰时段，智能建议最佳发布时机。"
+      },
+      "platformAdapt": {
+        "title": "多渠道排版自适应调整",
+        "desc": "自动适配各平台横竖画幅、字数限制与排版规则，保持最佳展示效果。"
+      },
+      "commentAssistant": {
+        "title": "全渠道私信评论统一收件箱",
+        "desc": "集中汇聚多渠道留言与私信，智能生成高情商快捷回复，高效促成转化。"
+      },
+      "schedule": {
+        "title": "可视化内容排期日历",
+        "desc": "通过清晰直观的日历看板全景掌控周度与月度内容节奏，随时拖拽调整。"
+      },
+      "workflow": {
+        "title": "端到端全自动闭环工作流",
+        "desc": "从灵感构思、文案创作、视频渲染到多端分发与数据汇总全流程自动运转。"
+      },
+      "videoGenerate": {
+        "title": "端到端短视频全自动生成",
+        "desc": "脚本一键自动渲染为包含分镜、拟真AI配音与精美花字字幕的高清成片。"
+      },
+      "imageGenerate": {
+        "title": "营销海报与吸睛配图设计",
+        "desc": "一键合成符合品牌视觉标准的商品宣传海报与高点击配图，告别昂贵美工。"
+      },
+      "highlight": {
+        "title": "长视频高光精彩切片",
+        "desc": "智能识别长视频、直播或播客中的高能亮点，自动剪裁为多条吸睛短视频。"
+      },
+      "videoTranslation": {
+        "title": "多语言视频翻译与声线克隆",
+        "desc": "高精度跨语种字幕翻译与母语级拟真配音，助力品牌无障碍拓展海外市场。"
+      },
+      "coverSuggestion": {
+        "title": "高点击吸睛封面工坊",
+        "desc": "打造极具视觉冲击力与好奇心悬念的视频封面，成倍提升初始点击率。"
+      },
+      "multiTemplates": {
+        "title": "爆款营销内容模板库",
+        "desc": "汇聚海量经过实战验证的爆款脚本与推文模板，一键套用即可直接产出。"
+      },
+      "download": {
+        "title": "高清素材库管理与便捷导出",
+        "desc": "云端集中管理生成的高清视频与设计源文件，支持原画质极速打包下载。"
+      },
+      "inspiration": {
+        "title": "全网实时热点话题捕捉",
+        "desc": "全网雷达实时捕捉抖音与小红书当下最火爆的热梗与流行BGM，抢先借势。"
+      },
+      "videoUnderstanding": {
+        "title": "竞品百万播放爆款拆解",
+        "desc": "深度剖析同行点赞超10万的爆款视频开头逻辑与留存技巧，复制成功密码。"
+      },
+      "audienceInsight": {
+        "title": "买家消费心理与需求洞察",
+        "desc": "深度挖掘意向客户在价格、功效与品质上的真实诉求与顾虑，精准切中痛点。"
+      },
+      "socialCrawl": {
+        "title": "全网用户口碑与舆情监听",
+        "desc": "汇集全网各大平台对同类产品与竞品的真实评价与槽点，为内容迭代提供依据。"
+      },
+      "report": {
+        "title": "可视化渠道增长深度报告",
+        "desc": "智能生成直观的播放量、涨粉趋势与互动诊断报告，提供明确的优化建议。"
+      }
+    }
+  }
+}

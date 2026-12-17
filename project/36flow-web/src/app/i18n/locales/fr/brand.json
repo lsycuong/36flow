@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Marque | 36Flow",
+    "description": "Gérez l'identité de marque, le ton, les couleurs et les visuels pour que l'IA crée un contenu cohérent sur tous les canaux.",
+    "keywords": "marque, tone of voice, identité de marque, 36flow, ai marketing"
+  },
+  "header": {
+    "title": "Gestion de la Marque",
+    "badge": "Brand Hub",
+    "subtitle": "Construisez une identité de marque pour que l'IA garde un ton, des couleurs et un message cohérents dans chaque campagne."
+  },
+  "actions": {
+
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "setDefault": "Définir par défaut",
+    "refresh": "Actualiser"
+  },
+  "empty": {
+    "title": "Aucune marque",
+    "desc": "Créez votre première marque pour que l'IA utilise un ton, des couleurs et un message cohérents dans votre contenu.",
+    "create": "Créer votre première marque"},
+  "card": {
+    "default": "Par défaut",
+    "tagline": "Slogan",
+    "toneOfVoice": "Ton",
+    "copyStyle": "Style de rédaction",
+    "targetAudience": "Audience cible",
+    "colors": "Couleurs de marque",
+    "allowedWords": "Mots autorisés",
+    "prohibitedWords": "Mots interdits",
+    "noData": "Aucune donnée"
+  },
+  "modal": {
+    "createTitle": "Créer une Marque",
+    "editTitle": "Modifier la Marque",
+    "nameLabel": "Nom de la marque",
+    "namePlaceholder": "Ex. : Solifyn Cosmetics",
+    "taglineLabel": "Slogan",
+    "taglinePlaceholder": "Ex. : La beauté intelligente pour les Vietnamiens",
+    "descriptionLabel": "Description de la marque",
+    "descriptionPlaceholder": "Brève description pour que l'IA comprenne le contexte...",
+    "websiteUrlLabel": "Site Web",
+    "websiteUrlPlaceholder": "https://myshop.com",
+    "logoUrlLabel": "URL du logo",
+    "logoUrlPlaceholder": "https://cdn.example.com/logo.png",
+    "toneOfVoiceLabel": "Ton",
+    "toneOfVoicePlaceholder": "Ex. : amical, professionnel, luxueux...",
+    "copyStyleLabel": "Style de rédaction",
+    "copyStylePlaceholder": "Ex. : court et percutant, storytelling, technique...",
+    "targetAudienceLabel": "Audience cible",
+    "targetAudiencePlaceholder": "Ex. : femmes de 25-35 ans intéressées par la beauté",
+    "colorsLabel": "Couleurs de marque",
+    "colorsPlaceholder": "Ex. : #8B5CF6, #06B6D4 (Entrée pour ajouter)",
+    "allowedWordsLabel": "Mots autorisés",
+    "allowedWordsPlaceholder": "Ex. : naturel, doux (Entrée pour ajouter)",
+    "prohibitedWordsLabel": "Mots interdits",
+    "prohibitedWordsPlaceholder": "Ex. : pas cher, mauvais, spam (Entrée pour ajouter)",
+    "brandDnaTitle": "Brand DNA (optionnel)",
+    "dnaVisionLabel": "Vision",
+    "dnaMissionLabel": "Mission",
+    "dnaPositioningLabel": "Positionnement",
+    "dnaPersonalityLabel": "Personnalité",
+    "dnaValuesLabel": "Valeurs clés",
+    "save": "Enregistrer la marque",
+    "cancel": "Annuler",
+    "back": "Précédent",
+    "next": "Suivant",
+    "defaultToggle": "Définir comme marque par défaut"
+  },
+  "step": {
+    "identity": "Identité",
+    "identityDesc": "Nom, slogan, logo et site web de la marque.",
+    "voice": "Ton",
+    "voiceDesc": "Ton, style de rédaction et audience cible.",
+    "vocabulary": "Vocabulaire",
+    "vocabularyDesc": "Couleurs de marque et listes de mots.",
+    "dna": "ADN",
+    "dnaDesc": "Vision, mission, positionnement et personnalité."
+  },
+  "select": {
+    "label": "Marque",
+    "placeholder": "Aucune marque"},
+  "toast": {
+    "created": "Marque créée avec succès",
+    "updated": "Marque mise à jour",
+    "deleted": "Marque supprimée",
+    "setDefault": "Marque définie par défaut",
+    "nameRequired": "Veuillez saisir un nom de marque",
+    "error": "Une erreur est survenue, veuillez réessayer"
+  }
+}

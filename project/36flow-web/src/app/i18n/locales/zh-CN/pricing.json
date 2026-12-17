@@ -1,0 +1,103 @@
+{
+  "title": "积分充值与服务定价",
+  "subtitle": "按需充值，用多少扣多少，无月费维护费。每月免费赠送高达 1,000 次社媒发帖额度！",
+  "currentBalance": "当前积分余额:",
+  "creditsUnit": "积分",
+  "monthlyPosts": "本月发帖:",
+  "free": "免费",
+  "banner": {
+    "title": "发帖政策与账户专属特权",
+    "item1Title": "新注册账户:",
+    "item1Desc": "免费获赠 300 次/月社媒发帖试用 + 5,000 体验积分。",
+    "item2Title": "解锁 1,000 次/月额度:",
+    "item2Desc": "仅需单次充值 50,000 越南盾及以上，每月即可永久享受 1,000 次免费发帖（每月1日自动刷新）。",
+    "item3Title": "超出 1,000 次部分:",
+    "item3Desc": "低至 600 积分/帖。"
+  },
+  "custom": {
+    "title": "或者自定义充值金额",
+    "subtitle": "系统将根据您的充值金额自动匹配并计算对应的阶梯赠送比例",
+    "inputLabel": "输入自定义充值金额 (VND):",
+    "inputPlaceholder": "输入金额 (例如: 600000, 1200000...)",
+    "quickSuggestions": "快捷选项:",
+    "summaryAmount": "充值金额:",
+    "summaryBonus": "阶梯赠送:",
+    "summaryReceive": "预计到账积分:",
+    "bonusBadge": "加赠 +{{percent}}% (+{{bonus}} 积分)",
+    "noBonus": "充值满 100k 起享受加赠 %",
+    "btnProceed": "立即充值 {{amount}} VND",
+    "minError": "单次充值最低金额为 10,000 VND"
+  },
+  "packs": {
+    "title": "选择积分充值套餐 (多充多赠)",
+    "subtitle": "大额套餐最高额外赠送 +25% 积分，积分永久有效不扣月费。",
+    "bonusBadge": "加赠 +{{percent}}%",
+    "popular": "最受欢迎",
+    "bestValue": "最具性价比",
+    "vip": "工作室与企业",
+    "btnSelect": "立即充值此套餐",
+    "pack50k": {
+      "name": "起步包",
+      "price": "50,000 VND",
+      "credits": "50,000",
+      "bonusText": "获得 50,000 积分",
+      "desc": "立即解锁每月 1,000 次免费发帖额度。"
+    },
+    "pack100k": {
+      "name": "标准包",
+      "price": "100,000 VND",
+      "credits": "105,000",
+      "bonusText": "加赠 +5,000 积分 (+5%)",
+      "desc": "适合个人 KOC 与自媒体创作者。"
+    },
+    "pack200k": {
+      "name": "热门包",
+      "price": "200,000 VND",
+      "credits": "220,000",
+      "bonusText": "加赠 +20,000 积分 (+10%)",
+      "desc": "电商卖家与在线店铺最畅销选择。"
+    },
+    "pack500k": {
+      "name": "加速包",
+      "price": "500,000 VND",
+      "credits": "575,000",
+      "bonusText": "加赠 +75,000 积分 (+15%)",
+      "desc": "专为多渠道商家与营销团队优化成本。"
+    },
+    "pack1m": {
+      "name": "专业包",
+      "price": "1,000,000 VND",
+      "credits": "1,200,000",
+      "bonusText": "加赠 +200,000 积分 (+20%)",
+      "desc": "适合创意工作室与中小型营销机构。"
+    },
+    "pack2m": {
+      "name": "旗舰企业包",
+      "price": "2,000,000 VND",
+      "credits": "2,500,000",
+      "bonusText": "加赠 +500,000 积分 (+25%)",
+      "desc": "专供规模化电商团队与 MCN 机构的顶格优惠。"
+    }
+  },
+  "vietqr": {
+    "title": "VietQR 快捷支付 (ACB 24/7)",
+    "rate": "1 VND = 1 积分",
+    "subtitle": "使用任意手机银行 App 扫码转账，系统将在 5 - 30 秒内全自动到账并激活积分。",
+    "balance": "当前余额:",
+    "credits": "积分",
+    "scanPrompt": "支持各大手机银行 APP 扫码",
+    "btnBack": "← 返回重新选择套餐或修改金额",
+    "amountToPay": "应付金额:",
+    "creditsWillReceive": "预计到账积分:",
+    "bonusNote": "(已含 +{{percent}}% 阶梯赠送)",
+    "bank": "收款银行",
+    "bankName": "ACB (亚洲商业银行)",
+    "accountHolder": "账户姓名",
+    "accountNumber": "银行账号",
+    "transferContent": "转账附言 (必须准确无误):",
+    "copied": "已复制",
+    "copy": "复制",
+    "copiedSuccess": "已复制 {{field}}!",
+    "security": "通过 VietQR Napas 24/7 全自动安全入账，遇疑问随时提供人工协助。"
+  }
+}

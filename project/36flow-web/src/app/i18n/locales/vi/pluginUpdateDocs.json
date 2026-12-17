@@ -1,0 +1,80 @@
+{
+  "seo": {
+    "title": "Hướng dẫn cập nhật Tiện ích - Nâng cấp Tiện ích mở rộng trình duyệt 36Flow",
+    "description": "Làm theo hướng dẫn có hình ảnh minh họa này để tải xuống gói .crx mới nhất và cập nhật tiện ích 36Flow từ trang quản lý tiện ích mở rộng.",
+    "keywords": "cập nhật tiện ích, nâng cấp tiện ích trình duyệt, tiện ích 36Flow, cập nhật thủ công, tiện ích Chrome"
+  },
+  "hero": {
+    "eyebrow": "Quy trình cập nhật thủ công",
+    "title": "Hướng dẫn cập nhật Tiện ích",
+    "description": "Nếu hệ thống 36Flow thông báo phiên bản tiện ích mở rộng hiện tại của bạn đã lỗi thời, hãy làm theo hướng dẫn này để cập nhật lên bản mới nhất bằng gói định dạng .crx.",
+    "noticeTitle": "Cài đặt từ Cửa hàng Chrome trực tuyến thường không cần cập nhật thủ công",
+    "noticeContent": "Nếu bạn đã cài đặt tiện ích mở rộng từ Cửa hàng Chrome trực tuyến, thông thường bạn chỉ cần chờ chợ ứng dụng xét duyệt và tự động triển khai bản cập nhật.",
+    "summaryLabel": "Thông tin nhanh"
+  },
+  "facts": {
+    "time": "Thời gian ước tính",
+    "timeValue": "Khoảng 1-3 phút",
+    "scenario": "Áp dụng cho",
+    "scenarioValue": "Người dùng tại Trung Quốc đại lục không thể cài đặt tiện ích từ Cửa hàng Chrome trực tuyến, hoặc người dùng có nhu cầu trải nghiệm ngay phiên bản mới nhất."
+  },
+  "actions": {
+    "downloadChina": "Tải xuống từ site nội địa mới nhất",
+    "downloadGithub": "Tải xuống từ GitHub",
+    "viewInstallGuide": "Xem hướng dẫn cài đặt"
+  },
+  "tableOfContents": "Các bước cập nhật",
+  "sections": {
+    "beforeUpdate": "Trước khi bắt đầu",
+    "beforeUpdateDesc": "Vui lòng xem lại các lưu ý về sao lưu và xác nhận phương thức cài đặt hiện tại trước khi tiến hành cập nhật bằng tệp tin .crx.",
+    "steps": "Các bước cập nhật",
+    "stepsDesc": "Làm theo 7 bước sau đây để hoàn tất việc cập nhật gói tiện ích mở rộng mới nhất."
+  },
+  "backupNotice": {
+    "title": "Lưu ý quan trọng",
+    "content1": "Nếu trước đây bạn cài đặt tiện ích bằng cách giải nén gói định dạng .zip, vui lòng tự sao lưu thủ công các dữ liệu tiện ích hiện có như cấu hình các agent và thiết lập tác vụ trước khi cập nhật.",
+    "content2": "Phương thức cài đặt bằng tệp giải nén .zip cũ không tương thích với phương thức hiện tại. Sau khi cài đặt bằng gói tệp tin .crx mới, bạn cần gỡ bỏ thủ công tiện ích cũ chạy bằng tệp .zip ra khỏi trình duyệt."
+  },
+  "checklist": {
+    "title": "Danh sách cần kiểm tra trước khi cập nhật",
+    "item1": "Đóng cửa sổ popup tiện ích, trang chi tiết tiện ích và các bảng điều khiển liên quan trước khi bắt đầu để trạng thái trình duyệt được làm mới hoàn toàn.",
+    "item2": "Để đảm bảo an toàn tối đa, hãy tiến hành sao lưu trước các dữ liệu tiện ích của bạn như cấu hình agent và thiết lập tác vụ."
+  },
+  "steps": {
+    "step1": {
+      "title": "Tải xuống gói cài đặt tiện ích mới nhất",
+      "content": "Sử dụng cổng tải xuống ở đầu trang để lấy gói cài đặt định dạng .crx mới nhất.",
+      "caption": "Tải xuống gói cài đặt tiện ích mới nhất"
+    },
+    "step2": {
+      "title": "Mở thư mục tải xuống",
+      "content": "Mở thư mục trên máy tính có chứa gói cài đặt tiện ích bạn vừa tải về thành công.",
+      "caption": "Mở thư mục tải xuống"
+    },
+    "step3": {
+      "title": "Mở trang Quản lý tiện ích mở rộng",
+      "content": "Truy cập vào trang quản lý các tiện ích mở rộng của Chrome để bắt đầu quá trình cập nhật thủ công.",
+      "caption": "Mở trang Quản lý tiện ích mở rộng"
+    },
+    "step4": {
+      "title": "Kích hoạt Chế độ nhà phát triển",
+      "content": "Bật công tắc Chế độ dành cho nhà phát triển ở góc trên bên phải của trang quản lý tiện ích mở rộng.",
+      "caption": "Kích hoạt Chế độ nhà phát triển"
+    },
+    "step5": {
+      "title": "Kéo thả gói cài đặt mới nhất vào vùng tiện ích",
+      "content": "Thực hiện kéo tệp tin `.crx` đã tải xuống và thả trực tiếp vào vùng không gian trang quản lý tiện ích mở rộng.",
+      "caption": "Kéo thả gói cài đặt mới nhất vào vùng tiện ích"
+    },
+    "step6": {
+      "title": "Nhấp 'Bật lại' để xác nhận cập nhật",
+      "content": "Khi trình duyệt Chrome hiển thị hộp thoại xác nhận, nhấp vào nút “Bật lại” (Re-enable) để hoàn tất quá trình cập nhật tiện ích mở rộng.",
+      "caption": "Nhấp Bật lại để xác nhận cập nhật"
+    },
+    "step7": {
+      "title": "Tắt Chế độ nhà phát triển",
+      "content": "Sau khi quá trình cập nhật hoàn tất thành công, bạn có thể tắt cấu hình Chế độ dành cho nhà phát triển.",
+      "caption": "Tắt Chế độ nhà phát triển"
+    }
+  }
+}

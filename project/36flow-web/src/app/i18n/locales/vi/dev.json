@@ -1,0 +1,187 @@
+{
+  "remoteAutomation": {
+    "title": "Gỡ lỗi tự động hóa từ xa (Remote Automation)",
+    "description": "Luồng xử lý cố định: mở trang web, thực thi mã JavaScript do web cung cấp, chụp ảnh màn hình và trả về kết quả.",
+    "status": {
+      "connected": "Đã kết nối Tiện ích (Plugin)",
+      "disconnected": "Tiện ích đã ngắt kết nối"
+    },
+    "form": {
+      "title": "Tham số thực thi",
+      "urlLabel": "URL trang đích",
+      "urlPlaceholder": "https://example.com",
+      "codeLabel": "Mã lệnh thực thi",
+      "codePlaceholder": "Nhập mã JavaScript cần thực thi",
+      "codeHint": "Mã lệnh sẽ chạy trong ngữ cảnh Main World của trang đích. Viết trực tiếp phần thân hàm (function body), ví dụ: `return document.title`",
+      "timeoutLabel": "Thời gian chờ thực thi (ms)",
+      "screenshotLabel": "Chụp ảnh màn hình sau khi thực thi",
+      "screenshotHint": "Chụp lại giao diện trang hiện tại trước khi đóng cửa sổ trình duyệt",
+      "run": "Khởi chạy"
+    },
+    "validation": {
+      "urlRequired": "Vui lòng nhập URL trang đích",
+      "codeRequired": "Vui lòng nhập mã JavaScript cần thực thi"
+    },
+    "result": {
+      "title": "Kết quả thực thi",
+      "empty": "Chưa có bản ghi thực thi nào",
+      "emptyValue": "(trống)",
+      "pluginUnsupported": "Tiện ích chưa được cài đặt hoặc phiên bản hiện tại không hỗ trợ phương thức remoteAutomationRun",
+      "executionError": "Lỗi thực thi lệnh",
+      "success": "Thành công",
+      "failed": "Thất bại",
+      "executionTime": "Thời gian thực thi {{value}} ms",
+      "url": "URL: ",
+      "message": "Thông điệp: ",
+      "payload": "Dữ liệu kết quả",
+      "screenshot": "Ảnh chụp màn hình",
+      "screenshotAlt": "Ảnh chụp màn hình thực thi"
+    }
+  },
+  "proxyRequest": {
+    "title": "Gỡ lỗi yêu cầu mạng qua Proxy của Tiện ích",
+    "description": "Gửi bất kỳ URL nào thông qua Background Script của tiện ích mở rộng trình duyệt, sau đó trả về dữ liệu thô của Body, Status và Headers cho trang web.",
+    "status": {
+      "connected": "Đã kết nối Tiện ích",
+      "disconnected": "Tiện ích đã ngắt kết nối"
+    },
+    "form": {
+      "title": "Tham số yêu cầu (Request Parameters)",
+      "urlLabel": "URL đích",
+      "urlPlaceholder": "https://example.com/api",
+      "headersLabel": "Headers (Định dạng JSON)",
+      "headersPlaceholder": "{\n  \"accept\": \"application/json\"\n}",
+      "headersHint": "Nhập một đối tượng JSON object. Các giá trị của Header sẽ được ép kiểu sang chuỗi (string) trước khi gửi.",
+      "bodyLabel": "Request Body",
+      "bodyPlaceholder": "{\n  \"hello\": \"world\"\n}",
+      "bodyHint": "Chuỗi JSON hợp lệ sẽ được parse thành JSON. JSON không hợp lệ sẽ được gửi đi dưới dạng chuỗi thô (raw string).",
+      "methodLabel": "Phương thức phái sinh (Derived Method)",
+      "methodGet": "GET",
+      "methodPost": "POST",
+      "methodHint": "Tiện ích mở rộng sẽ gửi yêu cầu này dưới dạng phương thức {{method}}.",
+      "credentialsHint": "Tiện ích sẽ đính kèm sẵn Cookie của trình duyệt khi trang web đích cho phép quyền truy cập.",
+      "bodyIgnoredHint": "Chế độ GET không gửi Request Body. Vui lòng chuyển sang POST nếu bạn cần truyền dữ liệu trong Body.",
+      "submit": "Gửi yêu cầu"
+    },
+    "validation": {
+      "urlRequired": "Vui lòng nhập URL đích",
+      "headersInvalid": "Headers bắt buộc phải là một đối tượng JSON object hợp lệ"
+    },
+    "result": {
+      "title": "Kết quả yêu cầu mạng",
+      "empty": "Chưa có bản ghi yêu cầu qua proxy nào",
+      "emptyValue": "(trống)",
+      "pluginUnsupported": "Tiện ích chưa được cài đặt hoặc phiên bản hiện tại không hỗ trợ phương thức proxyRequest",
+      "requestFailed": "Yêu cầu qua proxy thất bại",
+      "success": "Thành công",
+      "failed": "Thất bại",
+      "status": "Trạng thái {{status}} {{statusText}}",
+      "url": "URL đã yêu cầu: ",
+      "finalUrl": "URL cuối cùng (sau redirect): ",
+      "message": "Thông điệp: ",
+      "requestHeaders": "Request Headers",
+      "responseHeaders": "Response Headers",
+      "requestBody": "Request Body",
+      "responseBody": "Response Body",
+      "clear": "Xóa sạch dữ liệu"
+    }
+  },
+  "wxSphPublish": {
+    "title": "Gỡ lỗi đăng bài lên WeChat Channels",
+    "description": "Sử dụng tiện ích mở rộng trình duyệt để đăng video thông qua Web Requests của WeChat Channels, đồng thời gỡ lỗi trạng thái đăng nhập, tải lên video/ảnh bìa, lên lịch, vị trí, hoạt động sự kiện, liên kết và các tham số gốc.",
+    "status": {
+      "connected": "Đã kết nối Tiện ích",
+      "disconnected": "Tiện ích đã ngắt kết nối"
+    },
+    "permission": {
+      "title": "Kiểm tra phân quyền",
+      "check": "Kiểm tra quyền của Tiện ích",
+      "granted": "Quyền của tiện ích đã sẵn sàng",
+      "denied": "Tiện ích chưa được cấp đầy đủ quyền hạn",
+      "failed": "Kiểm tra phân quyền thất bại"
+    },
+    "login": {
+      "title": "Đăng nhập WeChat Channels",
+      "button": "Đọc trạng thái đăng nhập",
+      "empty": "Vui lòng đăng nhập vào channels.weixin.qq.com trước, sau đó tiến hành đọc trạng thái đăng nhập.",
+      "failed": "Đọc trạng thái đăng nhập WeChat Channels thất bại",
+      "uid": "UID: {{uid}}"
+    },
+    "form": {
+      "title": "Tham số bài viết đăng tải",
+      "video": "Tệp video",
+      "cover": "Hình ảnh ảnh bìa",
+      "videoMetadata": "Video: {{width}}×{{height}}, {{duration}} giây, khoảng {{size}} MB",
+      "workTitle": "Tiêu đề",
+      "workTitlePlaceholder": "Không bắt buộc, sử dụng làm văn bản mô tả bổ sung",
+      "topics": "Hashtag/Chủ đề",
+      "topicsPlaceholder": "Phân tách bằng dấu phẩy hoặc xuống dòng, ví dụ: ẩm thực, cà phê",
+      "desc": "Mô tả bài viết",
+      "descPlaceholder": "Nhập nội dung mô tả cho WeChat Channels",
+      "scheduledTime": "Thời gian hẹn giờ đăng bài",
+      "publish": "Đăng lên WeChat Channels"
+    },
+    "location": {
+      "title": "Vị trí địa lý",
+      "hint": "Tìm kiếm và chọn một vị trí thông qua Location API của WeChat Channels. Vị trí được chọn sẽ được đính kèm gửi đi cùng bài viết.",
+      "poiId": "POI ID",
+      "poiIdPlaceholder": "Ví dụ: giá trị uid trả về từ hàm helper_search_location",
+      "poiName": "Tên vị trí",
+      "poiNamePlaceholder": "Ví dụ: Quán Cà Phê",
+      "latitude": "Vĩ độ (Latitude)",
+      "latitudePlaceholder": "39.904200",
+      "longitude": "Kinh độ (Longitude)",
+      "longitudePlaceholder": "116.407400",
+      "city": "Thành phố",
+      "cityPlaceholder": "Bắc Kinh",
+      "address": "Địa chỉ chi tiết",
+      "addressPlaceholder": "Địa chỉ cụ thể",
+      "searchPlaceholder": "Tìm kiếm vị trí địa lý",
+      "empty": "Không tìm thấy vị trí nào trùng khớp",
+      "searchFailed": "Tìm kiếm vị trí địa lý thất bại",
+      "selected": "Đã chọn: {{name}}",
+      "clear": "Xóa vị trí",
+      "addressEmpty": "Không có dữ liệu địa chỉ"
+    },
+    "validation": {
+      "videoRequired": "Vui lòng chọn một tệp tin video",
+      "coverRequired": "Vui lòng chọn hình ảnh làm ảnh bìa",
+      "videoMetadataRequired": "Siêu dữ liệu (Metadata) của video chưa sẵn sàng. Vui lòng chọn lại video.",
+      "videoMetadataFailed": "Không thể đọc thông số siêu dữ liệu (Metadata) của video"
+    },
+    "result": {
+      "title": "Kết quả đăng tải",
+      "pluginMissing": "Tiện ích chưa được cài đặt hoặc đối tượng Flow36Plugin chưa được inject thành công",
+      "publishFailed": "Đăng bài thất bại",
+      "success": "Đăng bài thành công",
+      "failed": "Đăng bài thất bại"
+    },
+    "progress": {
+      "title": "Tiến độ đăng tải",
+      "empty": "Chưa có tiến độ đăng bài nào"
+    },
+    "search": {
+      "loading": "Đang tìm kiếm...",
+      "minKeyword": "Nhập tối thiểu 2 ký tự để tìm kiếm",
+      "pluginUnsupported": "Phiên bản tiện ích hiện tại không hỗ trợ tính năng tìm kiếm trên WeChat Channels. Vui lòng cập nhật tiện ích mở rộng."
+    },
+    "activity": {
+      "title": "Hoạt động sự kiện",
+      "hint": "Tìm kiếm và lựa chọn một hoạt động sự kiện trên WeChat Channels. Thông tin này sẽ được gửi dưới dạng tham số sự kiện (event parameter) khi xuất bản.",
+      "searchPlaceholder": "Tìm kiếm hoạt động",
+      "empty": "Không tìm thấy hoạt động sự kiện nào trùng khớp",
+      "searchFailed": "Tìm kiếm hoạt động thất bại",
+      "selected": "Đã chọn: {{name}}",
+      "clear": "Xóa hoạt động"
+    },
+    "extLink": {
+      "title": "Liên kết mở rộng",
+      "placeholder": "https://example.com",
+      "hint": "Không bắt buộc. Được đính kèm làm liên kết đọc thêm (extended reading link) trên WeChat Channels."
+    },
+    "original": {
+      "title": "Tuyên bố bản quyền gốc (Original Content)",
+      "hint": "Khi được tích chọn, yêu cầu đăng tải sẽ đánh dấu bài viết này là nội dung sáng tạo gốc."
+    }
+  }
+}

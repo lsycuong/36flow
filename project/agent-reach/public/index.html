@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent Reach — AI Internet Intelligence Dashboard</title>
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="brand">
+        <div class="logo-icon">👁️</div>
+        <div>
+          <h1 class="app-title">Agent Reach</h1>
+          <p class="app-subtitle">Internet Intelligence Dashboard for AI Agents</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div id="system-status-badge" class="status-badge loading">
+          <span class="pulse-dot"></span>
+          <span class="badge-text">Connecting to Agent Reach...</span>
+        </div>
+        <button id="btn-refresh-status" class="btn-icon" title="Kiểm tra trạng thái Doctor">
+          🔄
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <main class="app-body">
+    <!-- Navigation Tabs -->
+    <nav class="tabs-nav">
+      <button class="tab-btn active" data-tab="v2ex">
+        <span class="tab-icon">⚡</span>
+        <span class="tab-label">V2EX Hot Topics</span>
+        <span class="tab-badge" id="v2ex-count">0</span>
+      </button>
+
+      <button class="tab-btn" data-tab="rss">
+        <span class="tab-icon">📡</span>
+        <span class="tab-label">RSS Reader</span>
+      </button>
+
+      <button class="tab-btn" data-tab="query">
+        <span class="tab-icon">🔍</span>
+        <span class="tab-label">Multi-Platform Query</span>
+      </button>
+
+      <button class="tab-btn" data-tab="config">
+        <span class="tab-icon">⚙️</span>
+        <span class="tab-label">Cookie & Credentials</span>
+      </button>
+
+      <button class="tab-btn" data-tab="cli">
+        <span class="tab-icon">💻</span>
+        <span class="tab-label">CLI Runner</span>
+      </button>
+
+      <button class="tab-btn" data-tab="web">
+        <span class="tab-icon">🌐</span>
+        <span class="tab-label">Jina Web Reader</span>
+      </button>
+
+      <button class="tab-btn" data-tab="youtube">
+        <span class="tab-icon">📺</span>
+        <span class="tab-label">YouTube Explorer</span>
+      </button>
+
+      <button class="tab-btn" data-tab="github">
+        <span class="tab-icon">📦</span>
+        <span class="tab-label">GitHub Trends</span>
+      </button>
+
+      <button class="tab-btn" data-tab="doctor">
+        <span class="tab-icon">🩺</span>
+        <span class="tab-label">Platform Doctor</span>
+      </button>
+    </nav>
+
+    <!-- Tab Content Panels -->
+    <section class="tab-panels">
+
+      <!-- Panel 1: V2EX Hot Topics -->
+      <div class="tab-panel active" id="panel-v2ex">
+        <div class="panel-header">
+          <div>
+            <h2>V2EX Hot Topics</h2>
+            <p>Bài viết đang hot & được thảo luận nhiều nhất trên cộng đồng IT V2EX</p>
+          </div>
+          <div class="sub-nav">
+            <button class="sub-btn active" id="v2ex-sub-hot">Hot Topics</button>
+            <button class="sub-btn" id="v2ex-sub-latest">Mới nhất</button>
+            <button class="btn-secondary" id="btn-refresh-v2ex">🔄 Làm mới</button>
+          </div>
+        </div>
+
+        <div id="v2ex-list" class="topics-grid">
+          <!-- Dynamically populated -->
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+      </div>
+
+      <!-- Panel: RSS Reader -->
+      <div class="tab-panel" id="panel-rss">
+        <div class="panel-header">
+          <div>
+            <h2>RSS / Atom Feed Reader</h2>
+            <p>Chọn nguồn RSS có sẵn hoặc nhập bất kỳ RSS/Atom feed URL nào để đọc bài viết tự động trích xuất qua Jina Reader</p>
+          </div>
+        </div>
+
+        <div class="rss-presets-container">
+          <span class="rss-preset-label">Nguồn RSS phổ biến:</span>
+          <div class="rss-preset-tags">
+            <button class="rss-tag active" data-url="https://news.ycombinator.com/rss">🔥 Hacker News</button>
+            <button class="rss-tag" data-url="https://vnexpress.net/rss/tin-moi-nhat.rss">🇻🇳 VNExpress</button>
+            <button class="rss-tag" data-url="https://thanhnien.vn/rss/home.rss">🇻🇳 Thanh Niên</button>
+            <button class="rss-tag" data-url="https://dantri.com.vn/rss/home.rss">🇻🇳 Dân Trí</button>
+            <button class="rss-tag" data-url="https://techcrunch.com/feed/">💻 TechCrunch</button>
+            <button class="rss-tag" data-url="http://feeds.bbci.co.uk/news/rss.xml">🌍 BBC World</button>
+            <button class="rss-tag" data-url="https://dev.to/feed">👩‍💻 Dev.to</button>
+            <button class="rss-tag" data-url="https://www.producthunt.com/feed">🚀 Product Hunt</button>
+            <button class="rss-tag" data-url="https://github.blog/feed/">🐙 GitHub Blog</button>
+            <button class="rss-tag" data-url="https://www.v2ex.com/index.xml">⚡ V2EX RSS</button>
+          </div>
+        </div>
+
+        <div class="search-bar-container">
+          <input type="url" id="rss-url-input" placeholder="Ví dụ: https://news.ycombinator.com/rss hoặc https://vnexpress.net/rss/tin-moi-nhat.rss" value="https://news.ycombinator.com/rss" />
+          <button id="btn-fetch-rss" class="btn-primary">📡 Đọc RSS Feed</button>
+        </div>
+
+        <div id="rss-output-container" class="topics-grid">
+          <div class="empty-placeholder">
+            <span class="placeholder-icon">📡</span>
+            <p>Nhập link RSS Feed ở trên để nạp danh sách bài viết</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel: Multi-Platform Query -->
+      <div class="tab-panel" id="panel-query">
+        <div class="panel-header">
+          <div>
+            <h2>Multi-Platform Query & Search</h2>
+            <p>Truy vấn hoặc đọc thông tin trực tiếp từ 15 nền tảng kết nối bởi Agent Reach</p>
+          </div>
+        </div>
+
+        <div class="query-form-card">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="query-platform">Chọn nền tảng:</label>
+              <select id="query-platform" class="form-select">
+                <option value="twitter">Twitter / X (twitter-cli)</option>
+                <option value="facebook">Facebook (OpenCLI)</option>
+                <option value="instagram">Instagram (OpenCLI)</option>
+                <option value="reddit">Reddit (OpenCLI / rdt-cli)</option>
+                <option value="rss">RSS / Atom Feed</option>
+                <option value="bilibili">Bilibili (bili-cli)</option>
+                <option value="linkedin">LinkedIn (Jina Reader)</option>
+                <option value="exa">Exa Search (mcporter)</option>
+                <option value="web">Web URL (Jina Reader)</option>
+                <option value="youtube">YouTube (yt-dlp)</option>
+                <option value="github">GitHub Repositories</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="query-type">Loại thao tác:</label>
+              <select id="query-type" class="form-select">
+                <option value="search">Search (Tìm kiếm)</option>
+                <option value="read">Read (Đọc nội dung / URL)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="search-bar-container">
+            <input type="text" id="query-input" placeholder="Nhập từ khóa tìm kiếm hoặc đường link URL..." />
+            <button id="btn-run-query" class="btn-primary">🚀 Thực thi Truy vấn</button>
+          </div>
+        </div>
+
+        <div id="query-output-container" class="output-container empty">
+          <div class="empty-placeholder">
+            <span class="placeholder-icon">🔍</span>
+            <p>Chọn nền tảng và nhập từ khóa / URL để thực thi truy vấn qua Agent Reach</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel: Cookie & Credentials Manager -->
+      <div class="tab-panel" id="panel-config">
+        <div class="panel-header">
+          <div>
+            <h2>Cookie & Credentials Manager</h2>
+            <p>Cấu hình Cookie, API Key và Network Proxy cho các kênh cần xác thực</p>
+          </div>
+        </div>
+
+        <div class="config-grid">
+          <!-- Card 1: Twitter / X Cookies -->
+          <div class="config-card">
+            <div class="config-card-header">
+              <span class="config-icon">🐦</span>
+              <div>
+                <h3>Twitter / X Cookies</h3>
+                <p>Cấu hình Header String hoặc auth_token + ct0 từ Cookie-Editor</p>
+              </div>
+            </div>
+            <textarea id="config-twitter-input" class="config-textarea" placeholder="Paste Header String từ Cookie-Editor (VD: auth_token=xxx; ct0=yyy...)"></textarea>
+            <button id="btn-save-twitter" class="btn-secondary">💾 Lưu Twitter Cookies</button>
+          </div>
+
+          <!-- Card 2: XiaoHongShu Cookies -->
+          <div class="config-card">
+            <div class="config-card-header">
+              <span class="config-icon">📕</span>
+              <div>
+                <h3>XiaoHongShu Cookies (小红书)</h3>
+                <p>Paste JSON hoặc Header String xuất từ Cookie-Editor (Không quét QR)</p>
+              </div>
+            </div>
+            <textarea id="config-xhs-input" class="config-textarea" placeholder="Paste Cookie String / JSON từ Cookie-Editor"></textarea>
+            <button id="btn-save-xhs" class="btn-secondary">💾 Lưu XHS Cookies</button>
+          </div>
+
+          <!-- Card 3: Exa API Key -->
+          <div class="config-card">
+            <div class="config-card-header">
+              <span class="config-icon">🔍</span>
+              <div>
+                <h3>Exa AI Search API Key</h3>
+                <p>API Key cho tìm kiếm toàn mạng xã hội & web (Exa.ai)</p>
+              </div>
+            </div>
+            <input type="password" id="config-exa-input" class="form-input" placeholder="Nhập Exa API Key (VD: exa_xxx)" />
+            <button id="btn-save-exa" class="btn-secondary">💾 Lưu Exa Key</button>
+          </div>
+
+          <!-- Card 4: Network Proxy -->
+          <div class="config-card">
+            <div class="config-card-header">
+              <span class="config-icon">🌐</span>
+              <div>
+                <h3>Network Proxy</h3>
+                <p>Cấu hình Proxy cho Agent sử dụng ở mạng bị giới hạn (Reddit, X...)</p>
+              </div>
+            </div>
+            <input type="text" id="config-proxy-input" class="form-input" placeholder="http://username:password@ip:port" />
+            <button id="btn-save-proxy" class="btn-secondary">💾 Lưu Proxy</button>
+          </div>
+
+          <!-- Card 5: Extract Cookies from Browser -->
+          <div class="config-card full-width">
+            <div class="config-card-header">
+              <span class="config-icon">🦊</span>
+              <div>
+                <h3>Auto-Extract Cookies from Browser</h3>
+                <p>Trích xuất Cookie tự động từ phiên làm việc trình duyệt địa phương</p>
+              </div>
+            </div>
+            <div class="form-row">
+              <select id="browser-name" class="form-select">
+                <option value="chrome">Google Chrome</option>
+                <option value="edge">Microsoft Edge</option>
+                <option value="brave">Brave Browser</option>
+                <option value="firefox">Firefox</option>
+              </select>
+              <select id="browser-platform" class="form-select">
+                <option value="bilibili">Bilibili</option>
+                <option value="xueqiu">Xueqiu (雪球)</option>
+              </select>
+              <button id="btn-extract-browser" class="btn-primary">⚡ Extract Cookie từ Trình duyệt</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="config-result-alert" class="config-alert hidden"></div>
+      </div>
+
+      <!-- Panel: Interactive CLI Runner -->
+      <div class="tab-panel" id="panel-cli">
+        <div class="panel-header">
+          <div>
+            <h2>Agent Reach Interactive CLI Console</h2>
+            <p>Chạy các lệnh agent-reach CLI trực tiếp và xem Terminal Log thời gian thực</p>
+          </div>
+        </div>
+
+        <div class="cli-quick-actions">
+          <button class="cli-btn" data-cmd="doctor">🩺 Run Doctor Diagnostics</button>
+          <button class="cli-btn" data-cmd="install --channels=all">📦 Install All Channels</button>
+          <button class="cli-btn" data-cmd="check-update">🔄 Check for Updates</button>
+          <button class="cli-btn" data-cmd="version">ℹ️ Version Info</button>
+        </div>
+
+        <div class="search-bar-container">
+          <span class="cli-prefix">agent-reach</span>
+          <input type="text" id="cli-cmd-input" placeholder="Nhập lệnh agent-reach (VD: doctor, install --channels=twitter, read URL...)" value="doctor" />
+          <button id="btn-run-cli" class="btn-primary">▶️ Chạy Lệnh CLI</button>
+        </div>
+
+        <div class="terminal-container">
+          <div class="terminal-header">
+            <span class="terminal-dot red"></span>
+            <span class="terminal-dot yellow"></span>
+            <span class="terminal-dot green"></span>
+            <span class="terminal-title">Agent Reach Terminal Output</span>
+          </div>
+          <pre id="cli-terminal-output" class="terminal-output">Chờ thực thi lệnh CLI...</pre>
+        </div>
+      </div>
+
+      <!-- Panel 2: Jina Web Reader -->
+      <div class="tab-panel" id="panel-web">
+        <div class="panel-header">
+          <div>
+            <h2>Jina Web Reader</h2>
+            <p>Nhập bất kỳ đường link website nào để trích xuất nội dung bài viết sạch dưới dạng Markdown</p>
+          </div>
+        </div>
+
+        <div class="search-bar-container">
+          <input type="url" id="web-url-input" placeholder="Nhập URL trang web (ví dụ: https://news.ycombinator.com hoặc https://vnexpress.net/...)" />
+          <button id="btn-fetch-web" class="btn-primary">📖 Đọc trang web</button>
+        </div>
+
+        <div id="web-output-container" class="output-container empty">
+          <div class="empty-placeholder">
+            <span class="placeholder-icon">🌐</span>
+            <p>Nhập liên kết trang web ở trên để tải nội dung Markdown</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 3: YouTube Explorer -->
+      <div class="tab-panel" id="panel-youtube">
+        <div class="panel-header">
+          <div>
+            <h2>YouTube Explorer</h2>
+            <p>Tra cứu thông tin video, thumbnail & phụ đề YouTube qua yt-dlp</p>
+          </div>
+        </div>
+
+        <div class="search-bar-container">
+          <input type="text" id="yt-query-input" placeholder="Nhập đường link YouTube hoặc từ khóa tìm kiếm (ví dụ: Python 3.12 tutorials)" />
+          <button id="btn-search-yt" class="btn-primary">🔍 Tìm trên YouTube</button>
+        </div>
+
+        <div id="yt-output-container" class="topics-grid">
+          <div class="empty-placeholder">
+            <span class="placeholder-icon">📺</span>
+            <p>Nhập từ khóa hoặc link video YouTube để tra cứu</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 4: GitHub Search -->
+      <div class="tab-panel" id="panel-github">
+        <div class="panel-header">
+          <div>
+            <h2>GitHub Repository Search</h2>
+            <p>Tìm kiếm các repository mã nguồn mở nổi bật trên GitHub</p>
+          </div>
+        </div>
+
+        <div class="search-bar-container">
+          <input type="text" id="gh-query-input" placeholder="Nhập từ khóa tìm kiếm trên GitHub (ví dụ: agent, llm, react-query)" value="agent" />
+          <button id="btn-search-gh" class="btn-primary">🔍 Tìm Repositories</button>
+        </div>
+
+        <div id="gh-output-container" class="topics-grid">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+
+      <!-- Panel 5: Platform Doctor -->
+      <div class="tab-panel" id="panel-doctor">
+        <div class="panel-header">
+          <div>
+            <h2>Agent Reach Doctor (Diagnostics)</h2>
+            <p>Trạng thái sẵn sàng của 15 nền tảng internet kết nối với AI Agent</p>
+          </div>
+        </div>
+
+        <div id="doctor-platforms-grid" class="doctor-grid">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Topic Detail & Replies Modal -->
+  <div id="modal-v2ex" class="modal-overlay hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-topic-title">V2EX Topic Title</h3>
+        <button id="modal-close" class="modal-close-btn">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-topic-body">
+        <!-- Content and replies -->
+      </div>
+    </div>
+  </div>
+
+  <!-- RSS Article Reader Modal (Jina Web Reader) -->
+  <div id="modal-rss-reader" class="modal-overlay hidden">
+    <div class="modal-card modal-large">
+      <div class="modal-header">
+        <div style="display:flex; align-items:center; gap: 10px; overflow:hidden;">
+          <span style="font-size: 24px;">📖</span>
+          <div style="overflow:hidden;">
+            <h3 id="rss-reader-modal-title" style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">Bài viết RSS</h3>
+            <p id="rss-reader-modal-url" style="font-size:12px; color: var(--text-secondary); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;"></p>
+          </div>
+        </div>
+        <div style="display:flex; align-items:center; gap: 10px; flex-shrink:0;">
+          <button id="btn-rss-copy-md" class="btn-secondary">📋 Copy Markdown</button>
+          <a id="rss-open-external" href="#" target="_blank" class="btn-secondary" style="text-decoration:none;">🔗 Link gốc</a>
+          <button id="modal-rss-close" class="modal-close-btn">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body" id="rss-reader-modal-body">
+        <!-- Extracted Markdown Article -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

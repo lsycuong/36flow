@@ -1,0 +1,126 @@
+{
+  "title": "Tài khoản ví nhận tiền",
+  "subtitle": "Quản lý các tài khoản nhận tiền thanh toán của bạn",
+  "addWallet": "Thêm ví điện tử",
+  "editWallet": "Chỉnh sửa ví",
+  "noWallets": "Chưa có tài khoản ví nào",
+  "noWalletsDesc": "Vui lòng thêm một tài khoản ví để nhận tiền thanh toán",
+  "types": {
+    "alipay": "Alipay",
+    "wechat_pay": "WeChat Pay",
+    "stripe_connect": "Stripe",
+    "wise": "Wise"
+  },
+  "fields": {
+    "account": "Tài khoản ví",
+    "userName": "Họ và tên thật",
+    "idCard": "Số giấy tờ định danh (CCCD/Hộ chiếu)",
+    "phone": "Số điện thoại",
+    "email": "Địa chỉ Email",
+    "currency": "Loại tiền tệ",
+    "recipientType": "Loại tài khoản",
+    "accountHolderName": "Tên chủ tài khoản"
+  },
+  "actions": {
+    "setDefault": "Đặt làm mặc định",
+    "edit": "Chỉnh sửa",
+    "delete": "Xóa"
+  },
+  "status": {
+    "default": "Mặc định",
+    "verified": "Đã xác minh",
+    "unverified": "Chưa xác minh"
+  },
+  "messages": {
+    "createSuccess": "Liên kết ví điện tử thành công",
+    "createFailed": "Liên kết ví điện tử thất bại",
+    "updateSuccess": "Cập nhật thông tin ví thành công",
+    "updateFailed": "Cập nhật thông tin ví thất bại",
+    "deleteSuccess": "Xóa tài khoản ví thành công",
+    "deleteFailed": "Xóa tài khoản ví thất bại",
+    "setDefaultSuccess": "Thay đổi tài khoản ví mặc định thành công",
+    "setDefaultFailed": "Đặt tài khoản ví mặc định thất bại",
+    "loading": "Đang tải dữ liệu...",
+    "loadFailed": "Không thể tải danh sách tài khoản ví"
+  },
+  "confirm": {
+    "deleteTitle": "Xóa tài khoản ví",
+    "deleteContent": "Bạn có chắc chắn muốn xóa tài khoản ví này không? Thao tác này không thể hoàn tác."
+  },
+  "form": {
+    "selectType": "Chọn loại ví điện tử",
+    "selectTypeDesc": "Lựa chọn phương thức ví bạn muốn liên kết thêm",
+    "fillDetails": "Điền thông tin chi tiết",
+    "submit": "Liên kết ví",
+    "submitting": "Đang liên kết...",
+    "update": "Lưu thay đổi",
+    "updating": "Đang lưu...",
+    "cancel": "Hủy bỏ",
+    "back": "Quay lại",
+    "setAsDefault": "Đặt làm ví nhận tiền mặc định",
+    "required": "Trường này bắt buộc không được để trống",
+    "invalidFormat": "Định dạng không hợp lệ"
+  },
+  "wise": {
+    "title": "Tài khoản Wise",
+    "selectCurrency": "Chọn loại tiền tệ",
+    "selectCurrencyPlaceholder": "Lựa chọn loại tiền",
+    "selectRecipientType": "Chọn loại tài khoản",
+    "selectRecipientTypePlaceholder": "Lựa chọn loại tài khoản",
+    "loadingRequirements": "Đang tải các trường biểu mẫu...",
+    "loadRequirementsFailed": "Không thể tải các trường biểu mẫu",
+    "supportedCurrencies": "Hỗ trợ các loại tiền: EUR, GBP, USD, CNY, v.v.",
+    "firstName": "Tên (First Name)",
+    "lastName": "Họ & Tên đệm (Last Name)",
+    "firstNamePlaceholder": "Nhập tên",
+    "lastNamePlaceholder": "Nhập họ và tên đệm",
+    "emailPlaceholder": "Nhập địa chỉ email",
+    "wiseEmail": "Email đăng ký tài khoản Wise"
+  },
+  "alipay": {
+    "title": "Tài khoản Alipay",
+    "notice": "Bạn đang thiết lập liên kết tài khoản Alipay. Hệ thống sẽ giải ngân tiền trực tiếp về tài khoản Alipay này của bạn.",
+    "accountPlaceholder": "Nhập tài khoản Alipay (Số điện thoại/Email)",
+    "userNamePlaceholder": "Nhập họ và tên thật (khớp với KYC của ví)",
+    "phonePlaceholder": "Nhập số điện thoại",
+    "phoneRequired": "Vui lòng nhập số điện thoại"
+  },
+  "wechat": {
+    "title": "Tài khoản WeChat Pay",
+    "accountPlaceholder": "Nhập ID WeChat",
+    "userNamePlaceholder": "Nhập họ và tên thật (khớp với KYC của ví)"
+  },
+  "stripe": {
+    "title": "Tài khoản Stripe",
+    "connected": "Đã kết nối",
+    "notConnected": "Chưa kết nối",
+    "connectStripe": "Kết nối tài khoản Stripe"
+  },
+  "manage": {
+    "title": "Quản lý ví điện tử"
+  },
+  "balance": {
+    "available": "Số dư khả dụng",
+    "totalIncome": "Tổng thu nhập tích lũy",
+    "totalWithdrawn": "Đã rút",
+    "frozen": "Số dư tạm đóng băng"
+  },
+  "withdraw": {
+    "title": "Rút tiền",
+    "availableBalance": "Số dư Nhà sáng tạo",
+    "selectWallet": "Chọn ví nhận tiền",
+    "selectWalletPlaceholder": "Lựa chọn một ví điện tử",
+    "selectWalletRequired": "Vui lòng lựa chọn ví để nhận tiền",
+    "noWallet": "Chưa có ví khả dụng",
+    "noWalletDesc": "Vui lòng tiến hành liên kết một tài khoản ví trước",
+    "amount": "Số tiền rút",
+    "amountPlaceholder": "Nhập số tiền muốn rút",
+    "amountInvalid": "Vui lòng nhập số tiền rút hợp lệ",
+    "minAmount": "Số tiền rút tối thiểu là {{symbol}}{{amount}}",
+    "amountExceedsBalance": "Số tiền nhập vào vượt quá số dư hiện có",
+    "submit": "Gửi yêu cầu rút tiền",
+    "submitting": "Đang gửi yêu cầu...",
+    "success": "Yêu cầu rút tiền đã được tiếp nhận thành công",
+    "failed": "Yêu cầu rút tiền thất bại"
+  }
+}

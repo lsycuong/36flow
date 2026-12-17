@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@yikart/common": ["dist/libs/common/src/index.js"],
+      "@yikart/36flow-ai-client": ["dist/libs/36flow-ai-client/src/index.js"],
+      "@yikart/36flow-ai-shared": ["dist/libs/36flow-ai-shared/src/index.js"],
+      "@yikart/36flow-auth": ["dist/libs/36flow-auth/src/index.js"],
+      "@yikart/36flow-queue": ["dist/libs/36flow-queue/src/index.js"],
+      "@yikart/36flow-server-shared": ["dist/libs/36flow-server-shared/src/index.js"],
+      "@yikart/ali-oss": ["dist/libs/ali-oss/src/index.js"],
+      "@yikart/assets": ["dist/libs/assets/src/index.js"],
+      "@yikart/aws-s3": ["dist/libs/aws-s3/src/index.js"],
+      "@yikart/channel-db": ["dist/libs/channel-db/src/index.js"],
+      "@yikart/config-editor": ["dist/libs/config-editor/src/index.js"],
+      "@yikart/mongodb": ["dist/libs/mongodb/src/index.js"],
+      "@yikart/nest-mcp": ["dist/libs/nest-mcp/src/index.js"],
+      "@yikart/redis": ["dist/libs/redis/src/index.js"],
+      "@yikart/redlock": ["dist/libs/redlock/src/index.js"]
+    }
+  }
+}

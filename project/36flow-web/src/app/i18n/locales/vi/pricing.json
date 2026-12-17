@@ -1,0 +1,103 @@
+{
+  "title": "Nạp Credit & Bảng Giá Dịch Vụ",
+  "subtitle": "Nạp Credit dùng tới đâu trừ tới đó, không phí duy trì tháng. Tặng ngay tới 1.000 lượt đăng bài MXH mỗi tháng!",
+  "currentBalance": "Số dư Credit hiện tại:",
+  "creditsUnit": "Credits",
+  "monthlyPosts": "Đăng bài tháng:",
+  "free": "miễn phí",
+  "banner": {
+    "title": "Chính Sách Đăng Bài & Ưu Đãi Tài Khoản",
+    "item1Title": "Tài khoản mới đăng ký:",
+    "item1Desc": "Được tặng dùng thử 300 bài đăng MXH miễn phí/tháng + 5.000 Credits trải nghiệm.",
+    "item2Title": "Mở khóa 1.000 bài/tháng:",
+    "item2Desc": "Chỉ cần nạp tiền từ 50.000đ trở lên, bạn được hưởng 1.000 bài đăng miễn phí mỗi tháng (làm mới mùng 1 hàng tháng).",
+    "item3Title": "Nhu cầu trên 1.000 bài/tháng:",
+    "item3Desc": "Liên hệ ngay để nâng cấp gói số lượng lớn không giới hạn."
+  },
+  "custom": {
+    "title": "Hoặc Nạp Số Tiền Tùy Ý",
+    "subtitle": "Hệ thống tự động áp dụng % tặng thêm bậc thang tương ứng theo số tiền bạn nạp",
+    "inputLabel": "Nhập số tiền nạp tùy chỉnh (VNĐ):",
+    "inputPlaceholder": "Nhập số tiền (ví dụ: 600000, 1200000...)",
+    "quickSuggestions": "Gợi ý nhanh:",
+    "summaryAmount": "Số tiền nạp:",
+    "summaryBonus": "Tặng bậc thang:",
+    "summaryReceive": "Tổng Credits nhận được:",
+    "bonusBadge": "Tặng +{{percent}}% (+{{bonus}} cr)",
+    "noBonus": "Nạp từ 100k để nhận thêm tặng %",
+    "btnProceed": "Tiến Hành Nạp {{amount}} VNĐ",
+    "minError": "Số tiền nạp tối thiểu là 10.000 VNĐ"
+  },
+  "packs": {
+    "title": "Chọn Gói Nạp Credit",
+    "subtitle": "Tặng thêm tới 25% Credits khi nạp gói lớn. Credit không bao giờ hết hạn.",
+    "bonusBadge": "Tặng +{{percent}}%",
+    "popular": "Phổ Biến Nhất",
+    "bestValue": "Giá Trị Nhất",
+    "vip": "Agency & VIP",
+    "btnSelect": "Nạp Gói Này",
+    "pack50k": {
+      "name": "Gói Khởi Động",
+      "price": "50.000đ",
+      "credits": "50.000",
+      "bonusText": "Nhận 50.000 Credits",
+      "desc": "Mở khóa ngay hạn mức 1.000 bài đăng MXH miễn phí/tháng."
+    },
+    "pack100k": {
+      "name": "Gói Tiêu Chuẩn",
+      "price": "100.000đ",
+      "credits": "105.000",
+      "bonusText": "Tặng +5.000 Credits (+5%)",
+      "desc": "Phù hợp cho KOC và nhà sáng tạo nội dung cá nhân."
+    },
+    "pack200k": {
+      "name": "Gói Phổ Biến",
+      "price": "200.000đ",
+      "credits": "220.000",
+      "bonusText": "Tặng +20.000 Credits (+10%)",
+      "desc": "Lựa chọn được ưa chuộng nhất của các shop bán hàng online."
+    },
+    "pack500k": {
+      "name": "Gói Tăng Tốc",
+      "price": "500.000đ",
+      "credits": "575.000",
+      "bonusText": "Tặng +75.000 Credits (+15%)",
+      "desc": "Tối ưu chi phí cho nhà bán hàng đa kênh & đội ngũ Marketing."
+    },
+    "pack1m": {
+      "name": "Gói Chuyên Nghiệp",
+      "price": "1.000.000đ",
+      "credits": "1.200.000",
+      "bonusText": "Tặng +200.000 Credits (+20%)",
+      "desc": "Dành cho Studio sáng tạo, Agency vừa và nhỏ."
+    },
+    "pack2m": {
+      "name": "Gói Doanh Nghiệp",
+      "price": "2.000.000đ",
+      "credits": "2.500.000",
+      "bonusText": "Tặng +500.000 Credits (+25%)",
+      "desc": "Mức ưu đãi cao nhất cho các doanh nghiệp E-commerce và MCN."
+    }
+  },
+  "vietqr": {
+    "title": "Thanh Toán Nhanh Qua VietQR (ACB 24/7)",
+    "rate": "1 VNĐ = 1 Credit",
+    "subtitle": "Quét mã VietQR chuyển khoản 24/7 bằng mọi ứng dụng ngân hàng. Hệ thống tự động kích hoạt và cộng Credit sau 5 - 30 giây.",
+    "balance": "Số dư:",
+    "credits": "credits",
+    "scanPrompt": "Quét bằng mọi ứng dụng Ngân hàng",
+    "btnBack": "← Chọn gói hoặc đổi số tiền khác",
+    "amountToPay": "Số tiền nạp:",
+    "creditsWillReceive": "Số Credits sẽ nhận:",
+    "bonusNote": "(Đã gồm +{{percent}}% tặng)",
+    "bank": "Ngân hàng",
+    "bankName": "ACB (Ngân hàng Á Châu)",
+    "accountHolder": "Chủ tài khoản",
+    "accountNumber": "Số tài khoản",
+    "transferContent": "Nội dung chuyển khoản (bắt buộc chính xác):",
+    "copied": "Đã chép",
+    "copy": "Sao chép",
+    "copiedSuccess": "Đã sao chép {{field}}!",
+    "security": "Thanh toán tự động bảo mật qua VietQR Napas 24/7. Hỗ trợ ngay khi cần."
+  }
+}

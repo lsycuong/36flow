@@ -1,0 +1,120 @@
+{
+  "title": "Quản lý Pinterest",
+  "tabs": {
+    "boards": "Bảng của tôi (Boards)",
+    "pins": "Ý tưởng của tôi (Pins)"
+  },
+  "actions": {
+    "selectAccount": "Chọn tài khoản",
+    "refresh": "Làm mới",
+    "createBoard": "Tạo Bảng",
+    "createPin": "Tạo Pin",
+    "search": "Tìm kiếm...",
+    "view": "Xem",
+    "edit": "Chỉnh sửa",
+    "delete": "Xóa",
+    "link": "Liên kết",
+    "change": "Thay đổi"
+  },
+  "stats": {
+    "followers": "Người theo dõi",
+    "boardCount": "Số lượng Bảng",
+    "pinCount": "Số lượng Pin",
+    "monthlyViews": "Lượt xem hàng tháng"
+  },
+  "board": {
+    "createTitle": "Tạo Bảng mới",
+    "name": "Tên Bảng",
+    "namePlaceholder": "Nhập tên bảng",
+    "description": "Mô tả",
+    "descriptionPlaceholder": "Nhập mô tả cho bảng",
+    "privacy": "Cài đặt quyền riêng tư",
+    "public": "Công khai",
+    "private": "Bí mật (Chỉ mình tôi)",
+    "createButton": "Tạo Bảng",
+    "deleteConfirm": "Bạn có chắc chắn muốn xóa bảng này không?",
+    "detailTitle": "Chi tiết Bảng",
+    "createTime": "Thời gian tạo",
+    "noDescription": "Không có mô tả"
+  },
+  "pin": {
+    "createTitle": "Tạo Pin mới",
+    "selectBoard": "Ghim vào Bảng",
+    "selectBoardPlaceholder": "Chọn bảng mục tiêu để đăng bài",
+    "uploadImage": "Tải hình ảnh lên",
+    "uploadImagePlaceholder": "Nhấp để tải ảnh lên lưu trữ đám mây (OSS)",
+    "uploadHint": "Hỗ trợ định dạng JPG, PNG, GIF, dung lượng tối đa 10MB",
+    "uploading": "Đang tải tệp lên OSS...",
+    "uploadSuccess": "✓ Tải lên thành công",
+    "reupload": "Tải lên lại",
+    "ossUrl": "Đường dẫn OSS URL",
+    "title": "Tiêu đề",
+    "titlePlaceholder": "Nhập tiêu đề của Pin",
+    "description": "Mô tả",
+    "descriptionPlaceholder": "Nhập mô tả chi tiết cho Pin",
+    "link": "Liên kết đích",
+    "linkPlaceholder": "Nhập liên kết điều hướng (không bắt buộc)",
+    "altText": "Văn bản thay thế (Alt Text)",
+    "altTextPlaceholder": "Mô tả hình ảnh cho trình đọc màn hình (không bắt buộc)",
+    "dominantColor": "Màu sắc chủ đạo",
+    "dominantColorTip": "Chọn màu sắc chủ đạo của Pin",
+    "createButton": "Tạo Pin",
+    "deleteConfirm": "Bạn có chắc chắn muốn xóa Pin này không?",
+    "detailTitle": "Chi tiết Pin",
+    "pinId": "Pin ID",
+    "boardId": "Board ID",
+    "creativeType": "Loại định dạng sáng tạo",
+    "boardOwner": "Chủ sở hữu Bảng",
+    "isOwner": "Chủ sở hữu",
+    "isRemovable": "Có thể gỡ bỏ",
+    "isStandard": "Ghim tiêu chuẩn (Standard Pin)",
+    "noDescription": "Không có mô tả",
+    "imageAlt": "Hình ảnh của Pin"
+  },
+  "badges": {
+    "pins": "Pins",
+    "followers": "Người theo dõi",
+    "owner": "Chủ sở hữu",
+    "yes": "Có",
+    "no": "Không",
+    "selected": "Đã chọn"
+  },
+  "empty": {
+    "noBoards": "Không có bảng nào",
+    "noPins": "Không có ghim nào"
+  },
+  "pagination": {
+    "total": "{{range}} trên tổng số {{total}} mục"
+  },
+  "messages": {
+    "loadAccountsFailed": "Không thể tải danh sách tài khoản",
+    "loadBoardsFailed": "Không thể tải danh sách bảng",
+    "loadPinsFailed": "Không thể tải danh sách ghim (pins)",
+    "boardCreateSuccess": "Tạo bảng thành công",
+    "boardCreateFailed": "Tạo bảng thất bại",
+    "boardDeleteSuccess": "Xóa bảng thành công",
+    "boardDeleteFailed": "Xóa bảng thất bại",
+    "pinCreateSuccess": "Tạo Pin thành công",
+    "pinCreateFailed": "Tạo Pin thất bại",
+    "pinDeleteSuccess": "Xóa Pin thành công",
+    "pinDeleteFailed": "Xóa Pin thất bại",
+    "getBoardDetailFailed": "Không thể lấy chi tiết bảng",
+    "getPinDetailFailed": "Không thể lấy chi tiết ghim",
+    "uploadImageFirst": "Vui lòng tải hình ảnh lên trước",
+    "selectImageFile": "Vui lòng chọn một tệp tin hình ảnh",
+    "imageSizeLimit": "Dung lượng hình ảnh không được vượt quá 10MB",
+    "imageUploadSuccess": "Tải hình ảnh lên thành công",
+    "imageUploadFailed": "Tải hình ảnh thất bại, vui lòng thử lại",
+    "noAccountFound": "Không tìm thấy tài khoản Pinterest nào liên kết trên hệ thống"
+  },
+  "validation": {
+    "boardNameRequired": "Vui lòng nhập tên bảng",
+    "selectBoardRequired": "Vui lòng lựa chọn bảng mục tiêu",
+    "titleRequired": "Vui lòng nhập tiêu đề",
+    "descriptionRequired": "Vui lòng nhập mô tả"
+  },
+  "confirm": {
+    "ok": "Xác nhận",
+    "cancel": "Hủy bỏ"
+  }
+}

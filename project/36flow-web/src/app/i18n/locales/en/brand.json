@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Brand | 36Flow",
+    "description": "Manage brand identity, tone of voice, colors and visuals so AI creates consistent content across all channels.",
+    "keywords": "brand, love brand, tone of voice, brand identity, 36flow, ai marketing"
+  },
+  "header": {
+    "title": "Manage Brand",
+    "badge": "Brand Hub",
+    "subtitle": "Build a brand identity so AI keeps the same voice, colors and messaging consistent across every campaign."
+  },
+  "actions": {
+    "create": "Create Brand",
+    "edit": "Edit",
+    "delete": "Delete",
+    "setDefault": "Set default",
+    "refresh": "Refresh"
+  },
+  "empty": {
+    "title": "No brand yet",
+    "desc": "Create your first brand so AI uses a consistent voice, colors and messaging in your content.",
+    "create": "Create your first brand"},
+  "card": {
+    "default": "Default",
+    "tagline": "Tagline",
+    "toneOfVoice": "Tone of Voice",
+    "copyStyle": "Copy style",
+    "targetAudience": "Target audience",
+    "colors": "Brand colors",
+    "allowedWords": "Allowed words",
+    "prohibitedWords": "Prohibited words",
+    "noData": "No data yet"
+  },
+  "modal": {
+    "createTitle": "Create Brand",
+    "editTitle": "Edit Brand",
+    "nameLabel": "Brand name",
+    "namePlaceholder": "e.g. Solifyn Cosmetics",
+    "taglineLabel": "Tagline / Slogan",
+    "taglinePlaceholder": "e.g. Smart beauty for Vietnamese",
+    "descriptionLabel": "Brand description",
+    "descriptionPlaceholder": "Short brand overview so AI understands the context...",
+    "websiteUrlLabel": "Website",
+    "websiteUrlPlaceholder": "https://myshop.com",
+    "logoUrlLabel": "Logo URL",
+    "logoUrlPlaceholder": "https://cdn.example.com/logo.png",
+    "toneOfVoiceLabel": "Tone of Voice",
+    "toneOfVoicePlaceholder": "e.g. friendly, professional, luxurious...",
+    "copyStyleLabel": "Copy style",
+    "copyStylePlaceholder": "e.g. short & punchy, storytelling, technical...",
+    "targetAudienceLabel": "Target audience",
+    "targetAudiencePlaceholder": "e.g. women 25-35 interested in beauty",
+    "colorsLabel": "Brand colors",
+    "colorsPlaceholder": "e.g. #8B5CF6, #06B6D4 (Enter to add)",
+    "allowedWordsLabel": "Allowed words",
+    "allowedWordsPlaceholder": "e.g. natural, gentle (Enter to add)",
+    "prohibitedWordsLabel": "Prohibited words",
+    "prohibitedWordsPlaceholder": "e.g. cheap, bad, spam (Enter to add)",
+    "brandDnaTitle": "Brand DNA (Optional)",
+    "dnaVisionLabel": "Vision",
+    "dnaMissionLabel": "Mission",
+    "dnaPositioningLabel": "Positioning",
+    "dnaPersonalityLabel": "Personality",
+    "dnaValuesLabel": "Core values",
+    "save": "Save Brand",
+    "cancel": "Cancel",
+    "back": "Back",
+    "next": "Next",
+    "defaultToggle": "Set as default brand"
+  },
+  "step": {
+    "identity": "Identity",
+    "identityDesc": "Brand name, tagline, logo and website.",
+    "voice": "Voice",
+    "voiceDesc": "Tone of voice, copy style and target audience.",
+    "vocabulary": "Vocabulary",
+    "vocabularyDesc": "Brand colors and word lists.",
+    "dna": "DNA",
+    "dnaDesc": "Vision, mission, positioning and personality."
+  },
+  "select": {
+    "label": "Brand",
+    "placeholder": "No brand",
+    "createNewBrand": "+ Create new brand"
+  },
+  "toast": {
+    "created": "Brand created successfully",
+    "updated": "Brand updated",
+    "deleted": "Brand deleted",
+    "setDefault": "Brand set as default",
+    "nameRequired": "Please enter a brand name",
+    "error": "Something went wrong, please try again"
+  }
+}
