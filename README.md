@@ -3,7 +3,7 @@
 An end-to-end **Autonomous AI Campaign & Content Agent** platform for planning multi-channel marketing campaigns, generating brand-consistent copy and media, orchestrating agent workflows via MCP, and publishing across social channels.
 
 > **Upstream Attribution & License**  
-> This repository is a customized fork and architectural extension of the open-source **[yikart/AiToEarn](https://github.com/yikart/AiToEarn)** (later **[36Flow](https://github.com/yikart/36Flow)**) project, licensed under the **MIT License**, and integrates **[Agent-Reach](https://github.com/Panniantong/Agent-Reach)** (MIT License) for real-time internet research. See [LICENSE](./LICENSE) for full license terms.
+> This repository is a customized fork and architectural extension of the open-source **[yikart/AiToEarn](https://github.com/yikart/AiToEarn)** project (MIT License), and integrates **[Agent-Reach](https://github.com/Panniantong/Agent-Reach)** (MIT License) for real-time internet research. See [LICENSE](./LICENSE) for full license terms.
 
 ---
 
@@ -138,4 +138,4 @@ pnpm build
 ## License
 
 This project is licensed under the **MIT License** — see [LICENSE](./LICENSE).  
-Original open-source foundation by **yikart** ([AiToEarn / 36Flow](https://github.com/yikart/36Flow)).
+Original open-source foundation by **yikart** ([yikart/AiToEarn](https://github.com/yikart/AiToEarn)).
