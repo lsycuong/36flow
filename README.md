@@ -4,6 +4,8 @@ An end-to-end **Autonomous AI Campaign & Content Agent** platform for planning m
 
 ![Preview](docs/screenshots/preview.png)
 
+![Publish Calendar](docs/screenshots/publish-calendar.png)
+
 > **Upstream Attribution & License**  
 > This repository is a customized fork and architectural extension of the open-source **[yikart/AiToEarn](https://github.com/yikart/AiToEarn)** project (MIT License), and integrates **[Agent-Reach](https://github.com/Panniantong/Agent-Reach)** (MIT License) for real-time internet research. See [LICENSE](./LICENSE) for full license terms.
 
