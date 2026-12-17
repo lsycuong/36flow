@@ -2,25 +2,25 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "aitoearn-web",
+      "name": "36flow-web",
       "runtimeExecutable": "pnpm",
       "runtimeArgs": ["run", "dev"],
-      "port": 6060,
-      "cwd": "project/aitoearn-web"
+      "port": 3000,
+      "cwd": "project/36flow-web"
     },
     {
-      "name": "aitoearn-server",
+      "name": "36flow-server",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["nx", "serve", "aitoearn-server"],
+      "runtimeArgs": ["nx", "serve", "36flow-server"],
       "port": 3002,
-      "cwd": "project/aitoearn-backend"
+      "cwd": "project/36flow-backend"
     },
     {
-      "name": "aitoearn-ai",
+      "name": "36flow-ai",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["nx", "serve", "aitoearn-ai"],
+      "runtimeArgs": ["nx", "serve", "36flow-ai"],
       "port": 3010,
-      "cwd": "project/aitoearn-backend"
+      "cwd": "project/36flow-backend"
     }
   ]
 }
